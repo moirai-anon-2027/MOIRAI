@@ -1,0 +1,102 @@
+# Frozen symbolic & stateless decoding hyperparameter manifest for MOIRAI
+# Matches Section 3, Section 5.1, and Section 7 of MOIRAI_Technical_Report.pdf
+# Held constant across ConStory-Bench, bilingual ToM-LongStory, and multi-horizon scaling without per-dataset tuning.
+
+framework: "MOIRAI"
+version: "3.0.0"
+training_free: true
+
+aesa:
+  module: "moirai.mnemosyne.MnemosyneLedger"
+  genesis_merkle_hash: "0000000000000000000000000000000000000000000000000000000000000000"
+  tau_sec: 0.40
+  irony_min_secrecy: 0.35
+  belief_states:
+    - "witnessed"
+    - "suspected"
+    - "misbelieved"
+    - "unknown"
+  typed_world_event_kinds:
+    - "location_move"
+    - "status_change"
+    - "item_transfer"
+    - "relationship_shift"
+    - "revelation"
+    - "world_alteration"
+    - "plot_milestone"
+
+ocrp:
+  module: "moirai.lachesis.LachesisPlanner"
+  K: 3
+  default_arc_curve: "mystery_escalation"
+  obligation_hazard:
+    kappa: 3.20
+    z_0: 0.72
+    eta_due: 1.25
+  branch_scorer:
+    alpha_pace: 0.28
+    beta_obligation: 0.26
+    gamma_irony: 0.18
+    zeta_arbiter: 0.28
+    delta_canon_penalty: 0.45
+    lambda_pace: 1.60
+    w_act_payoff: 1.25
+    w_act_advance: 0.75
+    w_plant_bonus: 0.22
+    canon_warning_step: 0.35
+    irony_active_weight: 0.28
+    irony_misbelief_weight: 0.30
+    irony_revelation_weight: 0.22
+
+escc:
+  module: "moirai.lachesis.LachesisPlanner.compile_submodular_context"
+  B_max: 6400
+  lambda_rel_lexical: 0.55
+  w_entity_coverage: 0.45
+  lambda_jac: 0.38
+  c_0: 80
+  rho: 0.32
+  min_marginal_gain: 0.02
+  priority_boosts:
+    pov_character: 0.55
+    present_character: 0.35
+    active_location: 0.40
+    world_rule: 0.25
+    authorized_fact: 0.38
+    pov_misbelief: 0.48
+    targeted_hook: 0.50
+    urgent_hook_scale: 0.22
+    prev_chapter_summary: 0.32
+    older_chapter_summary: 0.18
+
+divg:
+  module: "moirai.atropos.AtroposVerifier"
+  R_max: 2
+  blocking_cliche_threshold: 2
+  advisory_cliche_threshold: 1
+  prosecutor_temperature: 0.20
+  prosecutor_max_tokens: 950
+
+decoding:
+  stateless_api: true
+  architect_story_bible:
+    temperature: 0.40
+    max_tokens: 2200
+  lachesis_rollout:
+    temperature: 0.65
+  clotho_weaver:
+    draft_temperature: 0.75
+    token_cap_multiplier: 1.55
+    min_tokens: 1250
+    max_tokens: 1950
+    surgical_span_temperature: 0.58
+    full_revision_temperature: 0.55
+  evaluation_judges:
+    temperature: 0.00
+    max_tokens: 2600
+  evaluated_generative_backbones:
+    - "claude-sonnet-5"
+    - "gpt-5.6-sol"
+  cross_family_judges:
+    - "gpt-6.1-sol"
+    - "claude-opus-5"

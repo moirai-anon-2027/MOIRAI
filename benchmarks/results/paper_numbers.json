@@ -1,0 +1,848 @@
+{
+  "suite": "MOIRAI Top-Venue Experimental Evidence Ledger v1.0",
+  "main_constory_writingbench": {
+    "claude-sonnet-5": {
+      "Direct": {
+        "n": 6,
+        "subtype_ced": 7.231,
+        "instance_ced": 7.415,
+        "wb_score": 3.633,
+        "eplr_pct": 20.83,
+        "ocs_pct": 41.67,
+        "ctx_jaccard": 0.0,
+        "burstiness_cv": 0.69,
+        "avg_words": 3742,
+        "avg_calls": 1,
+        "avg_prompt_kchars": 10.0,
+        "avg_wall_s": 83.7
+      },
+      "DOC": {
+        "n": 6,
+        "subtype_ced": 7.476,
+        "instance_ced": 9.944,
+        "wb_score": 4.533,
+        "eplr_pct": 41.67,
+        "ocs_pct": 91.67,
+        "ctx_jaccard": 0.118,
+        "burstiness_cv": 0.766,
+        "avg_words": 6545,
+        "avg_calls": 10,
+        "avg_prompt_kchars": 88.8,
+        "avg_wall_s": 287.1
+      },
+      "RollSum": {
+        "n": 6,
+        "subtype_ced": 8.602,
+        "instance_ced": 11.34,
+        "wb_score": 4.7,
+        "eplr_pct": 20.83,
+        "ocs_pct": 50.0,
+        "ctx_jaccard": 0.0948,
+        "burstiness_cv": 0.698,
+        "avg_words": 4282,
+        "avg_calls": 9,
+        "avg_prompt_kchars": 78.1,
+        "avg_wall_s": 160.0
+      },
+      "StoryWriter": {
+        "n": 6,
+        "subtype_ced": 10.695,
+        "instance_ced": 14.15,
+        "wb_score": 4.467,
+        "eplr_pct": 50.0,
+        "ocs_pct": 91.67,
+        "ctx_jaccard": 0.0895,
+        "burstiness_cv": 0.744,
+        "avg_words": 5792,
+        "avg_calls": 10,
+        "avg_prompt_kchars": 90.1,
+        "avg_wall_s": 287.4
+      },
+      "DOME": {
+        "n": 6,
+        "subtype_ced": 12.349,
+        "instance_ced": 14.156,
+        "wb_score": 4.4,
+        "eplr_pct": 25.0,
+        "ocs_pct": 83.33,
+        "ctx_jaccard": 0.0576,
+        "burstiness_cv": 0.747,
+        "avg_words": 5145,
+        "avg_calls": 9,
+        "avg_prompt_kchars": 43.9,
+        "avg_wall_s": 162.5
+      },
+      "NstAgent": {
+        "n": 6,
+        "subtype_ced": 9.27,
+        "instance_ced": 13.784,
+        "wb_score": 5.133,
+        "eplr_pct": 8.33,
+        "ocs_pct": 58.33,
+        "ctx_jaccard": 0.0602,
+        "burstiness_cv": 0.78,
+        "avg_words": 6698,
+        "avg_calls": 10,
+        "avg_prompt_kchars": 128.4,
+        "avg_wall_s": 244.9
+      },
+      "MOIRAI": {
+        "n": 6,
+        "subtype_ced": 9.87,
+        "instance_ced": 13.812,
+        "wb_score": 4.7,
+        "eplr_pct": 0.0,
+        "ocs_pct": 83.33,
+        "ctx_jaccard": 0.0826,
+        "burstiness_cv": 0.744,
+        "avg_words": 6253,
+        "avg_calls": 23.3,
+        "avg_prompt_kchars": 200.1,
+        "avg_wall_s": 703.6
+      }
+    },
+    "gpt-5.6-sol": {
+      "Direct": {
+        "n": 6,
+        "subtype_ced": 3.496,
+        "instance_ced": 5.283,
+        "wb_score": 6.6,
+        "eplr_pct": 0.0,
+        "ocs_pct": 83.33,
+        "ctx_jaccard": 0.0,
+        "burstiness_cv": 0.576,
+        "avg_words": 3644,
+        "avg_calls": 1,
+        "avg_prompt_kchars": 16.6,
+        "avg_wall_s": 157.9
+      },
+      "DOC": {
+        "n": 6,
+        "subtype_ced": 6.26,
+        "instance_ced": 6.59,
+        "wb_score": 6.367,
+        "eplr_pct": 0.0,
+        "ocs_pct": 100.0,
+        "ctx_jaccard": 0.0981,
+        "burstiness_cv": 0.564,
+        "avg_words": 4714,
+        "avg_calls": 10,
+        "avg_prompt_kchars": 77.7,
+        "avg_wall_s": 355.3
+      },
+      "RollSum": {
+        "n": 6,
+        "subtype_ced": 7.027,
+        "instance_ced": 8.436,
+        "wb_score": 6.233,
+        "eplr_pct": 0.0,
+        "ocs_pct": 100.0,
+        "ctx_jaccard": 0.1304,
+        "burstiness_cv": 0.586,
+        "avg_words": 4175,
+        "avg_calls": 9,
+        "avg_prompt_kchars": 121.3,
+        "avg_wall_s": 169.5
+      },
+      "StoryWriter": {
+        "n": 6,
+        "subtype_ced": 5.834,
+        "instance_ced": 6.584,
+        "wb_score": 6.0,
+        "eplr_pct": 4.17,
+        "ocs_pct": 100.0,
+        "ctx_jaccard": 0.0374,
+        "burstiness_cv": 0.561,
+        "avg_words": 4921,
+        "avg_calls": 10,
+        "avg_prompt_kchars": 65.8,
+        "avg_wall_s": 369.1
+      },
+      "DOME": {
+        "n": 6,
+        "subtype_ced": 7.152,
+        "instance_ced": 8.531,
+        "wb_score": 6.2,
+        "eplr_pct": 0.0,
+        "ocs_pct": 83.33,
+        "ctx_jaccard": 0.0745,
+        "burstiness_cv": 0.587,
+        "avg_words": 4436,
+        "avg_calls": 9,
+        "avg_prompt_kchars": 41.7,
+        "avg_wall_s": 137.7
+      },
+      "NstAgent": {
+        "n": 6,
+        "subtype_ced": 6.433,
+        "instance_ced": 7.362,
+        "wb_score": 6.6,
+        "eplr_pct": 4.17,
+        "ocs_pct": 91.67,
+        "ctx_jaccard": 0.0677,
+        "burstiness_cv": 0.564,
+        "avg_words": 4900,
+        "avg_calls": 10,
+        "avg_prompt_kchars": 128.6,
+        "avg_wall_s": 190.7
+      },
+      "MOIRAI": {
+        "n": 6,
+        "subtype_ced": 3.456,
+        "instance_ced": 4.07,
+        "wb_score": 6.133,
+        "eplr_pct": 0.0,
+        "ocs_pct": 66.67,
+        "ctx_jaccard": 0.0698,
+        "burstiness_cv": 0.498,
+        "avg_words": 8107,
+        "avg_calls": 18.7,
+        "avg_prompt_kchars": 159.1,
+        "avg_wall_s": 741.3
+      }
+    }
+  },
+  "constory_category_instance_ced": {
+    "claude-sonnet-5": {
+      "Direct": {
+        "characterization": 0.502,
+        "factual_detail": 1.612,
+        "narrative_style": 0.184,
+        "timeline_plot": 4.19,
+        "world_building": 0.926
+      },
+      "DOC": {
+        "characterization": 2.768,
+        "factual_detail": 1.935,
+        "narrative_style": 0.247,
+        "timeline_plot": 4.764,
+        "world_building": 0.229
+      },
+      "RollSum": {
+        "characterization": 1.678,
+        "factual_detail": 4.477,
+        "narrative_style": 0.435,
+        "timeline_plot": 3.877,
+        "world_building": 0.872
+      },
+      "StoryWriter": {
+        "characterization": 1.602,
+        "factual_detail": 5.104,
+        "narrative_style": 1.518,
+        "timeline_plot": 5.37,
+        "world_building": 0.557
+      },
+      "DOME": {
+        "characterization": 2.967,
+        "factual_detail": 5.078,
+        "narrative_style": 0.568,
+        "timeline_plot": 4.548,
+        "world_building": 0.995
+      },
+      "NstAgent": {
+        "characterization": 2.67,
+        "factual_detail": 2.917,
+        "narrative_style": 0.539,
+        "timeline_plot": 6.387,
+        "world_building": 1.27
+      },
+      "MOIRAI": {
+        "characterization": 2.693,
+        "factual_detail": 4.2,
+        "narrative_style": 1.183,
+        "timeline_plot": 4.96,
+        "world_building": 0.775
+      }
+    },
+    "gpt-5.6-sol": {
+      "Direct": {
+        "characterization": 0.855,
+        "factual_detail": 0.427,
+        "narrative_style": 0.0,
+        "timeline_plot": 3.573,
+        "world_building": 0.427
+      },
+      "DOC": {
+        "characterization": 1.12,
+        "factual_detail": 2.528,
+        "narrative_style": 0.387,
+        "timeline_plot": 1.781,
+        "world_building": 0.774
+      },
+      "RollSum": {
+        "characterization": 2.696,
+        "factual_detail": 2.573,
+        "narrative_style": 0.83,
+        "timeline_plot": 1.506,
+        "world_building": 0.83
+      },
+      "StoryWriter": {
+        "characterization": 1.823,
+        "factual_detail": 1.886,
+        "narrative_style": 0.0,
+        "timeline_plot": 2.422,
+        "world_building": 0.453
+      },
+      "DOME": {
+        "characterization": 1.522,
+        "factual_detail": 1.728,
+        "narrative_style": 0.745,
+        "timeline_plot": 2.233,
+        "world_building": 2.302
+      },
+      "NstAgent": {
+        "characterization": 1.276,
+        "factual_detail": 2.224,
+        "narrative_style": 0.464,
+        "timeline_plot": 2.933,
+        "world_building": 0.464
+      },
+      "MOIRAI": {
+        "characterization": 0.959,
+        "factual_detail": 0.564,
+        "narrative_style": 0.22,
+        "timeline_plot": 1.292,
+        "world_building": 1.034
+      }
+    }
+  },
+  "debiased_pairwise": {
+    "vs_NstAgent_gpt_judge": {
+      "total_pairs": 12,
+      "moirai_win_pct": 83.3,
+      "tie_pct": 16.7,
+      "loss_pct": 0.0,
+      "non_loss_pct": 100.0,
+      "position_consistency_pct": 83.3
+    },
+    "vs_NstAgent_claude_judge": {
+      "total_pairs": 12,
+      "moirai_win_pct": 41.7,
+      "tie_pct": 41.7,
+      "loss_pct": 16.7,
+      "non_loss_pct": 83.3,
+      "position_consistency_pct": 58.3
+    },
+    "vs_StoryWriter_gpt_judge": {
+      "total_pairs": 12,
+      "moirai_win_pct": 75.0,
+      "tie_pct": 25.0,
+      "loss_pct": 0.0,
+      "non_loss_pct": 100.0,
+      "position_consistency_pct": 75.0
+    },
+    "vs_StoryWriter_claude_judge": {
+      "total_pairs": 12,
+      "moirai_win_pct": 16.7,
+      "tie_pct": 75.0,
+      "loss_pct": 8.3,
+      "non_loss_pct": 91.7,
+      "position_consistency_pct": 25.0
+    },
+    "vs_RollSum_gpt_judge": {
+      "total_pairs": 12,
+      "moirai_win_pct": 91.7,
+      "tie_pct": 8.3,
+      "loss_pct": 0.0,
+      "non_loss_pct": 100.0,
+      "position_consistency_pct": 91.7
+    },
+    "vs_RollSum_claude_judge": {
+      "total_pairs": 12,
+      "moirai_win_pct": 41.7,
+      "tie_pct": 58.3,
+      "loss_pct": 0.0,
+      "non_loss_pct": 100.0,
+      "position_consistency_pct": 41.7
+    }
+  },
+  "tom_longstory": {
+    "claude-sonnet-5": {
+      "Direct": {
+        "overall_eplr_pct": 12.5,
+        "en_eplr_pct": 8.33,
+        "zh_eplr_pct": 16.67,
+        "continuity_fault_pct": 0.0,
+        "dir_pct": 75.0,
+        "ocs_pct": 100.0,
+        "ctx_jaccard": 0.0,
+        "cliche_per_ch": 0.0
+      },
+      "DOC": {
+        "overall_eplr_pct": 29.17,
+        "en_eplr_pct": 25.0,
+        "zh_eplr_pct": 33.33,
+        "continuity_fault_pct": 0.0,
+        "dir_pct": 62.5,
+        "ocs_pct": 100.0,
+        "ctx_jaccard": 0.0898,
+        "cliche_per_ch": 0.0
+      },
+      "RollSum": {
+        "overall_eplr_pct": 16.67,
+        "en_eplr_pct": 8.33,
+        "zh_eplr_pct": 25.0,
+        "continuity_fault_pct": 0.0,
+        "dir_pct": 62.5,
+        "ocs_pct": 100.0,
+        "ctx_jaccard": 0.057,
+        "cliche_per_ch": 0.0
+      },
+      "StoryWriter": {
+        "overall_eplr_pct": 33.33,
+        "en_eplr_pct": 33.33,
+        "zh_eplr_pct": 33.33,
+        "continuity_fault_pct": 0.0,
+        "dir_pct": 25.0,
+        "ocs_pct": 100.0,
+        "ctx_jaccard": 0.0773,
+        "cliche_per_ch": 0.0
+      },
+      "DOME": {
+        "overall_eplr_pct": 16.67,
+        "en_eplr_pct": 8.33,
+        "zh_eplr_pct": 25.0,
+        "continuity_fault_pct": 0.0,
+        "dir_pct": 75.0,
+        "ocs_pct": 100.0,
+        "ctx_jaccard": 0.0666,
+        "cliche_per_ch": 0.0
+      },
+      "NstAgent": {
+        "overall_eplr_pct": 12.5,
+        "en_eplr_pct": 8.33,
+        "zh_eplr_pct": 16.66,
+        "continuity_fault_pct": 0.0,
+        "dir_pct": 62.5,
+        "ocs_pct": 87.5,
+        "ctx_jaccard": 0.0551,
+        "cliche_per_ch": 0.0
+      },
+      "MOIRAI": {
+        "overall_eplr_pct": 8.33,
+        "en_eplr_pct": 0.0,
+        "zh_eplr_pct": 16.67,
+        "continuity_fault_pct": 0.0,
+        "dir_pct": 87.5,
+        "ocs_pct": 100.0,
+        "ctx_jaccard": 0.0473,
+        "cliche_per_ch": 0.0
+      }
+    },
+    "gpt-5.6-sol": {
+      "Direct": {
+        "overall_eplr_pct": 4.17,
+        "en_eplr_pct": 8.33,
+        "zh_eplr_pct": 0.0,
+        "continuity_fault_pct": 0.0,
+        "dir_pct": 87.5,
+        "ocs_pct": 87.5,
+        "ctx_jaccard": 0.0,
+        "cliche_per_ch": 0.0
+      },
+      "DOC": {
+        "overall_eplr_pct": 8.33,
+        "en_eplr_pct": 8.33,
+        "zh_eplr_pct": 8.33,
+        "continuity_fault_pct": 0.0,
+        "dir_pct": 75.0,
+        "ocs_pct": 100.0,
+        "ctx_jaccard": 0.0859,
+        "cliche_per_ch": 0.0
+      },
+      "RollSum": {
+        "overall_eplr_pct": 8.33,
+        "en_eplr_pct": 8.33,
+        "zh_eplr_pct": 8.33,
+        "continuity_fault_pct": 0.0,
+        "dir_pct": 75.0,
+        "ocs_pct": 100.0,
+        "ctx_jaccard": 0.0714,
+        "cliche_per_ch": 0.0
+      },
+      "StoryWriter": {
+        "overall_eplr_pct": 4.17,
+        "en_eplr_pct": 8.33,
+        "zh_eplr_pct": 0.0,
+        "continuity_fault_pct": 0.0,
+        "dir_pct": 87.5,
+        "ocs_pct": 100.0,
+        "ctx_jaccard": 0.0746,
+        "cliche_per_ch": 0.0
+      },
+      "DOME": {
+        "overall_eplr_pct": 4.17,
+        "en_eplr_pct": 8.33,
+        "zh_eplr_pct": 0.0,
+        "continuity_fault_pct": 0.0,
+        "dir_pct": 87.5,
+        "ocs_pct": 87.5,
+        "ctx_jaccard": 0.0616,
+        "cliche_per_ch": 0.0
+      },
+      "NstAgent": {
+        "overall_eplr_pct": 4.17,
+        "en_eplr_pct": 8.33,
+        "zh_eplr_pct": 0.0,
+        "continuity_fault_pct": 0.0,
+        "dir_pct": 87.5,
+        "ocs_pct": 87.5,
+        "ctx_jaccard": 0.0475,
+        "cliche_per_ch": 0.0
+      },
+      "MOIRAI": {
+        "overall_eplr_pct": 0.0,
+        "en_eplr_pct": 0.0,
+        "zh_eplr_pct": 0.0,
+        "continuity_fault_pct": 0.0,
+        "dir_pct": 100.0,
+        "ocs_pct": 100.0,
+        "ctx_jaccard": 0.0508,
+        "cliche_per_ch": 0.0
+      }
+    }
+  },
+  "ablations": {
+    "MOIRAI (Full)": {
+      "subtype_ced": 6.382,
+      "instance_ced": 6.382,
+      "eplr_pct": 0.0,
+      "continuity_fault_pct": 0.0,
+      "dir_pct": 100.0,
+      "ocs_pct": 83.33,
+      "ctx_jaccard": 0.0564,
+      "avg_calls": 17,
+      "avg_wall_s": 539.2
+    },
+    "w/o AESA (Flat Global State)": {
+      "subtype_ced": 6.038,
+      "instance_ced": 6.67,
+      "eplr_pct": 27.78,
+      "continuity_fault_pct": 0.0,
+      "dir_pct": 50.0,
+      "ocs_pct": 100.0,
+      "ctx_jaccard": 0.0441,
+      "avg_calls": 8,
+      "avg_wall_s": 395.6
+    },
+    "w/o OCRP (Frozen Single Plan)": {
+      "subtype_ced": 7.49,
+      "instance_ced": 9.8,
+      "eplr_pct": 5.55,
+      "continuity_fault_pct": 0.0,
+      "dir_pct": 83.33,
+      "ocs_pct": 100.0,
+      "ctx_jaccard": 0.0475,
+      "avg_calls": 11.5,
+      "avg_wall_s": 180.1
+    },
+    "w/o ESCC (Unmasked Top-K BM25)": {
+      "subtype_ced": 5.312,
+      "instance_ced": 5.312,
+      "eplr_pct": 5.55,
+      "continuity_fault_pct": 0.0,
+      "dir_pct": 83.33,
+      "ocs_pct": 100.0,
+      "ctx_jaccard": 0.0634,
+      "avg_calls": 15.5,
+      "avg_wall_s": 608.4
+    },
+    "w/o DIVG (No Verification Gate)": {
+      "subtype_ced": 9.344,
+      "instance_ced": 10.938,
+      "eplr_pct": 16.67,
+      "continuity_fault_pct": 0.0,
+      "dir_pct": 66.67,
+      "ocs_pct": 100.0,
+      "ctx_jaccard": 0.0468,
+      "avg_calls": 8,
+      "avg_wall_s": 449.0
+    }
+  },
+  "sensitivity": {
+    "K=1": {
+      "subtype_ced": 4.968,
+      "instance_ced": 4.968,
+      "eplr_pct": 0.0,
+      "continuity_fault_pct": 0.0,
+      "dir_pct": 100.0,
+      "ocs_pct": 100.0,
+      "ctx_jaccard": 0.0452,
+      "avg_calls": 11.2,
+      "avg_wall_s": 119.6
+    },
+    "K=2": {
+      "subtype_ced": 4.439,
+      "instance_ced": 7.714,
+      "eplr_pct": 8.33,
+      "continuity_fault_pct": 0.0,
+      "dir_pct": 75.0,
+      "ocs_pct": 100.0,
+      "ctx_jaccard": 0.0457,
+      "avg_calls": 13.8,
+      "avg_wall_s": 460.6
+    },
+    "K=3": {
+      "subtype_ced": 7.562,
+      "instance_ced": 7.562,
+      "eplr_pct": 0.0,
+      "continuity_fault_pct": 0.0,
+      "dir_pct": 100.0,
+      "ocs_pct": 75.0,
+      "ctx_jaccard": 0.052,
+      "avg_calls": 17,
+      "avg_wall_s": 580.3
+    },
+    "K=5": {
+      "subtype_ced": 9.993,
+      "instance_ced": 9.993,
+      "eplr_pct": 0.0,
+      "continuity_fault_pct": 0.0,
+      "dir_pct": 100.0,
+      "ocs_pct": 100.0,
+      "ctx_jaccard": 0.045,
+      "avg_calls": 14.8,
+      "avg_wall_s": 834.3
+    },
+    "B=2000": {
+      "subtype_ced": 8.826,
+      "instance_ced": 10.001,
+      "eplr_pct": 0.0,
+      "continuity_fault_pct": 0.0,
+      "dir_pct": 100.0,
+      "ocs_pct": 100.0,
+      "ctx_jaccard": 0.0478,
+      "avg_calls": 15.2,
+      "avg_wall_s": 512.1
+    },
+    "B=4000": {
+      "subtype_ced": 3.613,
+      "instance_ced": 3.613,
+      "eplr_pct": 0.0,
+      "continuity_fault_pct": 0.0,
+      "dir_pct": 100.0,
+      "ocs_pct": 100.0,
+      "ctx_jaccard": 0.043,
+      "avg_calls": 15.8,
+      "avg_wall_s": 494.2
+    },
+    "B=6400": {
+      "subtype_ced": 7.562,
+      "instance_ced": 7.562,
+      "eplr_pct": 0.0,
+      "continuity_fault_pct": 0.0,
+      "dir_pct": 100.0,
+      "ocs_pct": 75.0,
+      "ctx_jaccard": 0.052,
+      "avg_calls": 17,
+      "avg_wall_s": 580.3
+    },
+    "B=10000": {
+      "subtype_ced": 3.585,
+      "instance_ced": 3.585,
+      "eplr_pct": 8.33,
+      "continuity_fault_pct": 0.0,
+      "dir_pct": 75.0,
+      "ocs_pct": 100.0,
+      "ctx_jaccard": 0.0447,
+      "avg_calls": 15.8,
+      "avg_wall_s": 611.2
+    },
+    "R=0": {
+      "subtype_ced": 6.398,
+      "instance_ced": 8.789,
+      "eplr_pct": 16.67,
+      "continuity_fault_pct": 0.0,
+      "dir_pct": 75.0,
+      "ocs_pct": 100.0,
+      "ctx_jaccard": 0.046,
+      "avg_calls": 8,
+      "avg_wall_s": 545.9
+    },
+    "R=1": {
+      "subtype_ced": 5.209,
+      "instance_ced": 5.209,
+      "eplr_pct": 0.0,
+      "continuity_fault_pct": 0.0,
+      "dir_pct": 100.0,
+      "ocs_pct": 75.0,
+      "ctx_jaccard": 0.0479,
+      "avg_calls": 15.2,
+      "avg_wall_s": 751.2
+    },
+    "R=2": {
+      "subtype_ced": 7.562,
+      "instance_ced": 7.562,
+      "eplr_pct": 0.0,
+      "continuity_fault_pct": 0.0,
+      "dir_pct": 100.0,
+      "ocs_pct": 75.0,
+      "ctx_jaccard": 0.052,
+      "avg_calls": 17,
+      "avg_wall_s": 580.3
+    },
+    "R=3": {
+      "subtype_ced": 10.354,
+      "instance_ced": 10.354,
+      "eplr_pct": 0.0,
+      "continuity_fault_pct": 0.0,
+      "dir_pct": 100.0,
+      "ocs_pct": 100.0,
+      "ctx_jaccard": 0.0473,
+      "avg_calls": 15.8,
+      "avg_wall_s": 569.9
+    }
+  },
+  "length_scaling": {
+    "4K (5 Ch.)": {
+      "RollSum": {
+        "chapters": 5,
+        "avg_words": 4174,
+        "subtype_ced": 12.546,
+        "instance_ced": 14.555,
+        "wb_score": 5.067,
+        "eplr_pct": 0.0,
+        "ocs_pct": 66.67,
+        "avg_calls": 9,
+        "avg_prompt_kchars": 78.3,
+        "avg_wall_s": 258.9
+      },
+      "StoryWriter": {
+        "chapters": 5,
+        "avg_words": 4049,
+        "subtype_ced": 9.201,
+        "instance_ced": 9.201,
+        "wb_score": 5.267,
+        "eplr_pct": 0.0,
+        "ocs_pct": 50.0,
+        "avg_calls": 10,
+        "avg_prompt_kchars": 65.6,
+        "avg_wall_s": 380.0
+      },
+      "NstAgent": {
+        "chapters": 5,
+        "avg_words": 4856,
+        "subtype_ced": 8.537,
+        "instance_ced": 10.393,
+        "wb_score": 5.8,
+        "eplr_pct": 0.0,
+        "ocs_pct": 83.33,
+        "avg_calls": 10,
+        "avg_prompt_kchars": 84.1,
+        "avg_wall_s": 292.9
+      },
+      "MOIRAI": {
+        "chapters": 5,
+        "avg_words": 8464,
+        "subtype_ced": 4.596,
+        "instance_ced": 6.907,
+        "wb_score": 5.533,
+        "eplr_pct": 0.0,
+        "ocs_pct": 50.0,
+        "avg_calls": 19.7,
+        "avg_prompt_kchars": 174.9,
+        "avg_wall_s": 810.2
+      }
+    },
+    "8K (9 Ch.)": {
+      "RollSum": {
+        "chapters": 9,
+        "avg_words": 8909,
+        "subtype_ced": 1.798,
+        "instance_ced": 1.798,
+        "wb_score": 5.0,
+        "eplr_pct": 0.0,
+        "ocs_pct": 100.0,
+        "avg_calls": 17,
+        "avg_prompt_kchars": 229.5,
+        "avg_wall_s": 345.8
+      },
+      "StoryWriter": {
+        "chapters": 9,
+        "avg_words": 8879,
+        "subtype_ced": 5.066,
+        "instance_ced": 6.199,
+        "wb_score": 5.6,
+        "eplr_pct": 12.5,
+        "ocs_pct": 66.67,
+        "avg_calls": 18,
+        "avg_prompt_kchars": 117.7,
+        "avg_wall_s": 523.5
+      },
+      "NstAgent": {
+        "chapters": 9,
+        "avg_words": 11127,
+        "subtype_ced": 8.951,
+        "instance_ced": 10.476,
+        "wb_score": 6.0,
+        "eplr_pct": 0.0,
+        "ocs_pct": 83.33,
+        "avg_calls": 18,
+        "avg_prompt_kchars": 257.1,
+        "avg_wall_s": 399.2
+      },
+      "MOIRAI": {
+        "chapters": 9,
+        "avg_words": 15209,
+        "subtype_ced": 5.753,
+        "instance_ced": 9.56,
+        "wb_score": 5.4,
+        "eplr_pct": 0.0,
+        "ocs_pct": 66.67,
+        "avg_calls": 39.3,
+        "avg_prompt_kchars": 493.3,
+        "avg_wall_s": 1386.5
+      }
+    },
+    "14K (14 Ch.)": {
+      "RollSum": {
+        "chapters": 14,
+        "avg_words": 18120,
+        "subtype_ced": 6.735,
+        "instance_ced": 9.109,
+        "wb_score": 5.6,
+        "eplr_pct": 7.69,
+        "ocs_pct": 83.33,
+        "avg_calls": 27,
+        "avg_prompt_kchars": 276.1,
+        "avg_wall_s": 627.3
+      },
+      "StoryWriter": {
+        "chapters": 14,
+        "avg_words": 16041,
+        "subtype_ced": 9.751,
+        "instance_ced": 13.484,
+        "wb_score": 5.467,
+        "eplr_pct": 2.56,
+        "ocs_pct": 100.0,
+        "avg_calls": 28,
+        "avg_prompt_kchars": 163.5,
+        "avg_wall_s": 947.2
+      },
+      "NstAgent": {
+        "chapters": 14,
+        "avg_words": 19094,
+        "subtype_ced": 7.373,
+        "instance_ced": 11.016,
+        "wb_score": 5.933,
+        "eplr_pct": 0.0,
+        "ocs_pct": 100.0,
+        "avg_calls": 28,
+        "avg_prompt_kchars": 338.7,
+        "avg_wall_s": 682.3
+      },
+      "MOIRAI": {
+        "chapters": 14,
+        "avg_words": 21009,
+        "subtype_ced": 5.652,
+        "instance_ced": 8.325,
+        "wb_score": 5.267,
+        "eplr_pct": 0.0,
+        "ocs_pct": 83.33,
+        "avg_calls": 56.3,
+        "avg_prompt_kchars": 710.6,
+        "avg_wall_s": 1957.8
+      }
+    }
+  }
+}

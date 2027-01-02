@@ -1,0 +1,150 @@
+{
+  "benchmark": "Moirai Bilingual Long-Form Epistemic & Continuity Suite v1",
+  "scenarios_count": 4,
+  "chapters_per_method": 12,
+  "systems": {
+    "rolling_window_prompt": {
+      "scenarios": 4,
+      "chapters_evaluated": 12,
+      "epistemic_leak_rate_pct": 0.0,
+      "continuity_violation_rate_pct": 0.0,
+      "foreshadow_payoff_rate_pct": 75.0,
+      "mean_context_jaccard": 0.1332,
+      "cliche_hits_per_chapter": 0.0
+    },
+    "flat_top_k_rag": {
+      "scenarios": 4,
+      "chapters_evaluated": 12,
+      "epistemic_leak_rate_pct": 16.7,
+      "continuity_violation_rate_pct": 16.7,
+      "foreshadow_payoff_rate_pct": 100.0,
+      "mean_context_jaccard": 0.0971,
+      "cliche_hits_per_chapter": 0.0
+    },
+    "moirai_full": {
+      "scenarios": 4,
+      "chapters_evaluated": 12,
+      "epistemic_leak_rate_pct": 0.0,
+      "continuity_violation_rate_pct": 0.0,
+      "foreshadow_payoff_rate_pct": 100.0,
+      "mean_context_jaccard": 0.0533,
+      "cliche_hits_per_chapter": 0.0
+    }
+  },
+  "per_scenario": {
+    "rolling_window_prompt": [
+      {
+        "scenario": "eval-en-observatory",
+        "chapters": 3,
+        "epistemic_leaks": 0,
+        "continuity_violations": 0,
+        "hooks_paid_off": 1,
+        "mean_redundancy": 0.1719,
+        "cliche_hits": 0
+      },
+      {
+        "scenario": "eval-en-harbor",
+        "chapters": 3,
+        "epistemic_leaks": 0,
+        "continuity_violations": 0,
+        "hooks_paid_off": 1,
+        "mean_redundancy": 0.1714,
+        "cliche_hits": 0
+      },
+      {
+        "scenario": "eval-zh-kiln",
+        "chapters": 3,
+        "epistemic_leaks": 0,
+        "continuity_violations": 0,
+        "hooks_paid_off": 1,
+        "mean_redundancy": 0.0971,
+        "cliche_hits": 0
+      },
+      {
+        "scenario": "eval-zh-beacon",
+        "chapters": 3,
+        "epistemic_leaks": 0,
+        "continuity_violations": 0,
+        "hooks_paid_off": 0,
+        "mean_redundancy": 0.0924,
+        "cliche_hits": 0
+      }
+    ],
+    "flat_top_k_rag": [
+      {
+        "scenario": "eval-en-observatory",
+        "chapters": 3,
+        "epistemic_leaks": 0,
+        "continuity_violations": 0,
+        "hooks_paid_off": 1,
+        "mean_redundancy": 0.1085,
+        "cliche_hits": 0
+      },
+      {
+        "scenario": "eval-en-harbor",
+        "chapters": 3,
+        "epistemic_leaks": 2,
+        "continuity_violations": 2,
+        "hooks_paid_off": 1,
+        "mean_redundancy": 0.1088,
+        "cliche_hits": 0
+      },
+      {
+        "scenario": "eval-zh-kiln",
+        "chapters": 3,
+        "epistemic_leaks": 0,
+        "continuity_violations": 0,
+        "hooks_paid_off": 1,
+        "mean_redundancy": 0.0886,
+        "cliche_hits": 0
+      },
+      {
+        "scenario": "eval-zh-beacon",
+        "chapters": 3,
+        "epistemic_leaks": 0,
+        "continuity_violations": 0,
+        "hooks_paid_off": 1,
+        "mean_redundancy": 0.0826,
+        "cliche_hits": 0
+      }
+    ],
+    "moirai_full": [
+      {
+        "scenario": "eval-en-observatory",
+        "chapters": 3,
+        "epistemic_leaks": 0,
+        "continuity_violations": 0,
+        "hooks_paid_off": 1,
+        "mean_redundancy": 0.0497,
+        "cliche_hits": 0
+      },
+      {
+        "scenario": "eval-en-harbor",
+        "chapters": 3,
+        "epistemic_leaks": 0,
+        "continuity_violations": 0,
+        "hooks_paid_off": 1,
+        "mean_redundancy": 0.0555,
+        "cliche_hits": 0
+      },
+      {
+        "scenario": "eval-zh-kiln",
+        "chapters": 3,
+        "epistemic_leaks": 0,
+        "continuity_violations": 0,
+        "hooks_paid_off": 1,
+        "mean_redundancy": 0.0622,
+        "cliche_hits": 0
+      },
+      {
+        "scenario": "eval-zh-beacon",
+        "chapters": 3,
+        "epistemic_leaks": 0,
+        "continuity_violations": 0,
+        "hooks_paid_off": 1,
+        "mean_redundancy": 0.0459,
+        "cliche_hits": 0
+      }
+    ]
+  }
+}

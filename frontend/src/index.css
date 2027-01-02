@@ -1,0 +1,85 @@
+:root {
+  --bg-canvas: hsl(40, 33%, 97%);
+  --bg-folio: hsl(38, 26%, 93%);
+  --bg-sheet: hsl(42, 45%, 99%);
+  --bg-subtle: hsl(37, 22%, 90%);
+
+  --ink-strong: hsl(30, 8%, 9%);
+  --ink-body: hsl(30, 7%, 20%);
+  --ink-secondary: hsl(32, 6%, 36%);
+  --ink-muted: hsl(32, 6%, 48%);
+
+  --hairline: hsl(35, 18%, 83%);
+  --hairline-strong: hsl(33, 15%, 68%);
+
+  --accent-vermilion: hsl(12, 65%, 36%);
+  --accent-vermilion-soft: hsl(12, 52%, 94%);
+  --accent-verdigris: hsl(188, 50%, 25%);
+  --accent-verdigris-soft: hsl(188, 36%, 93%);
+  --accent-ochre: hsl(36, 68%, 35%);
+  --accent-ochre-soft: hsl(38, 58%, 93%);
+
+  --font-serif: 'Newsreader', 'Noto Serif SC', Georgia, serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  --shadow-sheet: 0 1px 3px hsla(30, 15%, 12%, 0.04), 0 8px 24px hsla(30, 15%, 12%, 0.03);
+}
+
+[data-theme='dark'] {
+  --bg-canvas: hsl(30, 7%, 8%);
+  --bg-folio: hsl(30, 6%, 11%);
+  --bg-sheet: hsl(30, 6%, 13%);
+  --bg-subtle: hsl(30, 6%, 17%);
+
+  --ink-strong: hsl(38, 24%, 91%);
+  --ink-body: hsl(36, 16%, 82%);
+  --ink-secondary: hsl(35, 10%, 64%);
+  --ink-muted: hsl(34, 8%, 48%);
+
+  --hairline: hsl(30, 6%, 21%);
+  --hairline-strong: hsl(32, 8%, 32%);
+
+  --accent-vermilion: hsl(14, 72%, 62%);
+  --accent-vermilion-soft: hsl(14, 34%, 17%);
+  --accent-verdigris: hsl(186, 48%, 62%);
+  --accent-verdigris-soft: hsl(186, 30%, 16%);
+  --accent-ochre: hsl(38, 72%, 62%);
+  --accent-ochre-soft: hsl(38, 32%, 17%);
+
+  --shadow-sheet: 0 2px 10px hsla(0, 0%, 0%, 0.28);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-canvas);
+  color: var(--ink-body);
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
+  color: inherit;
+}
+
+code,
+pre,
+.mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}

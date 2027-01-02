@@ -1,0 +1,52 @@
+[project]
+name = "moirai-novel"
+version = "3.0.0"
+description = "Epistemic-constrained autonomous long-form novel engine & narrative studio uniting event-sourced world ledgers (Mnemosyne), counterfactual plot branching & submodular context compilation (Lachesis), literary prose synthesis (Clotho), and perspective/canon verification (Atropos)."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn>=0.30.0",
+    "httpx>=0.27.0",
+    "pydantic>=2.9.0",
+    "python-dotenv>=1.0.0",
+    "PyYAML>=6.0.2",
+]
+
+[project.scripts]
+moirai = "moirai.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/moirai-anon-2027/MOIRAI"
+Repository = "https://github.com/moirai-anon-2027/MOIRAI"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.6",
+]
+
+[tool.setuptools]
+py-modules = ["moirai_cli"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["moirai*"]
+
+[tool.setuptools.package-data]
+"moirai" = ["showcase/*.json"]
+
+[build-system]
+requires = ["setuptools>=75.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.ruff]
+line-length = 105
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

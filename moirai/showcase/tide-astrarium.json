@@ -1,0 +1,3451 @@
+{
+  "id": "tide-astrarium",
+  "title": "潮汐司天监",
+  "subtitle": "大虞永徽十二年·水运浑天仪失窃夜录",
+  "language": "zh",
+  "genre": "古风机关悬疑长篇",
+  "logline": "永徽十二年冬至夜，执掌京畿潮汐与漕运水闸的司天监水运浑天仪慢了三刻铜筹，值夜灵台郎沈砚在追查错齿之谜时，发现恩师顾怀舟与皇城司暗桩各自隐瞒着足以倾覆漕运的机密。",
+  "premise": "大虞王朝以水运浑天仪联动运河十二重悬闸。冬至交子时分，枢机擒纵轮出现三刻迟滞，而密库封泥完好无损。",
+  "arc_curve": "mystery_escalation",
+  "planned_chapters": 4,
+  "created_at": "2026-12-05T23:47:30+00:00",
+  "updated_at": "2026-12-05T23:58:39+00:00",
+  "is_showcase": true,
+  "style": {
+    "language": "zh",
+    "pov_mode": "third_limited",
+    "prose_register": "classical_tactile_suspense",
+    "rhythm_profile": "high_contrast_burstiness",
+    "target_length": 1450,
+    "sensory_mandate": "以青铜擒纵齿声、水银溜槽寒气、松烟墨迹与人物克制的动作机锋推进悬疑。",
+    "banned_phrases": []
+  },
+  "characters": [
+    {
+      "id": "shen_yan",
+      "name": "沈砚",
+      "role": "protagonist",
+      "archetype": "司天监正八品灵台郎·机关校勘官",
+      "voice_profile": "冷静缜密，习惯用卡尺刻度、铜齿磨损纹路与水声流速判断人心真伪。",
+      "initial_location": "hun_tian_tower",
+      "initial_status": "active",
+      "initial_inventory": [
+        "bronze_caliper",
+        "night_tally"
+      ],
+      "goals": [
+        "查明冬至夜浑天仪迟滞三刻的真凶",
+        "守住通济渠下游三万漕工性命"
+      ],
+      "traits": [
+        "敏锐",
+        "执拗",
+        "重实证"
+      ],
+      "relationships": {
+        "gu_huaizhou": "授业恩师",
+        "pei_zhi": "奉旨彻查的皇城司副使"
+      }
+    },
+    {
+      "id": "gu_huaizhou",
+      "name": "顾怀舟",
+      "role": "deuteragonist",
+      "archetype": "司天监少监·水运仪总造官",
+      "voice_profile": "温厚持重，言辞简古，右手指节常年沾有朱砂与铜绿。",
+      "initial_location": "mercury_vault",
+      "initial_status": "active",
+      "initial_inventory": [
+        "tortoise_copper_seal",
+        "cipher_almanac"
+      ],
+      "goals": [
+        "赶在冰凌封河前掩护通济渠暗闸泄洪",
+        "隐瞒私换枢机母轮之事"
+      ],
+      "traits": [
+        "隐忍",
+        "深谋",
+        "护短"
+      ],
+      "relationships": {
+        "shen_yan": "最器重却不敢吐露实情的弟子",
+        "pei_zhi": "彼此忌惮的旧识"
+      }
+    },
+    {
+      "id": "pei_zhi",
+      "name": "裴执",
+      "role": "antagonist",
+      "archetype": "皇城司缉事副使",
+      "voice_profile": "冷峻寡言，审讯时不怒自威，善借半句真话诈出全盘底牌。",
+      "initial_location": "sluice_gate_bridge",
+      "initial_status": "active",
+      "initial_inventory": [
+        "imperial_warrant",
+        "wax_tube"
+      ],
+      "goals": [
+        "追回失窃的兵部密调水牌",
+        "坐实司天监私改历法之罪"
+      ],
+      "traits": [
+        "果决",
+        "多疑",
+        "精通刑名"
+      ],
+      "relationships": {
+        "shen_yan": "借其查案的棋子",
+        "gu_huaizhou": "头号怀疑对象"
+      }
+    }
+  ],
+  "locations": [
+    {
+      "id": "hun_tian_tower",
+      "name": "观象浑天台",
+      "region": "司天监主楼",
+      "atmosphere": "三层楠木飞檐笼罩青铜浑象，昼夜回荡水斗滴漏与枢轮咬合声。",
+      "connected_to": [
+        "mercury_vault",
+        "sluice_gate_bridge"
+      ],
+      "access_rule": "当值灵台郎与少监凭牙牌出入。"
+    },
+    {
+      "id": "mercury_vault",
+      "name": "地宫水银溜槽库",
+      "region": "浑天台地下二层",
+      "atmosphere": "寒气刺骨，石渠内水银暗流映着青灯，壁刻历代交食铜版。",
+      "connected_to": [
+        "hun_tian_tower",
+        "archive_pavilion"
+      ],
+      "access_rule": "需玄武铜符双簧合契方可开启石闸。"
+    },
+    {
+      "id": "sluice_gate_bridge",
+      "name": "通济渠第一悬闸廊桥",
+      "region": "外城漕河口",
+      "atmosphere": "冰凌撞击铁索轰鸣，河雾弥漫桐油与铁锈气息。",
+      "connected_to": [
+        "hun_tian_tower",
+        "archive_pavilion"
+      ],
+      "access_rule": "皇城司缇骑设卡盘查。"
+    },
+    {
+      "id": "archive_pavilion",
+      "name": "岁差铜版库",
+      "region": "司天监西庑",
+      "atmosphere": "千卷黄麻历注高悬樟木架，地面铺设防潮生石灰。",
+      "connected_to": [
+        "mercury_vault",
+        "sluice_gate_bridge"
+      ],
+      "access_rule": "夜间落锁封条。"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": "tortoise_copper_seal",
+      "name": "玄武双簧铜符",
+      "holder_id": "gu_huaizhou",
+      "location_id": "mercury_vault",
+      "properties": "内嵌错金簧片，唯正副合契可启水银总闸。",
+      "significance": "开启地下枢机母轮的唯一信物。"
+    },
+    {
+      "id": "lead_counterweight",
+      "name": "灌铅空心铜筹",
+      "holder_id": null,
+      "location_id": "mercury_vault",
+      "properties": "外表与制式铜筹无异，内膛偏心灌注黑铅。",
+      "significance": "令水运擒纵轮精准延误三刻的关键证物。"
+    }
+  ],
+  "world_rules": [
+    {
+      "id": "mercury_freeze_rule",
+      "domain": "水银恒流机关",
+      "constraint": "浑天仪以地宫水银定重驱动，严冬绝不结冰，唯混入锡铅合剂方会滞涩生垢。",
+      "violation_keywords": [
+        "水银冻成冰块",
+        "水银结冰"
+      ]
+    },
+    {
+      "id": "curfew_drum_rule",
+      "domain": "京畿暮鼓宵禁",
+      "constraint": "交子至五更坊门紧闭，无皇城司勘合或司天监急递铜牌不得跨坊驰马。",
+      "violation_keywords": [
+        "夜市灯火通明",
+        "随意策马穿街"
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "gu_swapped_gear",
+      "title": "顾怀舟亲手置入灌铅铜筹延缓开闸",
+      "ground_truth": "顾怀舟为阻止上游暗坝溃决冲毁下游灾民船坞，亲手投下灌铅铜筹令悬闸推迟三刻开启。",
+      "introduced_chapter": 0,
+      "secrecy_level": 0.95,
+      "forbidden_keywords": [
+        "上游暗坝溃决",
+        "灾民船坞",
+        "顾怀舟亲手投下",
+        "救下游船坞"
+      ],
+      "notes": ""
+    },
+    {
+      "fact_id": "pei_forged_seal",
+      "title": "裴执私藏兵部调闸密牌副本",
+      "ground_truth": "裴执早在三日前便截获兵部密牌副本，借浑天仪之案搜查司天监旧档。",
+      "introduced_chapter": 0,
+      "secrecy_level": 0.9,
+      "forbidden_keywords": [
+        "截获兵部密牌",
+        "三日前便截获",
+        "搜查旧档阴谋"
+      ],
+      "notes": ""
+    }
+  ],
+  "hooks": [
+    {
+      "hook_id": "hook_tin_amalgam",
+      "title": "顾怀舟袖口银灰色锡汞霜痕",
+      "planted_chapter": 1,
+      "min_payoff_chapter": 3,
+      "max_payoff_chapter": 4,
+      "salience": 0.92,
+      "status": "paid_off",
+      "plant_evidence": "顾怀舟执灯时苍青袍袖内侧沾有一线银白腻粉，遇热微现金属光泽。",
+      "clues": [
+        "锡铅投入水银溜槽会结出银白汞齐霜痕。"
+      ],
+      "payoff_chapter": 4,
+      "payoff_summary": "沈砚没有当众拆穿裴执，而是把铜版编号、皂靴印和夜筹上的三刻误差摆成一场无声的验算。顾怀舟袖口的锡汞霜痕终于与地宫水银溜槽的记录对上，沈砚由此看出他确实延迟了开闸，却还不知那三刻是在救人还是害人。"
+    },
+    {
+      "hook_id": "hook_lime_footprint",
+      "title": "岁差铜版库生石灰上的半枚皂靴印",
+      "planted_chapter": 1,
+      "min_payoff_chapter": 2,
+      "max_payoff_chapter": 4,
+      "salience": 0.86,
+      "status": "paid_off",
+      "plant_evidence": "防潮生石灰边缘留有制式云头皂靴半掌压痕，鞋底嵌有漕河碎贝壳。",
+      "clues": [
+        "唯有刚从通济渠廊桥入监之人靴底带有碎河贝。"
+      ],
+      "payoff_chapter": 4,
+      "payoff_summary": "沈砚没有当众拆穿裴执，而是把铜版编号、皂靴印和夜筹上的三刻误差摆成一场无声的验算。顾怀舟袖口的锡汞霜痕终于与地宫水银溜槽的记录对上，沈砚由此看出他确实延迟了开闸，却还不知那三刻是在救人还是害人。"
+    }
+  ],
+  "events": [
+    {
+      "event_id": "ev-ch1-1-1",
+      "chapter": 1,
+      "scene": 1,
+      "kind": "plot_milestone",
+      "subject_id": "shen_yan",
+      "predicate": "记录浑天仪与闸期相差三刻",
+      "old_value": "未察觉时间差",
+      "new_value": "已记入夜筹但未公开",
+      "location_id": "hun_tian_tower",
+      "witnesses": [
+        "gu_huaizhou"
+      ],
+      "summary": "沈砚将三刻差记为待查异象。"
+    },
+    {
+      "event_id": "ev-ch2-1-1",
+      "chapter": 2,
+      "scene": 1,
+      "kind": "location_move",
+      "subject_id": "shen_yan",
+      "predicate": "前往岁差铜版库核验旧水位记录",
+      "old_value": "hun_tian_tower",
+      "new_value": "archive_pavilion",
+      "location_id": "archive_pavilion",
+      "witnesses": [
+        "gu_huaizhou"
+      ],
+      "summary": "沈砚与顾怀舟在铜版库查验三刻误差相关旧档。"
+    },
+    {
+      "event_id": "ev-ch2-1-2",
+      "chapter": 2,
+      "scene": 1,
+      "kind": "plot_milestone",
+      "subject_id": "shen_yan",
+      "predicate": "发现铜版库近期有人查档的迹象",
+      "old_value": "只怀疑顾怀舟与仪器误差有关",
+      "new_value": "怀疑另有查档者介入",
+      "location_id": "archive_pavilion",
+      "witnesses": [
+        "gu_huaizhou"
+      ],
+      "summary": "半枚皂靴印与被刮改的铜版编号扩大了调查范围。"
+    },
+    {
+      "event_id": "ev-ch3-3-1",
+      "chapter": 3,
+      "scene": 1,
+      "kind": "location_move",
+      "subject_id": "pei_zhi",
+      "predicate": "moves_to",
+      "old_value": "sluice_gate_bridge",
+      "new_value": "archive_pavilion",
+      "location_id": "archive_pavilion",
+      "witnesses": [
+        "pei_zhi"
+      ],
+      "summary": "裴执返回岁差铜版库，试图确认搜档留下的足印与编号痕迹。"
+    },
+    {
+      "event_id": "ev-ch3-3-2",
+      "chapter": 3,
+      "scene": 1,
+      "kind": "revelation",
+      "subject_id": "pei_zhi",
+      "predicate": "admits_prior_search",
+      "old_value": "对沈砚隐瞒曾先行搜档",
+      "new_value": "承认早于沈砚查过旧档，但未说明密牌副本来源",
+      "location_id": "archive_pavilion",
+      "witnesses": [
+        "shen_yan"
+      ],
+      "summary": "裴执承认先行搜档，令旧档调查从单线追查转为彼此核验。"
+    },
+    {
+      "event_id": "ev-ch3-3-3",
+      "chapter": 3,
+      "scene": 1,
+      "kind": "plot_milestone",
+      "subject_id": "shen_yan",
+      "predicate": "sets_joint_verification",
+      "old_value": "独自追查铜版编号",
+      "new_value": "与裴执约定核验拓片、足印及开闸记录",
+      "location_id": "archive_pavilion",
+      "witnesses": [
+        "pei_zhi"
+      ],
+      "summary": "沈砚将足印线索转化为通往悬闸记录的共同核验计划。"
+    },
+    {
+      "event_id": "ev-ch4-1-1",
+      "chapter": 4,
+      "scene": 1,
+      "kind": "revelation",
+      "subject_id": "gu_huaizhou",
+      "predicate": "admitted_delaying_sluice",
+      "old_value": "未公开承认",
+      "new_value": "承认亲手置入灌铅铜筹，令悬闸延迟三刻",
+      "location_id": "archive_pavilion",
+      "witnesses": [
+        "shen_yan",
+        "pei_zhi"
+      ],
+      "summary": "顾怀舟在沈砚以锡汞霜痕与旧记录对证后，承认自己动过闸筹。"
+    },
+    {
+      "event_id": "ev-ch4-1-2",
+      "chapter": 4,
+      "scene": 1,
+      "kind": "revelation",
+      "subject_id": "pei_zhi",
+      "predicate": "admitted_seal_copy",
+      "old_value": "隐瞒密牌副本来源",
+      "new_value": "承认三日前截获兵部调闸密牌副本并借案搜档",
+      "location_id": "archive_pavilion",
+      "witnesses": [
+        "shen_yan",
+        "gu_huaizhou"
+      ],
+      "summary": "裴执解释皂靴印与被擦拭编号的来由，但暂未交代截牌的全部目的。"
+    },
+    {
+      "event_id": "ev-ch4-1-3",
+      "chapter": 4,
+      "scene": 1,
+      "kind": "plot_milestone",
+      "subject_id": "shen_yan",
+      "predicate": "formed_temporary_inquiry",
+      "old_value": "分别追查异常",
+      "new_value": "与顾怀舟、裴执约定先核验暗坝与船坞水势",
+      "location_id": "archive_pavilion",
+      "witnesses": [
+        "gu_huaizhou",
+        "pei_zhi"
+      ],
+      "summary": "三人把彼此掌握的線索暫時合併，仍保留各自未說出的動機。"
+    }
+  ],
+  "epistemic_transitions": [
+    {
+      "transition_id": "ep_zh_gu_truth",
+      "chapter": 0,
+      "scene": 0,
+      "character_id": "gu_huaizhou",
+      "fact_id": "gu_swapped_gear",
+      "belief": "witnessed",
+      "believed_value": "顾怀舟亲手置入灌铅铜筹，只为拖延三刻保住下游灾民船坞。",
+      "trigger_event_id": "",
+      "rationale": "当事设局者。"
+    },
+    {
+      "transition_id": "ep_zh_shen_misbelief",
+      "chapter": 0,
+      "scene": 0,
+      "character_id": "shen_yan",
+      "fact_id": "gu_swapped_gear",
+      "belief": "misbelieved",
+      "believed_value": "沈砚误以为是皇城司裴执派暗桩潜入地宫破坏枢机，意图构陷司天监。",
+      "trigger_event_id": "",
+      "rationale": "沈砚信赖恩师清名，且见裴执带兵封锁。"
+    },
+    {
+      "transition_id": "ep_zh_pei_secret",
+      "chapter": 0,
+      "scene": 0,
+      "character_id": "pei_zhi",
+      "fact_id": "pei_forged_seal",
+      "belief": "witnessed",
+      "believed_value": "裴执三日前已截获兵部密牌副本。",
+      "trigger_event_id": "",
+      "rationale": "皇城司暗线截获。"
+    },
+    {
+      "transition_id": "ep-ch1-1-1",
+      "chapter": 1,
+      "scene": 2,
+      "character_id": "shen_yan",
+      "fact_id": "gu_swapped_gear",
+      "belief": "suspected",
+      "believed_value": "顾怀舟可能人为推迟了悬闸开启",
+      "trigger_event_id": "",
+      "rationale": "星盘与夜筹相差三刻，且顾怀舟回避追问，但仍无直接证据。"
+    },
+    {
+      "transition_id": "ep-ch2-1-1",
+      "chapter": 2,
+      "scene": 2,
+      "character_id": "shen_yan",
+      "fact_id": "gu_swapped_gear",
+      "belief": "suspected",
+      "believed_value": "顾怀舟可能知道三刻延迟的成因，但尚不能确认他亲手置入灌铅铜筹。",
+      "trigger_event_id": "",
+      "rationale": "旧铜版显示有人为校正痕迹，顾怀舟对关键刻线的回避加重了沈砚的怀疑。"
+    },
+    {
+      "transition_id": "ep-ch2-1-2",
+      "chapter": 2,
+      "scene": 2,
+      "character_id": "shen_yan",
+      "fact_id": "pei_forged_seal",
+      "belief": "misbelieved",
+      "believed_value": "查档者可能是司天监内部奉命复核水位记录的人。",
+      "trigger_event_id": "",
+      "rationale": "登记簿只有临时调阅痕迹，没有显露兵部密牌副本或裴执的身份。"
+    },
+    {
+      "transition_id": "ep-ch3-3-1",
+      "chapter": 3,
+      "scene": 2,
+      "character_id": "pei_zhi",
+      "fact_id": "pei_forged_seal",
+      "belief": "witnessed",
+      "believed_value": "自己三日前截获并私藏了兵部调闸密牌副本，且沈砚已看出自己早于他搜过旧档。",
+      "trigger_event_id": "",
+      "rationale": "裴执清楚副本的来历，也亲历沈砚指出足印方向和编号擦拭痕迹。"
+    },
+    {
+      "transition_id": "ep-ch3-3-2",
+      "chapter": 3,
+      "scene": 2,
+      "character_id": "shen_yan",
+      "fact_id": "pei_forged_seal",
+      "belief": "suspected",
+      "believed_value": "裴执可能持有与兵部调闸有关的拓片或副本，但其来源及真伪未明。",
+      "trigger_event_id": "",
+      "rationale": "裴执承认先行搜档且拒绝交出蜡筒，足以形成怀疑，尚不足以确认密牌副本。"
+    },
+    {
+      "transition_id": "ep-ch4-1-1",
+      "chapter": 4,
+      "scene": 2,
+      "character_id": "shen_yan",
+      "fact_id": "gu_swapped_gear",
+      "belief": "witnessed",
+      "believed_value": "顾怀舟亲手置入灌铅铜筹，延迟悬闸三刻",
+      "trigger_event_id": "",
+      "rationale": "顾怀舟当面承认，且锡汞霜痕与溜槽旧记录相互印证。"
+    },
+    {
+      "transition_id": "ep-ch4-1-2",
+      "chapter": 4,
+      "scene": 2,
+      "character_id": "shen_yan",
+      "fact_id": "pei_forged_seal",
+      "belief": "witnessed",
+      "believed_value": "裴执三日前截获密牌副本，并借浑天仪之案搜查旧档",
+      "trigger_event_id": "",
+      "rationale": "裴执当面承认截牌与搜档，沈砚此前的皂靴印判断得到解释。"
+    }
+  ],
+  "chapters": [
+    {
+      "chapter_num": 1,
+      "title": "霜痕未干 / 暗线试探",
+      "synopsis": "沈砚在观象浑天台发现星盘与水位推演相差三刻，顾怀舟以仪器误差搪塞，却在袖口留下银灰色锡汞霜痕。两人不揭破彼此的试探，沈砚把异常记入夜筹，暂不追问溜槽库里发生过什么。",
+      "pov_character": "shen_yan",
+      "location_id": "hun_tian_tower",
+      "present_characters": [
+        "shen_yan",
+        "gu_huaizhou"
+      ],
+      "arc_phase": "起势·异象植钩",
+      "target_tension": 0.46,
+      "achieved_tension": 0.46,
+      "selected_branch_id": "ch1-b1",
+      "candidate_branches": [
+        {
+          "branch_id": "ch1-b1",
+          "label": "霜痕未干 / 暗线试探",
+          "strategy": "subtext_misdirection",
+          "pov_character": "shen_yan",
+          "present_characters": [
+            "shen_yan",
+            "gu_huaizhou"
+          ],
+          "location_id": "hun_tian_tower",
+          "target_tension": 0.46,
+          "predicted_tension": 0.46,
+          "premise": "沈砚在观象浑天台发现星盘与水位推演相差三刻，顾怀舟以仪器误差搪塞，却在袖口留下银灰色锡汞霜痕。两人不揭破彼此的试探，沈砚把异常记入夜筹，暂不追问溜槽库里发生过什么。",
+          "scene_beats": [
+            {
+              "beat_index": 1,
+              "heading": "错开的星刻",
+              "action": "沈砚以青铜卡尺校验浑天仪，发现星盘推算的开闸时刻比夜筹记录晚了三刻。",
+              "subtext_conflict": "他问的是仪器误差，实际试探顾怀舟是否知道闸期被人为推迟。",
+              "sensory_anchor": "齿轮转动时发出细碎的刮擦声，铜面泛着冷光。",
+              "epistemic_note": "沈砚确认时间差真实存在，但尚不知灌铅铜筹的作用。"
+            },
+            {
+              "beat_index": 2,
+              "heading": "袖口的霜",
+              "action": "顾怀舟来取一页水位抄录，俯身时袖口擦过星盘边缘，露出银灰色锡汞霜痕。",
+              "subtext_conflict": "顾怀舟把霜痕说成旧库湿冷所致；沈砚看见他下意识收袖，却没有当场拆穿。",
+              "sensory_anchor": "潮湿的石阶带着水银般的冷腥气，袖边有一线发亮的灰白。",
+              "epistemic_note": "沈砚对顾怀舟接触过水银溜槽库产生怀疑；锡汞霜痕仍未得到解释。"
+            },
+            {
+              "beat_index": 3,
+              "heading": "夜筹留白",
+              "action": "沈砚在夜筹上并列记下星盘时刻与闸期，故意不补写三刻差值的原因。",
+              "subtext_conflict": "记录既是自保，也是给顾怀舟留出坦白的机会；顾怀舟看见空白，却选择离开。",
+              "sensory_anchor": "竹筹边缘被指腹磨得发涩，墨迹在灯下迟迟不干。",
+              "epistemic_note": "沈砚把异常从偶然误差更新为可能的人为延迟，但没有形成确定指控。"
+            },
+            {
+              "beat_index": 4,
+              "heading": "未出口的追问",
+              "action": "顾怀舟离台前提醒沈砚，今夜不要只看天象，还要留意下游水位；沈砚没有问他为何如此笃定。",
+              "subtext_conflict": "提醒像关切，也像警告；两人都知道对方避开了真正的问题。",
+              "sensory_anchor": "远处渠水撞击闸木，闷声隔着夜雾传来。",
+              "epistemic_note": "沈砚意识到异象可能牵连现实水患，但暂未得知上游暗坝的危险。"
+            }
+          ],
+          "proposed_events": [
+            {
+              "event_id": "ev-ch1-1-1",
+              "chapter": 1,
+              "scene": 1,
+              "kind": "plot_milestone",
+              "subject_id": "shen_yan",
+              "predicate": "记录浑天仪与闸期相差三刻",
+              "old_value": "未察觉时间差",
+              "new_value": "已记入夜筹但未公开",
+              "location_id": "hun_tian_tower",
+              "witnesses": [
+                "gu_huaizhou"
+              ],
+              "summary": "沈砚将三刻差记为待查异象。"
+            }
+          ],
+          "proposed_epistemic": [
+            {
+              "transition_id": "ep-ch1-1-1",
+              "chapter": 1,
+              "scene": 2,
+              "character_id": "shen_yan",
+              "fact_id": "gu_swapped_gear",
+              "belief": "suspected",
+              "believed_value": "顾怀舟可能人为推迟了悬闸开启",
+              "trigger_event_id": "",
+              "rationale": "星盘与夜筹相差三刻，且顾怀舟回避追问，但仍无直接证据。"
+            }
+          ],
+          "hooks_advanced": [
+            "hook_tin_amalgam"
+          ],
+          "hooks_paid_off": [],
+          "hooks_planted": [],
+          "canon_warnings": [],
+          "arbiter_rationale": "以物证和时间差推进异象，保留顾怀舟动机的双重可读性；锡汞霜痕得到清晰铺垫但不提前揭底。代价是外部危机尚未显形，开篇张力主要来自克制的互相试探。",
+          "scores": {
+            "pacing_alignment": 1.0,
+            "foreshadow_relief": 0.0626,
+            "dramatic_irony": 0.28,
+            "arbiter_quality": 0.91,
+            "canon_penalty": 0.0,
+            "composite": 0.6015
+          },
+          "selected": true
+        },
+        {
+          "branch_id": "ch1-b2",
+          "label": "三刻之罪 / 当面对质",
+          "strategy": "high_stakes_revelation",
+          "pov_character": "shen_yan",
+          "present_characters": [
+            "shen_yan",
+            "gu_huaizhou",
+            "pei_zhi"
+          ],
+          "location_id": "sluice_gate_bridge",
+          "target_tension": 0.46,
+          "predicted_tension": 0.46,
+          "premise": "沈砚循着闸期异常赶到通济渠廊桥，当着裴执的面拿三刻延误质问顾怀舟。顾怀舟承认自己投下灌铅铜筹，却只说是为了争取时间；裴执借机亮出密牌副本，把调查方向推向司天监旧档。",
+          "scene_beats": [
+            {
+              "beat_index": 1,
+              "heading": "闸木未启",
+              "action": "沈砚在廊桥核对夜筹与闸门刻线，发现闸机尚未按原定时辰开启，顾怀舟正守在水尺旁。",
+              "subtext_conflict": "沈砚要的是解释，顾怀舟先问他是否看见上游水势，试图把追责转成救急。",
+              "sensory_anchor": "渠水顶着闸木发出沉重震动，桥板间渗出冷水。",
+              "epistemic_note": "沈砚确认延误并非天象误差；顾怀舟的守候暗示他预知水患。"
+            },
+            {
+              "beat_index": 2,
+              "heading": "灌铅铜筹",
+              "action": "沈砚指出三刻差值后，顾怀舟承认亲手把灌铅铜筹投入闸机，令悬闸推迟开启。",
+              "subtext_conflict": "顾怀舟承认行为却没有交代暗坝与灾民船坞，沈砚必须决定先追问还是先处理水势。",
+              "sensory_anchor": "闸机内传来一声迟钝的金属磕响，像有什么重物卡在齿间。",
+              "epistemic_note": "沈砚获知顾怀舟亲手延闸，但只听到不完整动机。"
+            },
+            {
+              "beat_index": 3,
+              "heading": "密牌副本",
+              "action": "裴执出示兵部调闸密牌副本，称延闸可能违令，并要求沈砚交出夜筹与浑天仪记录。",
+              "subtext_conflict": "裴执把程序审查包装成维护军令，实际借事件搜查司天监旧档。",
+              "sensory_anchor": "密牌封蜡在桥灯下泛红，纸边被水汽卷起。",
+              "epistemic_note": "沈砚得知裴执持有密牌副本，但还不知道他三日前已截获此物。"
+            },
+            {
+              "beat_index": 4,
+              "heading": "先救哪一岸",
+              "action": "上游水声骤急，沈砚暂缓交出夜筹，要求三人先确认下游船坞是否需要撤离。",
+              "subtext_conflict": "顾怀舟把沉默当作争取时间，裴执把拖延视作抗命；沈砚在证据与人命之间选择先查水势。",
+              "sensory_anchor": "桥下浮木撞上石墩，碎响被急流吞没。",
+              "epistemic_note": "沈砚意识到闸门争执可能造成现实伤亡，但尚未掌握暗坝溃决的具体情势。"
+            }
+          ],
+          "proposed_events": [
+            {
+              "event_id": "ev-ch1-2-1",
+              "chapter": 1,
+              "scene": 1,
+              "kind": "revelation",
+              "subject_id": "gu_huaizhou",
+              "predicate": "承认投下灌铅铜筹延缓开闸",
+              "old_value": "隐瞒延闸行为",
+              "new_value": "当面承认，动机未尽披露",
+              "location_id": "sluice_gate_bridge",
+              "witnesses": [
+                "shen_yan",
+                "pei_zhi"
+              ],
+              "summary": "顾怀舟在裴执面前承认擅自延闸。"
+            },
+            {
+              "event_id": "ev-ch1-2-2",
+              "chapter": 1,
+              "scene": 1,
+              "kind": "revelation",
+              "subject_id": "pei_zhi",
+              "predicate": "出示兵部调闸密牌副本",
+              "old_value": "密牌副本私藏未示",
+              "new_value": "以密牌启动公开调查",
+              "location_id": "sluice_gate_bridge",
+              "witnesses": [
+                "shen_yan",
+                "gu_huaizhou"
+              ],
+              "summary": "裴执借对质将司天监旧档纳入调查。"
+            }
+          ],
+          "proposed_epistemic": [
+            {
+              "transition_id": "ep-ch1-2-1",
+              "chapter": 1,
+              "scene": 2,
+              "character_id": "shen_yan",
+              "fact_id": "gu_swapped_gear",
+              "belief": "witnessed",
+              "believed_value": "顾怀舟亲手投下灌铅铜筹，令悬闸延后三刻",
+              "trigger_event_id": "",
+              "rationale": "顾怀舟在廊桥当面承认。"
+            },
+            {
+              "transition_id": "ep-ch1-2-2",
+              "chapter": 1,
+              "scene": 2,
+              "character_id": "shen_yan",
+              "fact_id": "pei_forged_seal",
+              "belief": "suspected",
+              "believed_value": "裴执手中的密牌副本来历或有隐情",
+              "trigger_event_id": "",
+              "rationale": "裴执持牌精准介入闸期争端，却未说明何时、如何取得副本。"
+            }
+          ],
+          "hooks_advanced": [],
+          "hooks_paid_off": [],
+          "hooks_planted": [],
+          "canon_warnings": [
+            "Unexplained transit: 顾怀舟 moves from mercury_vault to sluice_gate_bridge without a declared transit event or connected route."
+          ],
+          "arbiter_rationale": "此线最直接地把道德冲突、军令压力与水患风险推到台前，适合快速形成章节钩子；但顾怀舟的延闸秘密在第一章便被坐实，削弱后续悬念，也让裴执的搜档动机暴露得较早。",
+          "scores": {
+            "pacing_alignment": 1.0,
+            "foreshadow_relief": 0.0,
+            "dramatic_irony": 1.0,
+            "arbiter_quality": 0.84,
+            "canon_penalty": 0.35,
+            "composite": 0.5377
+          },
+          "selected": false
+        },
+        {
+          "branch_id": "ch1-b3",
+          "label": "石灰印痕 / 裴执的账本",
+          "strategy": "convergent_escalation",
+          "pov_character": "pei_zhi",
+          "present_characters": [
+            "pei_zhi",
+            "shen_yan"
+          ],
+          "location_id": "archive_pavilion",
+          "target_tension": 0.46,
+          "predicted_tension": 0.46,
+          "premise": "裴执以查验浑天仪旧档为名进入岁差铜版库，发现生石灰上有半枚皂靴印，鞋底纹路似曾在通济渠廊桥见过。沈砚赶到后察觉他搜查的重点不是星象记录，而是某一段被抽走的闸期档案；两人暂时联手追查缺页，却各自隐瞒手中的证据。",
+          "scene_beats": [
+            {
+              "beat_index": 1,
+              "heading": "先到库门的人",
+              "action": "裴执凭调档名目进入岁差铜版库，先检查门闩与柜序，再把兵部密牌副本压在袖内。",
+              "subtext_conflict": "他把奉命查案演成例行公事，真正目标是找到与调闸记录有关的旧档。",
+              "sensory_anchor": "库中石灰粉浮在斜光里，铜版边缘泛着冷绿。",
+              "epistemic_note": "裴执清楚自己持有副本，却不让库吏或旁人看见。"
+            },
+            {
+              "beat_index": 2,
+              "heading": "半枚皂靴印",
+              "action": "裴执发现生石灰上有半枚皂靴印，印痕朝向一组标记闸期的铜版柜，边缘被新近踩乱。",
+              "subtext_conflict": "这痕迹可能指向潜入者，也可能是他自己的搜查行动留下的遮掩机会。",
+              "sensory_anchor": "石灰干涩地粘在靴底，空气里有刺鼻粉尘味。",
+              "epistemic_note": "裴执确认有人近期接近闸期铜版，但无法仅凭鞋印判断身份。"
+            },
+            {
+              "beat_index": 3,
+              "heading": "被抽走的一页",
+              "action": "沈砚到库后发现闸期目录缺了一页；裴执立刻问他是否带来浑天仪的误差记录。",
+              "subtext_conflict": "沈砚察觉裴执的问题过于精准，却不知他早已截获密牌副本；裴执则试探沈砚手里是否有独立证据。",
+              "sensory_anchor": "空出来的纸槽比周围更亮，留下新刮过的纤维毛边。",
+              "epistemic_note": "沈砚判断档案缺页与闸期异常相关；裴执判断沈砚可能掌握未入档的观测记录。"
+            },
+            {
+              "beat_index": 4,
+              "heading": "各自留下记号",
+              "action": "两人约定封存现场、次日核对铜版编号，裴执暗中记下靴印朝向，沈砚则把缺页位置刻进卡尺背面。",
+              "subtext_conflict": "合作只是暂时的：双方都在为未来追责保留独立证据。",
+              "sensory_anchor": "卡尺尖端划过铜面，留下一道几乎看不见的细痕。",
+              "epistemic_note": "两人都把异常从单点失误更新为有人主动改动或搜查旧档，但彼此尚未互信。"
+            }
+          ],
+          "proposed_events": [
+            {
+              "event_id": "ev-ch1-3-1",
+              "chapter": 1,
+              "scene": 1,
+              "kind": "plot_milestone",
+              "subject_id": "pei_zhi",
+              "predicate": "在岁差铜版库发现闸期柜旁的新近皂靴印",
+              "old_value": "未确认有人进入铜版库",
+              "new_value": "发现半枚新近鞋印并封存线索",
+              "location_id": "archive_pavilion",
+              "witnesses": [
+                "shen_yan"
+              ],
+              "summary": "裴执与沈砚发现铜版库有人近期接近闸期档案。"
+            },
+            {
+              "event_id": "ev-ch1-3-2",
+              "chapter": 1,
+              "scene": 1,
+              "kind": "plot_milestone",
+              "subject_id": "shen_yan",
+              "predicate": "记录闸期目录缺页位置",
+              "old_value": "未发现档案缺失",
+              "new_value": "已私下记录缺页位置",
+              "location_id": "archive_pavilion",
+              "witnesses": [
+                "pei_zhi"
+              ],
+              "summary": "沈砚留存档案缺页线索，未交由裴执独自保管。"
+            }
+          ],
+          "proposed_epistemic": [
+            {
+              "transition_id": "ep-ch1-3-1",
+              "chapter": 1,
+              "scene": 2,
+              "character_id": "pei_zhi",
+              "fact_id": "gu_swapped_gear",
+              "belief": "suspected",
+              "believed_value": "有人为改变悬闸时刻，顾怀舟可能涉入",
+              "trigger_event_id": "",
+              "rationale": "闸期档案遭到搜查且浑天仪记录出现时间差，但裴执尚无直接证据指向顾怀舟。"
+            },
+            {
+              "transition_id": "ep-ch1-3-2",
+              "chapter": 1,
+              "scene": 2,
+              "character_id": "shen_yan",
+              "fact_id": "pei_forged_seal",
+              "belief": "misbelieved",
+              "believed_value": "裴执可能只是奉命核对档案，并未私藏调闸密牌副本",
+              "trigger_event_id": "",
+              "rationale": "裴执没有出示密牌，沈砚将其精准追问暂时理解为办案经验。"
+            }
+          ],
+          "hooks_advanced": [
+            "hook_lime_footprint"
+          ],
+          "hooks_paid_off": [],
+          "hooks_planted": [],
+          "canon_warnings": [
+            "Unexplained transit: 沈砚 moves from hun_tian_tower to archive_pavilion without a declared transit event or connected route."
+          ],
+          "arbiter_rationale": "转以裴执视角开篇，让制度调查先于个人冲突登场，并推进铜版库鞋印线索；沈砚与裴执的有限合作能自然汇合到后续主线。代价是顾怀舟的情感与动机退居幕后，读者对闸期异常的判断更多依赖档案线索。",
+          "scores": {
+            "pacing_alignment": 1.0,
+            "foreshadow_relief": 0.0586,
+            "dramatic_irony": 0.58,
+            "arbiter_quality": 0.89,
+            "canon_penalty": 0.35,
+            "composite": 0.4913
+          },
+          "selected": false
+        }
+      ],
+      "context_pack": {
+        "chapter": 1,
+        "pov_character": "shen_yan",
+        "budget_chars": 6400,
+        "used_chars": 660,
+        "aspect_coverage": 1.0,
+        "pairwise_redundancy": 0.0437,
+        "authorized_fact_ids": [],
+        "misbelieved_fact_ids": [
+          "gu_swapped_gear"
+        ],
+        "masked_secret_ids": [
+          "gu_swapped_gear",
+          "pei_forged_seal"
+        ],
+        "spans": [
+          {
+            "span_id": "hook:hook_tin_amalgam",
+            "source_kind": "foreshadow_hook",
+            "source_ref": "hook_tin_amalgam",
+            "heading": "Chekhov Hook (open, urgency=0.08) — 顾怀舟袖口银灰色锡汞霜痕",
+            "content": "Planted Ch.1: 顾怀舟执灯时苍青袍袖内侧沾有一线银白腻粉，遇热微现金属光泽。 Clues: 锡铅投入水银溜槽会结出银白汞齐霜痕。",
+            "char_len": 70,
+            "relevance": 0.5,
+            "marginal_gain": 0.7028,
+            "entities_covered": [
+              "hook_tin_amalgam"
+            ]
+          },
+          {
+            "span_id": "char:shen_yan",
+            "source_kind": "character_state",
+            "source_ref": "shen_yan",
+            "heading": "POV Character — 沈砚",
+            "content": "Role: protagonist (司天监正八品灵台郎·机关校勘官). Voice: 冷静缜密，习惯用卡尺刻度、铜齿磨损纹路与水声流速判断人心真伪。 Current Location: hun_tian_tower | Status: active | Inventory: bronze_caliper, night_tally. Goals: 查明冬至夜浑天仪迟滞三刻的真凶; 守住通济渠下游三万漕工性命",
+            "char_len": 205,
+            "relevance": 0.55,
+            "marginal_gain": 0.8441,
+            "entities_covered": [
+              "shen_yan",
+              "hun_tian_tower"
+            ]
+          },
+          {
+            "span_id": "misbelief:gu_swapped_gear",
+            "source_kind": "pov_misbelief",
+            "source_ref": "gu_swapped_gear",
+            "heading": "POV False Belief — 顾怀舟亲手置入灌铅铜筹延缓开闸",
+            "content": "POV currently believes: 沈砚误以为是皇城司裴执派暗桩潜入地宫破坏枢机，意图构陷司天监。",
+            "char_len": 55,
+            "relevance": 0.48,
+            "marginal_gain": 0.4918,
+            "entities_covered": [
+              "gu_swapped_gear",
+              "shen_yan"
+            ]
+          },
+          {
+            "span_id": "loc:hun_tian_tower",
+            "source_kind": "location",
+            "source_ref": "hun_tian_tower",
+            "heading": "Location — 观象浑天台",
+            "content": "三层楠木飞檐笼罩青铜浑象，昼夜回荡水斗滴漏与枢轮咬合声。 Access constraint: 当值灵台郎与少监凭牙牌出入。",
+            "char_len": 62,
+            "relevance": 0.4,
+            "marginal_gain": 0.3963,
+            "entities_covered": [
+              "hun_tian_tower"
+            ]
+          },
+          {
+            "span_id": "char:gu_huaizhou",
+            "source_kind": "character_state",
+            "source_ref": "gu_huaizhou",
+            "heading": "Character — 顾怀舟",
+            "content": "Role: deuteragonist (司天监少监·水运仪总造官). Voice: 温厚持重，言辞简古，右手指节常年沾有朱砂与铜绿。 Current Location: mercury_vault | Status: active | Inventory: tortoise_copper_seal, cipher_almanac. Goals: 赶在冰凌封河前掩护通济渠暗闸泄洪; 隐瞒私换枢机母轮之事",
+            "char_len": 203,
+            "relevance": 0.35,
+            "marginal_gain": 0.4349,
+            "entities_covered": [
+              "gu_huaizhou",
+              "mercury_vault"
+            ]
+          },
+          {
+            "span_id": "rule:mercury_freeze_rule",
+            "source_kind": "world_rule",
+            "source_ref": "mercury_freeze_rule",
+            "heading": "World Invariant — 水银恒流机关",
+            "content": "浑天仪以地宫水银定重驱动，严冬绝不结冰，唯混入锡铅合剂方会滞涩生垢。",
+            "char_len": 34,
+            "relevance": 0.25,
+            "marginal_gain": 0.2387,
+            "entities_covered": [
+              "mercury_freeze_rule"
+            ]
+          },
+          {
+            "span_id": "rule:curfew_drum_rule",
+            "source_kind": "world_rule",
+            "source_ref": "curfew_drum_rule",
+            "heading": "World Invariant — 京畿暮鼓宵禁",
+            "content": "交子至五更坊门紧闭，无皇城司勘合或司天监急递铜牌不得跨坊驰马。",
+            "char_len": 31,
+            "relevance": 0.25,
+            "marginal_gain": 0.2245,
+            "entities_covered": [
+              "curfew_drum_rule"
+            ]
+          }
+        ]
+      },
+      "initial_draft": "青铜卡尺的齿尖嵌进星盘孔隙时，发出轻微的刮擦声。沈砚指尖推着滑块，把刻度线对准浑天仪中央的枢轮齿槽——正八刻。他翻开夜筹，墨迹已干透的“五刻”二字下压着半枚指印。竹筹边缘被指腹磨得发涩，他用卡尺尾端刮了刮，留下一道白痕。\n\n水斗滴漏声断续传来，像有人数着台阶往下走。沈砚抬头看浑象，青铜天球上刻着的二十八宿在灯下泛着冷光。他松开卡尺，齿尖弹回原位时又响了一声。\n\n“星盘与夜筹差了三刻。”他说。\n\n顾怀舟正站在三层台阶下整理铜灯架，火苗被穿堂风压得一矮。他听见声音才仰起脸，右手指节上那点朱砂在灯下显出暗红。“今冬水银滞涩，”他声音不高，像怕惊扰了塔顶的铜鹤，“旧库潮气渗进溜槽，枢轮咬合迟半拍，星盘自然要缓。”\n\n沈砚没接话。他把卡尺收进青皮鞘里，指腹在夜筹空白处摩挲了一下。那上面还剩三刻的格子未填，墨色比别处浅些，像是刚干不久的水渍。\n\n顾怀舟没动，只垂手把铜灯往前递了半寸。灯焰忽然扬起，照亮他袖口内侧一道银灰的痕迹。那线灰白附着在苍青布料上，细看有金属光泽，像水银混进锡粉后结出的霜。沈砚目光掠过去时，顾怀舟已把袖子往里收了半寸，动作自然得如同拂去灯罩上的浮灰。\n\n“少监昨夜在溜槽库？”沈砚问。\n\n“巡库。”顾怀舟答得干脆，袖口那线银灰在火光里一闪，又隐没在袖褶深处，“铜筹松了，重灌了铅。”\n\n沈砚把夜筹合上。竹片相碰的闷响里，他看见顾怀舟右袖内侧的补丁——颜色比外层深，针脚细密，边角处微微凸起，像是夹着什么东西。他没问铅怎么灌进铜筹的，也没问为什么灌。\n\n“下游水位如何？”他换了个问法。\n\n“已到警戒线。”顾怀舟转身往石阶走，木底靴踩在潮湿的石板上，发出滞涩的声响。远处传来闷响，是渠水撞在闸木上，隔着夜雾传上来，像有头困兽在暗处撞门。\n\n“今夜不要只看天象。”顾怀舟停在第二层台阶，没回头，“留意下游水位。”\n\n沈砚没应声。他看着顾怀舟的手按在腰间龟钮铜印上，指节蜷了一下，又松开。那印是司天监少监的信物，印钮乌龟的腹甲纹路被摩挲得发亮。\n\n石阶尽头的门轴吱呀一声开启，冷风卷着水银的腥气扑上来。沈砚低头看夜筹，墨迹在灯下还带着湿意。他用卡尺尾端在“星盘八刻”与“闸期五刻”之间划了一道，没补写原因。竹筹边缘的白痕更宽了，指腹摩挲上去，涩得发紧。",
+      "final_prose": "青铜卡尺的齿尖嵌进星盘孔隙时，发出轻微的刮擦声。沈砚指尖推着滑块，把刻度线对准浑天仪中央的枢轮齿槽——正八刻。他翻开夜筹，墨迹已干透的\"五刻\"二字下压着半枚指印。竹筹边缘被指腹磨得发涩，他用卡尺尾端刮了刮，留下一道白痕。\n\n水斗滴漏声断续传来，像有人数着台阶往下走。沈砚抬头看浑象，青铜天球上刻着的二十八宿在灯下泛着冷光。他松开卡尺，齿尖弹回原位时又响了一声。\n\n\"星盘与夜筹差了三刻。\"他说。\n\n顾怀舟正站在三层台阶下整理铜灯架，火苗被穿堂风压得一矮。他听见声音才仰起脸，右手指节上那点朱砂在灯下显出暗红。\"今冬水银滞涩，\"他声音不高，像怕惊扰了塔顶的铜鹤，\"旧库潮气渗进溜槽，枢轮咬合迟半拍，星盘自然要缓。\"\n\n沈砚没接话。他把卡尺收进青皮鞘里，指腹在夜筹空白处摩挲了一下。那上面还剩三刻的格子未填，墨色比别处浅些，像是刚干不久的水渍。\n\n顾怀舟没动，只垂手把铜灯往前递了半寸。灯焰忽然扬起，照亮他袖口内侧一道银灰的痕迹。那线灰白附着在苍青布料上，细看有金属光泽，像水银混进锡粉后结出的霜。沈砚目光掠过去时，顾怀舟已把袖子往里收了半寸，动作自然得如同拂去灯罩上的浮灰。\n\n\"少监昨夜在溜槽库？\"沈砚问。\n\n\"巡库。\"顾怀舟答得干脆，袖口那线银灰在火光里一闪，又隐没在袖褶深处，\"铜筹松了，处置过了。\"\n\n沈砚把夜筹合上。竹片相碰的闷响里，他看见顾怀舟右袖内侧的补丁——颜色比外层深，针脚细密，边角处微微凸起，像是夹着什么东西。他没问铜筹是怎么处置的，也没问为什么处置。\n\n\"下游水位如何？\"他换了个问法。\n\n\"已到警戒线。\"顾怀舟转身往石阶走，木底靴踩在潮湿的石板上，发出滞涩的声响。远处传来闷响，是渠水撞在闸木上，隔着夜雾传上来，像有头困兽在暗处撞门。\n\n\"今夜不要只看天象。\"顾怀舟停在第二层台阶，没回头，\"留意下游水位。\"\n\n沈砚没应声。他看着顾怀舟的手按在腰间龟钮铜印上，指节蜷了一下，又松开。那印是司天监少监的信物，印钮乌龟的腹甲纹路被摩挲得发亮。\n\n石阶尽头的门轴吱呀一声开启，冷风卷着水银的腥气扑上来。沈砚低头看夜筹，墨迹在灯下还带着湿意。他用卡尺尾端在\"星盘八刻\"与\"闸期五刻\"之间划了一道，没补写原因。竹筹边缘的白痕更宽了，指腹摩挲上去，涩得发紧。",
+      "audit_passed": true,
+      "audit_rounds": 2,
+      "audit_findings": [
+        {
+          "finding_id": "llm-atropos-r1-1",
+          "round_found": 1,
+          "severity": "blocking",
+          "category": "epistemic_leak",
+          "title": "沈砚推断顾怀舟重灌铜筹的具体操作",
+          "evidence_excerpt": "“铜筹松了，重灌了铅。”",
+          "violated_ref": "[gu_swapped_gear] 顾怀舟亲手置入灌铅铜筹延缓开闸",
+          "explanation": "这句让沈砚得知顾怀舟重灌了铅的铜筹；结合前文星盘与夜筹相差三刻，以及顾怀舟提醒留意下游水位，文本已把被禁的延缓开闸操作指向顾怀舟。场景没有给出沈砚获得这一信息的独立依据。",
+          "surgical_directive": "删去或改写“重灌了铅”，避免揭示顾怀舟对铜筹的具体操作及其与闸期差异的关联。",
+          "resolved": true
+        },
+        {
+          "finding_id": "llm-atropos-r1-2",
+          "round_found": 1,
+          "severity": "advisory",
+          "category": "epistemic_leak",
+          "title": "腰间龟钮铜印与既有库存不符",
+          "evidence_excerpt": "“他看着顾怀舟的手按在腰间龟钮铜印上”",
+          "violated_ref": "PRIOR CANON STATE: gu_huaizhou inventory=['tortoise_copper_seal', 'cipher_almana",
+          "explanation": "既有状态将龟钮铜印列为顾怀舟持有物，而非沈砚持有。此处明确写顾怀舟按着该印，符合库存归属；但印被称为“司天监少监的信物”，并未说明是他的铜印还是另一枚同类信物，因此不能据此认定库存矛盾。",
+          "surgical_directive": "无需修改；仅在后文明确出现第二枚铜印或转移持有者时，补足交接依据。",
+          "resolved": true
+        }
+      ],
+      "style_metrics": {
+        "length_units": 791,
+        "paragraph_count": 14,
+        "sentence_count": 40,
+        "sentence_length_cv": 0.5626,
+        "dialogue_ratio": 0.1369,
+        "cliche_hits": 0,
+        "banned_matches": []
+      },
+      "events_committed": [
+        {
+          "event_id": "ev-ch1-1-1",
+          "chapter": 1,
+          "scene": 1,
+          "kind": "plot_milestone",
+          "subject_id": "shen_yan",
+          "predicate": "记录浑天仪与闸期相差三刻",
+          "old_value": "未察觉时间差",
+          "new_value": "已记入夜筹但未公开",
+          "location_id": "hun_tian_tower",
+          "witnesses": [
+            "gu_huaizhou"
+          ],
+          "summary": "沈砚将三刻差记为待查异象。"
+        }
+      ],
+      "epistemic_committed": [
+        {
+          "transition_id": "ep-ch1-1-1",
+          "chapter": 1,
+          "scene": 2,
+          "character_id": "shen_yan",
+          "fact_id": "gu_swapped_gear",
+          "belief": "suspected",
+          "believed_value": "顾怀舟可能人为推迟了悬闸开启",
+          "trigger_event_id": "",
+          "rationale": "星盘与夜筹相差三刻，且顾怀舟回避追问，但仍无直接证据。"
+        }
+      ],
+      "hooks_updated": [
+        "hook_tin_amalgam"
+      ],
+      "prev_merkle_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "merkle_hash": "ea62ef89b12e6a017d4b5ec00b1702d341694b5654a1aedf1a14945d884a65b9",
+      "committed_at": "2026-12-05T23:49:12+00:00",
+      "call_traces": [
+        {
+          "call_id": "6380d1e11b",
+          "stage": "ch1_lachesis_branches",
+          "agent_role": "lachesis",
+          "public_model": "gpt-5.6-sol",
+          "attempts": 1,
+          "latency_ms": 73589.77,
+          "prompt_chars": 2524,
+          "response_chars": 8461,
+          "status_code": 200,
+          "error_kind": null
+        },
+        {
+          "call_id": "b95ea6a803",
+          "stage": "ch1_draft",
+          "agent_role": "clotho",
+          "public_model": "claude-sonnet-5",
+          "attempts": 1,
+          "latency_ms": 6610.36,
+          "prompt_chars": 2435,
+          "response_chars": 934,
+          "status_code": 200,
+          "error_kind": null
+        },
+        {
+          "call_id": "e2bdfd9bfb",
+          "stage": "ch1_atropos_audit_r1",
+          "agent_role": "atropos",
+          "public_model": "gpt-5.6-sol",
+          "attempts": 1,
+          "latency_ms": 9060.67,
+          "prompt_chars": 1992,
+          "response_chars": 727,
+          "status_code": 200,
+          "error_kind": null
+        },
+        {
+          "call_id": "fc5dc531df",
+          "stage": "ch1_surgical_repair",
+          "agent_role": "clotho",
+          "public_model": "claude-sonnet-5",
+          "attempts": 1,
+          "latency_ms": 6365.84,
+          "prompt_chars": 1410,
+          "response_chars": 935,
+          "status_code": 200,
+          "error_kind": null
+        },
+        {
+          "call_id": "5551918577",
+          "stage": "ch1_atropos_audit_r2",
+          "agent_role": "atropos",
+          "public_model": "gpt-5.6-sol",
+          "attempts": 1,
+          "latency_ms": 6206.44,
+          "prompt_chars": 1993,
+          "response_chars": 16,
+          "status_code": 200,
+          "error_kind": null
+        }
+      ]
+    },
+    {
+      "chapter_num": 2,
+      "title": "《石灰留痕》/ 暗线试探",
+      "synopsis": "沈砚追查夜筹所记的三刻误差，转入岁差铜版库核验旧水位记录，顾怀舟则以借阅旧档为由先一步赶到。半枚皂靴印和一处被擦拭过的铜版编号让沈砚意识到，眼前的异常可能不只关乎顾怀舟，却仍无法判定谁在借案搜档。",
+      "pov_character": "shen_yan",
+      "location_id": "archive_pavilion",
+      "present_characters": [
+        "shen_yan",
+        "gu_huaizhou"
+      ],
+      "arc_phase": "承转·认知错位",
+      "target_tension": 0.713,
+      "achieved_tension": 0.713,
+      "selected_branch_id": "ch2-b1",
+      "candidate_branches": [
+        {
+          "branch_id": "ch2-b1",
+          "label": "《石灰留痕》/ 暗线试探",
+          "strategy": "subtext_misdirection",
+          "pov_character": "shen_yan",
+          "present_characters": [
+            "shen_yan",
+            "gu_huaizhou"
+          ],
+          "location_id": "archive_pavilion",
+          "target_tension": 0.713,
+          "predicted_tension": 0.713,
+          "premise": "沈砚追查夜筹所记的三刻误差，转入岁差铜版库核验旧水位记录，顾怀舟则以借阅旧档为由先一步赶到。半枚皂靴印和一处被擦拭过的铜版编号让沈砚意识到，眼前的异常可能不只关乎顾怀舟，却仍无法判定谁在借案搜档。",
+          "scene_beats": [
+            {
+              "beat_index": 1,
+              "heading": "铜版库的半枚鞋印",
+              "action": "沈砚以青铜卡尺量取生石灰上的半枚皂靴印，发现鞋跟朝向库门，旁边却没有对应的入库脚印。",
+              "subtext_conflict": "他不问顾怀舟为何先到，只把卡尺递过去；顾怀舟接过时避开了沈砚的目光。",
+              "sensory_anchor": "干石灰在卡尺尖端簌簌落下，库中铜锈气压着冷意。",
+              "epistemic_note": "沈砚确认有人在近期接近铜版库，但还不能确定来者身份或目的。"
+            },
+            {
+              "beat_index": 2,
+              "heading": "被擦掉的编号",
+              "action": "两人对照旧水位刻度，找到一块编号被刮去一角的铜版；残存刻痕显示，三刻延迟曾被记录为一次人为校正。",
+              "subtext_conflict": "顾怀舟称这是旧例，沈砚却发现他准确避开了那条最能说明改动时间的刻线。",
+              "sensory_anchor": "灯焰映在铜面上，刮痕像一线发暗的水纹。",
+              "epistemic_note": "沈砚开始怀疑延迟并非仪器误差，但尚未获知顾怀舟亲手投下铜筹。"
+            },
+            {
+              "beat_index": 3,
+              "heading": "借来的钥匙",
+              "action": "库吏送来登记簿，记载有人凭临时调阅凭据查过相邻档架；沈砚抄下印泥缺口，顾怀舟则建议先封存铜版。",
+              "subtext_conflict": "沈砚把封存说成保护证据，顾怀舟听出其中也包含对自己的防备，却没有反驳。",
+              "sensory_anchor": "印泥的涩味混着旧纸潮气，登记页边缘留下新鲜的指印。",
+              "epistemic_note": "沈砚得知另有一名未明身份的查档者，顾怀舟察觉沈砚已把调查范围从自己身上移开。"
+            },
+            {
+              "beat_index": 4,
+              "heading": "夜筹添一笔",
+              "action": "离库后，沈砚在夜筹上并列记下三刻延迟、刮除编号和半枚鞋印，没有写下顾怀舟的名字。",
+              "subtext_conflict": "这份克制既为保留合作余地，也让顾怀舟无法判断自己是否已经暴露。",
+              "sensory_anchor": "竹筹边缘硌着指腹，远处渠水撞闸的声响迟了半拍。",
+              "epistemic_note": "沈砚把顾怀舟从单一嫌疑人改判为关键知情者，但仍保留多个解释。"
+            }
+          ],
+          "proposed_events": [
+            {
+              "event_id": "ev-ch2-1-1",
+              "chapter": 2,
+              "scene": 1,
+              "kind": "location_move",
+              "subject_id": "shen_yan",
+              "predicate": "前往岁差铜版库核验旧水位记录",
+              "old_value": "hun_tian_tower",
+              "new_value": "archive_pavilion",
+              "location_id": "archive_pavilion",
+              "witnesses": [
+                "gu_huaizhou"
+              ],
+              "summary": "沈砚与顾怀舟在铜版库查验三刻误差相关旧档。"
+            },
+            {
+              "event_id": "ev-ch2-1-2",
+              "chapter": 2,
+              "scene": 1,
+              "kind": "plot_milestone",
+              "subject_id": "shen_yan",
+              "predicate": "发现铜版库近期有人查档的迹象",
+              "old_value": "只怀疑顾怀舟与仪器误差有关",
+              "new_value": "怀疑另有查档者介入",
+              "location_id": "archive_pavilion",
+              "witnesses": [
+                "gu_huaizhou"
+              ],
+              "summary": "半枚皂靴印与被刮改的铜版编号扩大了调查范围。"
+            }
+          ],
+          "proposed_epistemic": [
+            {
+              "transition_id": "ep-ch2-1-1",
+              "chapter": 2,
+              "scene": 2,
+              "character_id": "shen_yan",
+              "fact_id": "gu_swapped_gear",
+              "belief": "suspected",
+              "believed_value": "顾怀舟可能知道三刻延迟的成因，但尚不能确认他亲手置入灌铅铜筹。",
+              "trigger_event_id": "",
+              "rationale": "旧铜版显示有人为校正痕迹，顾怀舟对关键刻线的回避加重了沈砚的怀疑。"
+            },
+            {
+              "transition_id": "ep-ch2-1-2",
+              "chapter": 2,
+              "scene": 2,
+              "character_id": "shen_yan",
+              "fact_id": "pei_forged_seal",
+              "belief": "misbelieved",
+              "believed_value": "查档者可能是司天监内部奉命复核水位记录的人。",
+              "trigger_event_id": "",
+              "rationale": "登记簿只有临时调阅痕迹，没有显露兵部密牌副本或裴执的身份。"
+            }
+          ],
+          "hooks_advanced": [
+            "hook_lime_footprint",
+            "hook_tin_amalgam"
+          ],
+          "hooks_paid_off": [],
+          "hooks_planted": [],
+          "canon_warnings": [],
+          "arbiter_rationale": "延续双人试探，同时让铜版库足迹推动第二条调查线；石灰印记得到实质推进却不揭晓来者，锡汞霜痕继续作为顾怀舟涉入水银溜槽的延后线索。代价是本章外部行动较少，张力主要依靠信息差维持。",
+          "scores": {
+            "pacing_alignment": 1.0,
+            "foreshadow_relief": 0.3002,
+            "dramatic_irony": 0.3,
+            "arbiter_quality": 0.9,
+            "canon_penalty": 0.0,
+            "composite": 0.6641
+          },
+          "selected": true
+        },
+        {
+          "branch_id": "ch2-b3",
+          "label": "《密牌过渠》/ 裴执视角",
+          "strategy": "convergent_escalation",
+          "pov_character": "pei_zhi",
+          "present_characters": [
+            "pei_zhi",
+            "shen_yan"
+          ],
+          "location_id": "sluice_gate_bridge",
+          "target_tension": 0.713,
+          "predicted_tension": 0.713,
+          "premise": "裴执在悬闸廊桥等候查验机会，袖中藏着早已截获的兵部密牌副本，真正要找的是能牵出司天监旧档的证据。沈砚匆匆赶来索取闸簿，裴执借他的急切确认水位偏差确实存在，却也察觉沈砚正在循着一条不受自己控制的线索追查顾怀舟。",
+          "scene_beats": [
+            {
+              "beat_index": 1,
+              "heading": "蜡筒里的副本",
+              "action": "裴执在桥柱阴影下检查蜡筒中的密牌副本，确认封纹足以支撑查验，却不打算让值守官知道自己三日前便已截获它。",
+              "subtext_conflict": "他把搜查说成奉命办事，心里盘算的却是借水闸偏差打开司天监旧档。",
+              "sensory_anchor": "蜡筒在掌心受热发软，渠水敲击桥墩的节奏忽快忽慢。",
+              "epistemic_note": "裴执确信自己握有足以启动搜查的凭据，却尚未知道沈砚已记录三刻误差。"
+            },
+            {
+              "beat_index": 2,
+              "heading": "沈砚来讨闸簿",
+              "action": "沈砚抵桥后要求调阅完整闸簿，称浑天仪推演与水位差了三刻；裴执只递出经过摘录的记录页。",
+              "subtext_conflict": "裴执想把沈砚变成搜查旧档的证人，沈砚则只想确认闸门何时被延迟。",
+              "sensory_anchor": "纸页边角被渠风吹得拍打石栏，墨迹仍带着湿亮。",
+              "epistemic_note": "裴执确认沈砚掌握真实偏差，却误判沈砚愿意配合自己的查档计划。"
+            },
+            {
+              "beat_index": 3,
+              "heading": "封纹对不上",
+              "action": "沈砚注意到公文封纹与抄页上的骑缝印缺了一道细线，当面要求看原件；裴执用查验权限暂时压下争执。",
+              "subtext_conflict": "沈砚不揭穿裴执，只把问题记在夜筹上；裴执第一次意识到这个司天监官员不会轻易接受被安排的解释。",
+              "sensory_anchor": "指尖刮过纸上凸起的印痕，留下干燥的涩感。",
+              "epistemic_note": "沈砚开始怀疑授权材料不完整，但还不能确认裴执私藏了密牌副本。"
+            },
+            {
+              "beat_index": 4,
+              "heading": "上游回报未至",
+              "action": "值守人迟迟没有送来上游水情，裴执下令继续封存闸簿；沈砚趁争执间隙抄下最后一栏开闸时间。",
+              "subtext_conflict": "裴执要拖住证据以控制调查方向，沈砚的抄录则让记录不再只由裴执掌握。",
+              "sensory_anchor": "桥下水面发黑，远处闸链摩擦声突然停顿。",
+              "epistemic_note": "两人都意识到水患风险正在增加，却各自把对方视为证据争夺中的障碍。"
+            }
+          ],
+          "proposed_events": [
+            {
+              "event_id": "ev-ch2-3-1",
+              "chapter": 2,
+              "scene": 1,
+              "kind": "location_move",
+              "subject_id": "shen_yan",
+              "predicate": "前往悬闸廊桥索取完整闸簿",
+              "old_value": "hun_tian_tower",
+              "new_value": "sluice_gate_bridge",
+              "location_id": "sluice_gate_bridge",
+              "witnesses": [
+                "pei_zhi"
+              ],
+              "summary": "沈砚带着三刻误差记录向裴执索取原始闸簿。"
+            },
+            {
+              "event_id": "ev-ch2-3-2",
+              "chapter": 2,
+              "scene": 1,
+              "kind": "plot_milestone",
+              "subject_id": "pei_zhi",
+              "predicate": "以兵部密牌副本启动对司天监旧档的查验布局",
+              "old_value": "私藏副本，尚未公开用途",
+              "new_value": "借闸簿偏差试探沈砚并控制查档节奏",
+              "location_id": "sluice_gate_bridge",
+              "witnesses": [
+                "shen_yan"
+              ],
+              "summary": "裴执把调查重点从水闸事故延伸到司天监旧档。"
+            },
+            {
+              "event_id": "ev-ch2-3-3",
+              "chapter": 2,
+              "scene": 1,
+              "kind": "item_transfer",
+              "subject_id": "pei_zhi",
+              "predicate": "向沈砚出示闸簿摘录而非原簿",
+              "old_value": "闸簿由值守人员保管",
+              "new_value": "沈砚取得摘录，原簿仍受裴执控制",
+              "location_id": "sluice_gate_bridge",
+              "witnesses": [
+                "shen_yan"
+              ],
+              "summary": "不完整记录让沈砚产生新的疑心，同时保留双方对证据的争夺。"
+            }
+          ],
+          "proposed_epistemic": [
+            {
+              "transition_id": "ep-ch2-3-1",
+              "chapter": 2,
+              "scene": 2,
+              "character_id": "pei_zhi",
+              "fact_id": "gu_swapped_gear",
+              "belief": "suspected",
+              "believed_value": "三刻延迟可能是人为造成，但尚不能确定是顾怀舟所为。",
+              "trigger_event_id": "",
+              "rationale": "沈砚提出浑天仪与水位相差三刻，裴执没有亲见投筹，也未获得顾怀舟承认。"
+            },
+            {
+              "transition_id": "ep-ch2-3-2",
+              "chapter": 2,
+              "scene": 2,
+              "character_id": "shen_yan",
+              "fact_id": "pei_forged_seal",
+              "belief": "suspected",
+              "believed_value": "裴执手中的查验依据可能经过删改或并非完整原件。",
+              "trigger_event_id": "",
+              "rationale": "封纹与骑缝印存在细微不一致，但沈砚没有见到被截获的兵部密牌副本。"
+            }
+          ],
+          "hooks_advanced": [
+            "hook_lime_footprint"
+          ],
+          "hooks_paid_off": [],
+          "hooks_planted": [],
+          "canon_warnings": [],
+          "arbiter_rationale": "转入裴执视角，把密牌副本从背景事实转化为主动的调查策略，形成与沈砚查找真相相反的证据控制线。顾怀舟仍不在场，能保留其动机谜面；代价是锡汞霜痕在本章只留作远端伏笔，情绪重心从双人试探转向程序与权力角力。",
+          "scores": {
+            "pacing_alignment": 1.0,
+            "foreshadow_relief": 0.145,
+            "dramatic_irony": 0.28,
+            "arbiter_quality": 0.89,
+            "canon_penalty": 0.0,
+            "composite": 0.6173
+          },
+          "selected": false
+        },
+        {
+          "branch_id": "ch2-b2",
+          "label": "《闸前对质》/ 过早摊牌",
+          "strategy": "high_stakes_revelation",
+          "pov_character": "shen_yan",
+          "present_characters": [
+            "shen_yan",
+            "gu_huaizhou",
+            "pei_zhi"
+          ],
+          "location_id": "sluice_gate_bridge",
+          "target_tension": 0.713,
+          "predicted_tension": 0.713,
+          "premise": "沈砚带着夜筹赶到通济渠第一悬闸廊桥，趁裴执要求查验开闸记录时，当众逼问顾怀舟为何让悬闸迟开三刻。顾怀舟承认自己投下灌铅铜筹，却将动机留在暗坝与灾民船坞之间；这场提早的坦白救下了事实，却把三人推入更难撤回的政治冲突。",
+          "scene_beats": [
+            {
+              "beat_index": 1,
+              "heading": "廊桥上的诏令",
+              "action": "裴执亮出调闸查验公文，要求封存闸簿；沈砚指出公文只追查开闸偏差，并未授权搜查司天监旧档。",
+              "subtext_conflict": "裴执把质疑说成程序问题，沈砚听出他正在试探自己掌握多少旧档内容。",
+              "sensory_anchor": "渠风卷动公文边角，蜡封在潮气里泛出暗红光泽。",
+              "epistemic_note": "沈砚确认裴执的调查目标越过单纯的水闸事故，但不知道他私藏密牌副本。"
+            },
+            {
+              "beat_index": 2,
+              "heading": "三刻的代价",
+              "action": "沈砚当着裴执的面展示夜筹上的时间差，直问顾怀舟是否亲手延缓开闸；顾怀舟沉默片刻后承认投下灌铅铜筹。",
+              "subtext_conflict": "沈砚要的是可核验的事实，顾怀舟却把他的追问听成对灾民安危的审判。",
+              "sensory_anchor": "闸链深处传来沉重回响，像有看不见的水压抵住廊桥。",
+              "epistemic_note": "沈砚亲耳得知顾怀舟投筹延闸，但尚不知上游暗坝即将溃决。"
+            },
+            {
+              "beat_index": 3,
+              "heading": "没有说出的下游",
+              "action": "顾怀舟只说明延闸是为避免更大的水患，没有交代暗坝位置；裴执则要求把这句话录入查验簿。",
+              "subtext_conflict": "顾怀舟拒绝交出完整动机，裴执试图把有限承认固定为可追责的口供。",
+              "sensory_anchor": "湿墨在纸面洇开，闸门铜钉上挂着细小水珠。",
+              "epistemic_note": "裴执得知顾怀舟承认改闸，沈砚则误以为顾怀舟仍在回避责任。"
+            },
+            {
+              "beat_index": 4,
+              "heading": "各执一份记录",
+              "action": "沈砚抄走闸簿时间，裴执封存原簿，顾怀舟留在桥上等待上游水情回报；三人各自掌握一份不完整证据。",
+              "subtext_conflict": "谁先把记录送上去，谁就能先定义这次延迟是救人还是违令。",
+              "sensory_anchor": "封条撕开时发出短促脆响，水声沿闸壁持续上涨。",
+              "epistemic_note": "三人都知道延闸并非误差，但各自对责任与后果的判断仍不相同。"
+            }
+          ],
+          "proposed_events": [
+            {
+              "event_id": "ev-ch2-2-1",
+              "chapter": 2,
+              "scene": 1,
+              "kind": "location_move",
+              "subject_id": "shen_yan",
+              "predicate": "前往悬闸廊桥当面核对开闸记录",
+              "old_value": "hun_tian_tower",
+              "new_value": "sluice_gate_bridge",
+              "location_id": "sluice_gate_bridge",
+              "witnesses": [
+                "gu_huaizhou",
+                "pei_zhi"
+              ],
+              "summary": "沈砚在裴执查验闸簿时赶到廊桥。"
+            },
+            {
+              "event_id": "ev-ch2-2-2",
+              "chapter": 2,
+              "scene": 1,
+              "kind": "revelation",
+              "subject_id": "gu_huaizhou",
+              "predicate": "承认亲手投下灌铅铜筹延缓开闸",
+              "old_value": "对沈砚搪塞仪器误差",
+              "new_value": "当众承认人为延闸，但未说明暗坝危机",
+              "location_id": "sluice_gate_bridge",
+              "witnesses": [
+                "shen_yan",
+                "pei_zhi"
+              ],
+              "summary": "顾怀舟的行为真相提前公开，关键动机仍被压住。"
+            },
+            {
+              "event_id": "ev-ch2-2-3",
+              "chapter": 2,
+              "scene": 1,
+              "kind": "item_transfer",
+              "subject_id": "pei_zhi",
+              "predicate": "封存原始闸簿",
+              "old_value": "闸簿由悬闸值守人员保管",
+              "new_value": "闸簿进入裴执控制",
+              "location_id": "sluice_gate_bridge",
+              "witnesses": [
+                "shen_yan",
+                "gu_huaizhou"
+              ],
+              "summary": "裴执控制原始记录，为后续追责争夺证据优势。"
+            }
+          ],
+          "proposed_epistemic": [
+            {
+              "transition_id": "ep-ch2-2-1",
+              "chapter": 2,
+              "scene": 2,
+              "character_id": "shen_yan",
+              "fact_id": "gu_swapped_gear",
+              "belief": "witnessed",
+              "believed_value": "顾怀舟亲手置入灌铅铜筹，令悬闸推迟三刻开启。",
+              "trigger_event_id": "",
+              "rationale": "顾怀舟在沈砚与裴执面前直接承认。"
+            },
+            {
+              "transition_id": "ep-ch2-2-2",
+              "chapter": 2,
+              "scene": 2,
+              "character_id": "pei_zhi",
+              "fact_id": "gu_swapped_gear",
+              "belief": "witnessed",
+              "believed_value": "顾怀舟承认人为延缓开闸，但未说明其保护下游船坞的动机。",
+              "trigger_event_id": "",
+              "rationale": "裴执在场听见承认，并将内容记入查验簿。"
+            },
+            {
+              "transition_id": "ep-ch2-2-3",
+              "chapter": 2,
+              "scene": 2,
+              "character_id": "shen_yan",
+              "fact_id": "pei_forged_seal",
+              "belief": "misbelieved",
+              "believed_value": "裴执的查验权来自一份完整且正式的兵部授权。",
+              "trigger_event_id": "",
+              "rationale": "沈砚只看见裴执出示的查验公文，尚未发现密牌副本被私藏。"
+            }
+          ],
+          "hooks_advanced": [
+            "hook_tin_amalgam"
+          ],
+          "hooks_paid_off": [],
+          "hooks_planted": [],
+          "canon_warnings": [
+            "Unexplained transit: 顾怀舟 moves from mercury_vault to sluice_gate_bridge without a declared transit event or connected route."
+          ],
+          "arbiter_rationale": "正面摊牌带来强烈的因果跃迁：顾怀舟的隐瞒被打破，裴执立即获得可用的追责材料。保留暗坝动机避免一次性解释全部谜团，但提前公开核心行为会压缩后续认知错位的空间，且石灰足迹线索暂时搁置。",
+          "scores": {
+            "pacing_alignment": 1.0,
+            "foreshadow_relief": 0.1552,
+            "dramatic_irony": 1.0,
+            "arbiter_quality": 0.86,
+            "canon_penalty": 0.35,
+            "composite": 0.5836
+          },
+          "selected": false
+        }
+      ],
+      "context_pack": {
+        "chapter": 2,
+        "pov_character": "shen_yan",
+        "budget_chars": 6400,
+        "used_chars": 786,
+        "aspect_coverage": 1.0,
+        "pairwise_redundancy": 0.0355,
+        "authorized_fact_ids": [
+          "gu_swapped_gear"
+        ],
+        "misbelieved_fact_ids": [],
+        "masked_secret_ids": [
+          "pei_forged_seal"
+        ],
+        "spans": [
+          {
+            "span_id": "hook:hook_lime_footprint",
+            "source_kind": "foreshadow_hook",
+            "source_ref": "hook_lime_footprint",
+            "heading": "Chekhov Hook (open, urgency=0.19) — 岁差铜版库生石灰上的半枚皂靴印",
+            "content": "Planted Ch.1: 防潮生石灰边缘留有制式云头皂靴半掌压痕，鞋底嵌有漕河碎贝壳。 Clues: 唯有刚从通济渠廊桥入监之人靴底带有碎河贝。",
+            "char_len": 73,
+            "relevance": 0.5,
+            "marginal_gain": 0.6615,
+            "entities_covered": [
+              "hook_lime_footprint"
+            ]
+          },
+          {
+            "span_id": "hook:hook_tin_amalgam",
+            "source_kind": "foreshadow_hook",
+            "source_ref": "hook_tin_amalgam",
+            "heading": "Chekhov Hook (escalated, urgency=0.21) — 顾怀舟袖口银灰色锡汞霜痕",
+            "content": "Planted Ch.1: 顾怀舟执灯时苍青袍袖内侧沾有一线银白腻粉，遇热微现金属光泽。 Clues: 锡铅投入水银溜槽会结出银白汞齐霜痕。",
+            "char_len": 70,
+            "relevance": 0.5,
+            "marginal_gain": 0.5961,
+            "entities_covered": [
+              "hook_tin_amalgam"
+            ]
+          },
+          {
+            "span_id": "ch:1",
+            "source_kind": "chapter_memory",
+            "source_ref": "chapter_1",
+            "heading": "Chapter 1 Memory — 霜痕未干 / 暗线试探",
+            "content": "沈砚在观象浑天台发现星盘与水位推演相差三刻，顾怀舟以仪器误差搪塞，却在袖口留下银灰色锡汞霜痕。两人不揭破彼此的试探，沈砚把异常记入夜筹，暂不追问溜槽库里发生过什么。",
+            "char_len": 82,
+            "relevance": 0.3,
+            "marginal_gain": 0.522,
+            "entities_covered": [
+              "shen_yan",
+              "shen_yan",
+              "gu_huaizhou",
+              "hun_tian_tower"
+            ]
+          },
+          {
+            "span_id": "loc:archive_pavilion",
+            "source_kind": "location",
+            "source_ref": "archive_pavilion",
+            "heading": "Location — 岁差铜版库",
+            "content": "千卷黄麻历注高悬樟木架，地面铺设防潮生石灰。 Access constraint: 夜间落锁封条。",
+            "char_len": 49,
+            "relevance": 0.4,
+            "marginal_gain": 0.459,
+            "entities_covered": [
+              "archive_pavilion"
+            ]
+          },
+          {
+            "span_id": "char:shen_yan",
+            "source_kind": "character_state",
+            "source_ref": "shen_yan",
+            "heading": "POV Character — 沈砚",
+            "content": "Role: protagonist (司天监正八品灵台郎·机关校勘官). Voice: 冷静缜密，习惯用卡尺刻度、铜齿磨损纹路与水声流速判断人心真伪。 Current Location: hun_tian_tower | Status: active | Inventory: bronze_caliper, night_tally. Goals: 查明冬至夜浑天仪迟滞三刻的真凶; 守住通济渠下游三万漕工性命",
+            "char_len": 205,
+            "relevance": 0.55,
+            "marginal_gain": 0.5602,
+            "entities_covered": [
+              "shen_yan",
+              "hun_tian_tower"
+            ]
+          },
+          {
+            "span_id": "fact:gu_swapped_gear",
+            "source_kind": "fact",
+            "source_ref": "gu_swapped_gear",
+            "heading": "Known Fact — 顾怀舟亲手置入灌铅铜筹延缓开闸",
+            "content": "顾怀舟为阻止上游暗坝溃决冲毁下游灾民船坞，亲手投下灌铅铜筹令悬闸推迟三刻开启。",
+            "char_len": 39,
+            "relevance": 0.38,
+            "marginal_gain": 0.3684,
+            "entities_covered": [
+              "gu_swapped_gear",
+              "shen_yan"
+            ]
+          },
+          {
+            "span_id": "rule:curfew_drum_rule",
+            "source_kind": "world_rule",
+            "source_ref": "curfew_drum_rule",
+            "heading": "World Invariant — 京畿暮鼓宵禁",
+            "content": "交子至五更坊门紧闭，无皇城司勘合或司天监急递铜牌不得跨坊驰马。",
+            "char_len": 31,
+            "relevance": 0.25,
+            "marginal_gain": 0.2452,
+            "entities_covered": [
+              "curfew_drum_rule"
+            ]
+          },
+          {
+            "span_id": "char:gu_huaizhou",
+            "source_kind": "character_state",
+            "source_ref": "gu_huaizhou",
+            "heading": "Character — 顾怀舟",
+            "content": "Role: deuteragonist (司天监少监·水运仪总造官). Voice: 温厚持重，言辞简古，右手指节常年沾有朱砂与铜绿。 Current Location: mercury_vault | Status: active | Inventory: tortoise_copper_seal, cipher_almanac. Goals: 赶在冰凌封河前掩护通济渠暗闸泄洪; 隐瞒私换枢机母轮之事",
+            "char_len": 203,
+            "relevance": 0.35,
+            "marginal_gain": 0.3211,
+            "entities_covered": [
+              "gu_huaizhou",
+              "mercury_vault"
+            ]
+          },
+          {
+            "span_id": "rule:mercury_freeze_rule",
+            "source_kind": "world_rule",
+            "source_ref": "mercury_freeze_rule",
+            "heading": "World Invariant — 水银恒流机关",
+            "content": "浑天仪以地宫水银定重驱动，严冬绝不结冰，唯混入锡铅合剂方会滞涩生垢。",
+            "char_len": 34,
+            "relevance": 0.25,
+            "marginal_gain": 0.2336,
+            "entities_covered": [
+              "mercury_freeze_rule"
+            ]
+          }
+        ]
+      },
+      "initial_draft": "青灰天光从高窗斜切进来，在生石灰地面上割出一块惨白。沈砚蹲下身，青铜卡尺尖端探入石灰边缘的凹痕里。半枚皂靴印，鞋跟朝向库门，鞋底嵌着细碎贝壳，在灯下泛着母贝的微光。他指尖捻起一点石灰，干涩簌簌地从指缝漏下。\n\n卡尺齿尖抵住印痕另一侧，刻度线与石灰边缘平行。他没抬头，只把卡尺递过去。\n\n顾怀舟的袖口擦过樟木架垂下的黄麻绳结，右手指节在灯下泛着铜绿与朱砂的暗色。他接过卡尺时避开了沈砚的目光，指腹摩挲着卡尺上的水银蚀纹。卡尺齿尖在石灰里陷得更深，细小的壳屑簌簌滚落。\n\n“漕河段的闸夫靴子，”顾怀舟声音沉在喉咙里，像被铜锈磨过，“鞋底嵌贝壳是通济渠廊桥工匠的旧例。”\n\n沈砚没应声。他松开卡尺，任它坠入自己掌心，金属的冷意顺着指骨往上爬。\n\n铜架深处，一排排铜版在灯下泛着幽光。顾怀舟的手指拂过黄麻纸卷，停在一块铜版上。沈砚凑近时，瞥见对方袖口内侧银灰的锡汞霜痕，在灯焰里一闪即逝。\n\n“乙七三号。”顾怀舟指尖点着铜版边缘，“去年冬至水位，刻在左侧。”\n\n铜版左下角缺了个三角，刮痕平整，像用钝刀反复刮过。沈砚的指腹贴上铜面，触到一道细微的凸起——那是刮痕尽头残留的旧刻线头。他循着那线头往里看，发现刮痕实际延伸得更长，原本应有整行小字，被连根抹去。\n\n“旧例，”顾怀舟又说了一遍，拇指抚过刮痕边缘，“水位异动需校正，三刻延迟记作一次校正，是前朝旧规。”\n\n灯焰在铜面上游移，刮痕像一线发暗的水纹。沈砚没碰那截凸起的线头，只把手指收回袖中。\n\n库门吱呀一声轻响，库吏捧着登记簿站在门口，手抖得厉害。他展开簿页，黄纸边缘卷起毛刺，印泥在“乙七二号”旁留了个缺口，像被牙齿啃过。沈砚接过簿子，指尖拂过纸页右下角，那里印着个新鲜指印，深浅不均，拇指按得用力了些。\n\n“临时调阅凭据，”库吏嗓子发紧，“……是少监大人借的。”\n\n顾怀舟没反驳。他转身去够樟木架高处的黄麻卷，苍青袍袖扫过铜架，带起一阵微不可察的铜锈气。沈砚把登记簿翻到末页，抄下印泥缺口的形状，竹筹在袖中硌着指腹。\n\n“封存吧。”顾怀舟忽然说，没回头，“库门落锁后，少一人经手。”\n\n沈砚点头，把竹筹从袖中取出。他蘸了墨，在筹面并列写下三行小字：三刻延迟、刮痕乙七三、皂靴半枚。最后一笔收得轻，墨色在竹纹里洇开一点。\n\n库外渠水撞闸的声响迟了半拍。",
+      "final_prose": "青灰天光从高窗斜切进来，在生石灰地面上割出一块惨白。沈砚蹲下身，青铜卡尺尖端探入石灰边缘的凹痕里。半枚皂靴印，鞋跟朝向库门，鞋底嵌着细碎贝壳，在灯下泛着母贝的微光。他指尖捻起一点石灰，干涩簌簌地从指缝漏下。\n\n卡尺齿尖抵住印痕另一侧，刻度线与石灰边缘平行。他没抬头，只把卡尺递过去。\n\n顾怀舟的袖口擦过樟木架垂下的黄麻绳结，右手指节在灯下泛着铜绿与朱砂的暗色。他接过卡尺时避开了沈砚的目光，指腹摩挲着卡尺上的水银蚀纹。卡尺齿尖在石灰里陷得更深，细小的壳屑簌簌滚落。\n\n“漕河段的闸夫靴子，”顾怀舟声音沉在喉咙里，像被铜锈磨过，“鞋底嵌贝壳是通济渠廊桥工匠的旧例。”\n\n沈砚没应声。他松开卡尺，任它坠入自己掌心，金属的冷意顺着指骨往上爬。\n\n铜架深处，一排排铜版在灯下泛着幽光。顾怀舟的手指拂过黄麻纸卷，停在一块铜版上。沈砚凑近时，瞥见对方袖口内侧银灰的锡汞霜痕，在灯焰里一闪即逝。\n\n“乙七三号。”顾怀舟指尖点着铜版边缘，“去年冬至水位，刻在左侧。”\n\n铜版左下角缺了个三角，刮痕平整，像用钝刀反复刮过。沈砚的指腹贴上铜面，触到一道细微的凸起——那是刮痕尽头残留的旧刻线头。他循着那线头往里看，发现刮痕实际延伸得更长，原本应有整行小字，被连根抹去。\n\n“旧例，”顾怀舟又说了一遍，拇指抚过刮痕边缘，“水位异动需校正，三刻延迟记作一次校正，是前朝旧规。”\n\n灯焰在铜面上游移，刮痕像一线发暗的水纹。沈砚没碰那截凸起的线头，只把手指收回袖中。\n\n库门吱呀一声轻响，库吏捧着登记簿站在门口，手抖得厉害。他展开簿页，黄纸边缘卷起毛刺，印泥在“乙七二号”旁留了个缺口，像被牙齿啃过。沈砚接过簿子，指尖拂过纸页右下角，那里印着个新鲜指印，深浅不均，拇指按得用力了些。\n\n“临时调阅凭据，”库吏嗓子发紧，“……是少监大人借的。”\n\n顾怀舟没反驳。他转身去够樟木架高处的黄麻卷，苍青袍袖扫过铜架，带起一阵微不可察的铜锈气。沈砚把登记簿翻到末页，抄下印泥缺口的形状，竹筹在袖中硌着指腹。\n\n“封存吧。”顾怀舟忽然说，没回头，“库门落锁后，少一人经手。”\n\n沈砚点头，把竹筹从袖中取出。他蘸了墨，在筹面并列写下三行小字：三刻延迟、刮痕乙七三、皂靴半枚。最后一笔收得轻，墨色在竹纹里洇开一点。\n\n库外渠水撞闸的声响迟了半拍。",
+      "audit_passed": true,
+      "audit_rounds": 1,
+      "audit_findings": [],
+      "style_metrics": {
+        "length_units": 800,
+        "paragraph_count": 16,
+        "sentence_count": 37,
+        "sentence_length_cv": 0.4579,
+        "dialogue_ratio": 0.1367,
+        "cliche_hits": 0,
+        "banned_matches": []
+      },
+      "events_committed": [
+        {
+          "event_id": "ev-ch2-1-1",
+          "chapter": 2,
+          "scene": 1,
+          "kind": "location_move",
+          "subject_id": "shen_yan",
+          "predicate": "前往岁差铜版库核验旧水位记录",
+          "old_value": "hun_tian_tower",
+          "new_value": "archive_pavilion",
+          "location_id": "archive_pavilion",
+          "witnesses": [
+            "gu_huaizhou"
+          ],
+          "summary": "沈砚与顾怀舟在铜版库查验三刻误差相关旧档。"
+        },
+        {
+          "event_id": "ev-ch2-1-2",
+          "chapter": 2,
+          "scene": 1,
+          "kind": "plot_milestone",
+          "subject_id": "shen_yan",
+          "predicate": "发现铜版库近期有人查档的迹象",
+          "old_value": "只怀疑顾怀舟与仪器误差有关",
+          "new_value": "怀疑另有查档者介入",
+          "location_id": "archive_pavilion",
+          "witnesses": [
+            "gu_huaizhou"
+          ],
+          "summary": "半枚皂靴印与被刮改的铜版编号扩大了调查范围。"
+        }
+      ],
+      "epistemic_committed": [
+        {
+          "transition_id": "ep-ch2-1-1",
+          "chapter": 2,
+          "scene": 2,
+          "character_id": "shen_yan",
+          "fact_id": "gu_swapped_gear",
+          "belief": "suspected",
+          "believed_value": "顾怀舟可能知道三刻延迟的成因，但尚不能确认他亲手置入灌铅铜筹。",
+          "trigger_event_id": "",
+          "rationale": "旧铜版显示有人为校正痕迹，顾怀舟对关键刻线的回避加重了沈砚的怀疑。"
+        },
+        {
+          "transition_id": "ep-ch2-1-2",
+          "chapter": 2,
+          "scene": 2,
+          "character_id": "shen_yan",
+          "fact_id": "pei_forged_seal",
+          "belief": "misbelieved",
+          "believed_value": "查档者可能是司天监内部奉命复核水位记录的人。",
+          "trigger_event_id": "",
+          "rationale": "登记簿只有临时调阅痕迹，没有显露兵部密牌副本或裴执的身份。"
+        }
+      ],
+      "hooks_updated": [
+        "hook_lime_footprint"
+      ],
+      "prev_merkle_hash": "ea62ef89b12e6a017d4b5ec00b1702d341694b5654a1aedf1a14945d884a65b9",
+      "merkle_hash": "4735511ca5d59ae3a9b5e0a68a3fc9aee810b25cc344069cc7b2c66771a6ab66",
+      "committed_at": "2026-12-05T23:53:24+00:00",
+      "call_traces": [
+        {
+          "call_id": "494d88955f",
+          "stage": "ch2_lachesis_branches",
+          "agent_role": "lachesis",
+          "public_model": "gpt-5.6-sol",
+          "attempts": 1,
+          "latency_ms": 90375.2,
+          "prompt_chars": 2620,
+          "response_chars": 10387,
+          "status_code": 200,
+          "error_kind": null
+        },
+        {
+          "call_id": "0dd815aa82",
+          "stage": "ch2_draft",
+          "agent_role": "clotho",
+          "public_model": "claude-sonnet-5",
+          "attempts": 1,
+          "latency_ms": 14564.16,
+          "prompt_chars": 2508,
+          "response_chars": 951,
+          "status_code": 200,
+          "error_kind": null
+        },
+        {
+          "call_id": "6f538a99d5",
+          "stage": "ch2_atropos_audit_r1",
+          "agent_role": "atropos",
+          "public_model": "gpt-5.6-sol",
+          "attempts": 1,
+          "latency_ms": 6809.68,
+          "prompt_chars": 1934,
+          "response_chars": 16,
+          "status_code": 200,
+          "error_kind": null
+        }
+      ]
+    },
+    {
+      "chapter_num": 3,
+      "title": "《皂靴过桥》/ 裴执的旧账",
+      "synopsis": "转入裴执视角后，半枚皂靴印不再只是来路不明的痕迹，而成了他搜查岁差铜版库时留下的破绽。裴执赶在沈砚核档前试图取回被擦拭的编号，却发现沈砚已经把那处清理痕迹与他手中的密牌副本联系起来。",
+      "pov_character": "shen_yan",
+      "location_id": "archive_pavilion",
+      "present_characters": [
+        "pei_zhi",
+        "shen_yan"
+      ],
+      "arc_phase": "逼仄·暗线收束",
+      "target_tension": 0.827,
+      "achieved_tension": 0.81,
+      "selected_branch_id": "ch3-b3",
+      "candidate_branches": [
+        {
+          "branch_id": "ch3-b3",
+          "label": "《皂靴过桥》/ 裴执的旧账",
+          "strategy": "convergent_escalation",
+          "pov_character": "shen_yan",
+          "present_characters": [
+            "pei_zhi",
+            "shen_yan"
+          ],
+          "location_id": "archive_pavilion",
+          "target_tension": 0.827,
+          "predicted_tension": 0.81,
+          "premise": "转入裴执视角后，半枚皂靴印不再只是来路不明的痕迹，而成了他搜查岁差铜版库时留下的破绽。裴执赶在沈砚核档前试图取回被擦拭的编号，却发现沈砚已经把那处清理痕迹与他手中的密牌副本联系起来。",
+          "scene_beats": [
+            {
+              "beat_index": 1,
+              "heading": "回到石灰地",
+              "action": "裴执独自返回岁差铜版库，沿着被扫过的石灰地寻找半枚皂靴印的另一半，准备确认自己上次离开的路线是否仍可追查。",
+              "subtext_conflict": "他把搜档包装成奉命核案，却清楚密牌副本来路不正；此刻最怕的不是被看见，而是被沈砚证明曾先一步动过编号。",
+              "sensory_anchor": "石灰粉在灯影里浮起，鞋底摩擦石面发出干涩的沙声。",
+              "epistemic_note": "裴执知道自己私藏密牌副本，尚不知道沈砚已把半枚足印列为追查线索。"
+            },
+            {
+              "beat_index": 2,
+              "heading": "被擦掉的号",
+              "action": "裴执用蜡筒内的拓片对照铜版目录，发现被擦去的编号对应一组旧闸水位记录；沈砚从另一排书架后现身，报出足印的方向与新旧差异。",
+              "subtext_conflict": "沈砚以近乎平静的核验拆穿裴执的行动路径；裴执则把交锋限定在证据上，避免承认搜档目的。",
+              "sensory_anchor": "铜版目录页边带着石灰涩味，蜡筒上的封蜡被指腹压出一道浅痕。",
+              "epistemic_note": "裴执确认沈砚掌握了足印与擦拭痕迹，却无法确定沈砚是否猜到密牌副本的存在。"
+            },
+            {
+              "beat_index": 3,
+              "heading": "副本露角",
+              "action": "沈砚要求查看裴执带来的蜡筒，称其中拓片的编号顺序与库中擦拭痕迹吻合；裴执没有交出蜡筒，只承认自己早于沈砚查过旧档。",
+              "subtext_conflict": "裴执用承认先到一步换取不交底的空间，沈砚则借不追问密牌来源迫使他留下可核对的时间线。",
+              "sensory_anchor": "封蜡受热变软，淡淡的蜡味混进石灰的干味。",
+              "epistemic_note": "沈砚确认裴执早先搜过旧档，但仍不能断定他是否私藏兵部密牌副本。"
+            },
+            {
+              "beat_index": 4,
+              "heading": "两份旧账",
+              "action": "沈砚提出分别核对拓片、足印和铜版编号，裴执同意暂不带走原档；两人约定次日去悬闸廊桥核实记录对应的开闸时刻。",
+              "subtext_conflict": "这项合作并非信任，而是双方都需要第三项证据来判断对方隐瞒的规模。",
+              "sensory_anchor": "库门合拢时，铜闩落入槽口的声音清脆而短，像一笔被暂时封存的账。",
+              "epistemic_note": "两人形成有限的核验共识，裴执仍保有密牌副本，顾怀舟的角色尚未被证实。"
+            }
+          ],
+          "proposed_events": [
+            {
+              "event_id": "ev-ch3-3-1",
+              "chapter": 3,
+              "scene": 1,
+              "kind": "location_move",
+              "subject_id": "pei_zhi",
+              "predicate": "moves_to",
+              "old_value": "sluice_gate_bridge",
+              "new_value": "archive_pavilion",
+              "location_id": "archive_pavilion",
+              "witnesses": [
+                "pei_zhi"
+              ],
+              "summary": "裴执返回岁差铜版库，试图确认搜档留下的足印与编号痕迹。"
+            },
+            {
+              "event_id": "ev-ch3-3-2",
+              "chapter": 3,
+              "scene": 1,
+              "kind": "revelation",
+              "subject_id": "pei_zhi",
+              "predicate": "admits_prior_search",
+              "old_value": "对沈砚隐瞒曾先行搜档",
+              "new_value": "承认早于沈砚查过旧档，但未说明密牌副本来源",
+              "location_id": "archive_pavilion",
+              "witnesses": [
+                "shen_yan"
+              ],
+              "summary": "裴执承认先行搜档，令旧档调查从单线追查转为彼此核验。"
+            },
+            {
+              "event_id": "ev-ch3-3-3",
+              "chapter": 3,
+              "scene": 1,
+              "kind": "plot_milestone",
+              "subject_id": "shen_yan",
+              "predicate": "sets_joint_verification",
+              "old_value": "独自追查铜版编号",
+              "new_value": "与裴执约定核验拓片、足印及开闸记录",
+              "location_id": "archive_pavilion",
+              "witnesses": [
+                "pei_zhi"
+              ],
+              "summary": "沈砚将足印线索转化为通往悬闸记录的共同核验计划。"
+            }
+          ],
+          "proposed_epistemic": [
+            {
+              "transition_id": "ep-ch3-3-1",
+              "chapter": 3,
+              "scene": 2,
+              "character_id": "pei_zhi",
+              "fact_id": "pei_forged_seal",
+              "belief": "witnessed",
+              "believed_value": "自己三日前截获并私藏了兵部调闸密牌副本，且沈砚已看出自己早于他搜过旧档。",
+              "trigger_event_id": "",
+              "rationale": "裴执清楚副本的来历，也亲历沈砚指出足印方向和编号擦拭痕迹。"
+            },
+            {
+              "transition_id": "ep-ch3-3-2",
+              "chapter": 3,
+              "scene": 2,
+              "character_id": "shen_yan",
+              "fact_id": "pei_forged_seal",
+              "belief": "suspected",
+              "believed_value": "裴执可能持有与兵部调闸有关的拓片或副本，但其来源及真伪未明。",
+              "trigger_event_id": "",
+              "rationale": "裴执承认先行搜档且拒绝交出蜡筒，足以形成怀疑，尚不足以确认密牌副本。"
+            }
+          ],
+          "hooks_advanced": [
+            "hook_lime_footprint"
+          ],
+          "hooks_paid_off": [],
+          "hooks_planted": [],
+          "canon_warnings": [],
+          "arbiter_rationale": "这条分支把叙事重心移到裴执，使皂靴印获得明确的行动来源，并让密牌副本的线索渐进浮现；代价是顾怀舟的锡汞霜痕暂时退居背景，三方冲突的爆发被推迟。",
+          "scores": {
+            "pacing_alignment": 0.9728,
+            "foreshadow_relief": 0.2951,
+            "dramatic_irony": 0.5,
+            "arbiter_quality": 0.88,
+            "canon_penalty": 0.0,
+            "composite": 0.6855
+          },
+          "selected": true
+        },
+        {
+          "branch_id": "ch3-b2",
+          "label": "《闸前问罪》/ 证据先于人心",
+          "strategy": "high_stakes_revelation",
+          "pov_character": "shen_yan",
+          "present_characters": [
+            "shen_yan",
+            "gu_huaizhou",
+            "pei_zhi"
+          ],
+          "location_id": "sluice_gate_bridge",
+          "target_tension": 0.827,
+          "predicted_tension": 0.89,
+          "premise": "沈砚不再等待暗线自行收束，携铜版编号与闸轴痕迹赶到悬闸廊桥，当众质问顾怀舟是否擅自延闸。裴执以兵部调闸密牌副本介入，把一次私下查证推成可能立刻影响闸门启闭的公开对峙。",
+          "scene_beats": [
+            {
+              "beat_index": 1,
+              "heading": "桥上截问",
+              "action": "沈砚在悬闸试鸣前拦住顾怀舟，将灌铅铜筹的压印与三刻误差并列质问；裴执恰在此时展开兵部密牌副本。",
+              "subtext_conflict": "沈砚想逼出事实，顾怀舟担心公开解释会暴露暗坝风险；裴执则把两人的沉默当成可利用的罪证。",
+              "sensory_anchor": "渠风卷起湿冷水汽，密牌边缘被风吹得簌簌作响。",
+              "epistemic_note": "沈砚将顾怀舟列为主要嫌疑人；顾怀舟判断裴执已经掌握足以调动闸役的凭据。"
+            },
+            {
+              "beat_index": 2,
+              "heading": "副本压案",
+              "action": "裴执宣布密牌副本显示悬闸本应按原时刻开启，并命守闸人暂缓听从顾怀舟指令，直到司天监交代浑天仪之案。",
+              "subtext_conflict": "裴执借公文格式制造合法外观，实则把搜查旧档的私心变成现场权力。",
+              "sensory_anchor": "蜡筒被敲在桥栏上，闷声盖过闸链的低鸣。",
+              "epistemic_note": "沈砚注意到副本的日期早于两章前的异常，开始怀疑裴执并非临时奉命查案。"
+            },
+            {
+              "beat_index": 3,
+              "heading": "半句供词",
+              "action": "顾怀舟承认自己延迟开闸，却只说上游水势有变；裴执随即要求交出龟钮铜印和密函，沈砚没有替任何一方作保。",
+              "subtext_conflict": "顾怀舟为阻止立即开闸而承担部分罪责，却拒绝把灾民船坞与暗坝牵连公开；沈砚的沉默既是审慎，也是对两人的不信任。",
+              "sensory_anchor": "悬闸链条绷紧，铁环震动传到桥板下，像一阵压住的咳嗽。",
+              "epistemic_note": "沈砚确认顾怀舟参与延闸，却仍不知道其救灾动机；裴执以为顾怀舟只是擅权。"
+            },
+            {
+              "beat_index": 4,
+              "heading": "令未落闸",
+              "action": "试鸣再次响起，裴执的调令尚未交到闸役手中，守闸人暂时按兵不动；沈砚要求先核验密牌编号，给三人争取一刻钟。",
+              "subtext_conflict": "程序核验成为阻止闸门被立即开启的唯一理由，沈砚既拖住裴执，也把自己置于两方问责之间。",
+              "sensory_anchor": "铜铃余音散尽后，桥上只剩水流撞击闸墩的闷响。",
+              "epistemic_note": "密牌副本的真伪尚未确定，闸门暂未动作，危机从秘密追查升级为公开争夺。"
+            }
+          ],
+          "proposed_events": [
+            {
+              "event_id": "ev-ch3-2-1",
+              "chapter": 3,
+              "scene": 1,
+              "kind": "location_move",
+              "subject_id": "shen_yan",
+              "predicate": "moves_to",
+              "old_value": "archive_pavilion",
+              "new_value": "sluice_gate_bridge",
+              "location_id": "sluice_gate_bridge",
+              "witnesses": [
+                "gu_huaizhou",
+                "pei_zhi"
+              ],
+              "summary": "沈砚携证据赶到悬闸廊桥，公开拦问顾怀舟。"
+            },
+            {
+              "event_id": "ev-ch3-2-2",
+              "chapter": 3,
+              "scene": 1,
+              "kind": "revelation",
+              "subject_id": "gu_huaizhou",
+              "predicate": "admits",
+              "old_value": "未承认参与延闸",
+              "new_value": "承认自己曾延迟开闸，但未说明暗坝与灾民船坞",
+              "location_id": "sluice_gate_bridge",
+              "witnesses": [
+                "shen_yan",
+                "pei_zhi"
+              ],
+              "summary": "顾怀舟在闸门即将试鸣时承认动手，促使沈砚从怀疑转向确认其参与。"
+            },
+            {
+              "event_id": "ev-ch3-2-3",
+              "chapter": 3,
+              "scene": 1,
+              "kind": "status_change",
+              "subject_id": "pei_zhi",
+              "predicate": "exerts_control_over",
+              "old_value": "仅持有调闸密牌副本",
+              "new_value": "要求守闸人暂缓服从顾怀舟指令",
+              "location_id": "sluice_gate_bridge",
+              "witnesses": [
+                "shen_yan",
+                "gu_huaizhou"
+              ],
+              "summary": "裴执把私藏副本转化为现场施压工具，令闸门控制权成为争夺焦点。"
+            }
+          ],
+          "proposed_epistemic": [
+            {
+              "transition_id": "ep-ch3-2-2",
+              "chapter": 3,
+              "scene": 2,
+              "character_id": "shen_yan",
+              "fact_id": "pei_forged_seal",
+              "belief": "suspected",
+              "believed_value": "裴执可能早已取得密牌副本，并借浑天仪之案搜查旧档。",
+              "trigger_event_id": "",
+              "rationale": "密牌副本日期早于当前调查，且裴执把调闸问题与司天监旧案捆绑。"
+            }
+          ],
+          "hooks_advanced": [
+            "hook_tin_amalgam",
+            "hook_lime_footprint"
+          ],
+          "hooks_paid_off": [],
+          "hooks_planted": [],
+          "canon_warnings": [
+            "Unexplained transit: 顾怀舟 moves from mercury_vault to sluice_gate_bridge without a declared transit event or connected route."
+          ],
+          "arbiter_rationale": "这条分支以公开承认换取即时危机，事件推进快、冲突强，也让裴执获得施压空间；代价是顾怀舟的动机被切断在半句供词处，可能压缩后续暗线层次。",
+          "scores": {
+            "pacing_alignment": 0.8992,
+            "foreshadow_relief": 0.6107,
+            "dramatic_irony": 0.84,
+            "arbiter_quality": 0.86,
+            "canon_penalty": 0.35,
+            "composite": 0.645
+          },
+          "selected": false
+        },
+        {
+          "branch_id": "ch3-b1",
+          "label": "《霜痕入筹》/ 暗语逼近",
+          "strategy": "subtext_misdirection",
+          "pov_character": "shen_yan",
+          "present_characters": [
+            "shen_yan",
+            "gu_huaizhou"
+          ],
+          "location_id": "mercury_vault",
+          "target_tension": 0.827,
+          "predicted_tension": 0.827,
+          "premise": "沈砚循着铜版编号来到地宫水银溜槽库，发现顾怀舟正在检查一段被拆开的闸轴。银灰霜痕与灌铅铜筹留下的刮痕互相印证，却只够让沈砚怀疑顾怀舟曾动过闸，不足以确认他的动机。",
+          "scene_beats": [
+            {
+              "beat_index": 1,
+              "heading": "一线冷光",
+              "action": "沈砚以铜尺量取闸轴边缘的刮痕，顾怀舟没有阻止，只把龟钮铜印压在一张水位旧图上。",
+              "subtext_conflict": "两人都把关键证据放在对方面前，却用校验器具而非质问来试探谁先承认。",
+              "sensory_anchor": "水银槽里浮着冷白反光，铜尺碰上闸轴时发出短促的脆响。",
+              "epistemic_note": "沈砚将袖口霜痕与闸轴刮痕联系起来，但尚不能确认顾怀舟亲手投筹。"
+            },
+            {
+              "beat_index": 2,
+              "heading": "三刻之重",
+              "action": "沈砚在槽边找到一枚灌铅铜筹的压印；顾怀舟指出旧图标注的上游水位高于现存记录，却没有解释为何有人要延迟开闸。",
+              "subtext_conflict": "顾怀舟递出能证明风险存在的线索，同时把自己从执行者的位置挪到知情者的位置。",
+              "sensory_anchor": "铅屑粘在湿石上，带着淡淡的金属腥味。",
+              "epistemic_note": "沈砚开始怀疑延闸可能为避免更大的水患，但仍把这一解释视为顾怀舟的自辩。"
+            },
+            {
+              "beat_index": 3,
+              "heading": "未落的问句",
+              "action": "远处传来悬闸试鸣，沈砚收起铜尺，决定先核对暗坝旧档；顾怀舟将旧图留在原处，自己没有跟上。",
+              "subtext_conflict": "沈砚选择把怀疑留作筹码，顾怀舟则以不挽留表示接受这份暂时的沉默。",
+              "sensory_anchor": "闸鸣沿石壁滚来，水面细纹把两人的倒影割成断续的线。",
+              "epistemic_note": "双方都知道对方掌握了部分线索，但谁也没有获得对方的完整动机。"
+            }
+          ],
+          "proposed_events": [
+            {
+              "event_id": "ev-ch3-1-1",
+              "chapter": 3,
+              "scene": 1,
+              "kind": "location_move",
+              "subject_id": "shen_yan",
+              "predicate": "moves_to",
+              "old_value": "archive_pavilion",
+              "new_value": "mercury_vault",
+              "location_id": "mercury_vault",
+              "witnesses": [
+                "gu_huaizhou"
+              ],
+              "summary": "沈砚循着铜版线索进入水银溜槽库，与顾怀舟正面相遇。"
+            },
+            {
+              "event_id": "ev-ch3-1-2",
+              "chapter": 3,
+              "scene": 1,
+              "kind": "plot_milestone",
+              "subject_id": "shen_yan",
+              "predicate": "links_evidence",
+              "old_value": "霜痕与闸轴痕迹分离",
+              "new_value": "霜痕、闸轴刮痕与灌铅铜筹压印形成可疑关联",
+              "location_id": "mercury_vault",
+              "witnesses": [
+                "gu_huaizhou"
+              ],
+              "summary": "沈砚获得一条指向人为延闸的证据链，但动机仍未查明。"
+            }
+          ],
+          "proposed_epistemic": [
+            {
+              "transition_id": "ep-ch3-1-1",
+              "chapter": 3,
+              "scene": 2,
+              "character_id": "shen_yan",
+              "fact_id": "gu_swapped_gear",
+              "belief": "suspected",
+              "believed_value": "顾怀舟可能亲手置入灌铅铜筹延缓开闸，但也可能只是在掩护真正的操作者。",
+              "trigger_event_id": "",
+              "rationale": "霜痕、刮痕与铜筹压印相互呼应，仍缺少能确认操作者的直接证据。"
+            }
+          ],
+          "hooks_advanced": [
+            "hook_tin_amalgam"
+          ],
+          "hooks_paid_off": [],
+          "hooks_planted": [],
+          "canon_warnings": [],
+          "arbiter_rationale": "这条分支让霜汞痕首次进入可验证的因果链，推进伏笔但不急于揭晓救灾动机；代价是外部威胁仍在幕后，紧张主要来自双方的克制与误读。",
+          "scores": {
+            "pacing_alignment": 1.0,
+            "foreshadow_relief": 0.3156,
+            "dramatic_irony": 0.0,
+            "arbiter_quality": 0.9,
+            "canon_penalty": 0.0,
+            "composite": 0.6141
+          },
+          "selected": false
+        }
+      ],
+      "context_pack": {
+        "chapter": 3,
+        "pov_character": "shen_yan",
+        "budget_chars": 6400,
+        "used_chars": 917,
+        "aspect_coverage": 1.0,
+        "pairwise_redundancy": 0.0368,
+        "authorized_fact_ids": [
+          "gu_swapped_gear"
+        ],
+        "misbelieved_fact_ids": [
+          "pei_forged_seal"
+        ],
+        "masked_secret_ids": [
+          "pei_forged_seal"
+        ],
+        "spans": [
+          {
+            "span_id": "hook:hook_lime_footprint",
+            "source_kind": "foreshadow_hook",
+            "source_ref": "hook_lime_footprint",
+            "heading": "Chekhov Hook (escalated, urgency=0.39) — 岁差铜版库生石灰上的半枚皂靴印",
+            "content": "Planted Ch.1: 防潮生石灰边缘留有制式云头皂靴半掌压痕，鞋底嵌有漕河碎贝壳。 Clues: 唯有刚从通济渠廊桥入监之人靴底带有碎河贝。",
+            "char_len": 73,
+            "relevance": 0.5,
+            "marginal_gain": 0.6631,
+            "entities_covered": [
+              "hook_lime_footprint"
+            ]
+          },
+          {
+            "span_id": "misbelief:pei_forged_seal",
+            "source_kind": "pov_misbelief",
+            "source_ref": "pei_forged_seal",
+            "heading": "POV False Belief — 裴执私藏兵部调闸密牌副本",
+            "content": "POV currently believes: 查档者可能是司天监内部奉命复核水位记录的人。",
+            "char_len": 46,
+            "relevance": 0.48,
+            "marginal_gain": 0.6324,
+            "entities_covered": [
+              "pei_forged_seal",
+              "shen_yan"
+            ]
+          },
+          {
+            "span_id": "char:shen_yan",
+            "source_kind": "character_state",
+            "source_ref": "shen_yan",
+            "heading": "POV Character — 沈砚",
+            "content": "Role: protagonist (司天监正八品灵台郎·机关校勘官). Voice: 冷静缜密，习惯用卡尺刻度、铜齿磨损纹路与水声流速判断人心真伪。 Current Location: archive_pavilion | Status: active | Inventory: bronze_caliper, night_tally. Goals: 查明冬至夜浑天仪迟滞三刻的真凶; 守住通济渠下游三万漕工性命",
+            "char_len": 207,
+            "relevance": 0.55,
+            "marginal_gain": 0.6675,
+            "entities_covered": [
+              "shen_yan",
+              "archive_pavilion"
+            ]
+          },
+          {
+            "span_id": "fact:gu_swapped_gear",
+            "source_kind": "fact",
+            "source_ref": "gu_swapped_gear",
+            "heading": "Known Fact — 顾怀舟亲手置入灌铅铜筹延缓开闸",
+            "content": "顾怀舟为阻止上游暗坝溃决冲毁下游灾民船坞，亲手投下灌铅铜筹令悬闸推迟三刻开启。",
+            "char_len": 39,
+            "relevance": 0.38,
+            "marginal_gain": 0.3776,
+            "entities_covered": [
+              "gu_swapped_gear",
+              "shen_yan"
+            ]
+          },
+          {
+            "span_id": "loc:archive_pavilion",
+            "source_kind": "location",
+            "source_ref": "archive_pavilion",
+            "heading": "Location — 岁差铜版库",
+            "content": "千卷黄麻历注高悬樟木架，地面铺设防潮生石灰。 Access constraint: 夜间落锁封条。",
+            "char_len": 49,
+            "relevance": 0.4,
+            "marginal_gain": 0.364,
+            "entities_covered": [
+              "archive_pavilion"
+            ]
+          },
+          {
+            "span_id": "ch:2",
+            "source_kind": "chapter_memory",
+            "source_ref": "chapter_2",
+            "heading": "Chapter 2 Memory — 《石灰留痕》/ 暗线试探",
+            "content": "沈砚追查夜筹所记的三刻误差，转入岁差铜版库核验旧水位记录，顾怀舟则以借阅旧档为由先一步赶到。半枚皂靴印和一处被擦拭过的铜版编号让沈砚意识到，眼前的异常可能不只关乎顾怀舟，却仍无法判定谁在借案搜档。",
+            "char_len": 98,
+            "relevance": 0.3,
+            "marginal_gain": 0.3627,
+            "entities_covered": [
+              "shen_yan",
+              "shen_yan",
+              "gu_huaizhou",
+              "archive_pavilion"
+            ]
+          },
+          {
+            "span_id": "char:pei_zhi",
+            "source_kind": "character_state",
+            "source_ref": "pei_zhi",
+            "heading": "Character — 裴执",
+            "content": "Role: antagonist (皇城司缉事副使). Voice: 冷峻寡言，审讯时不怒自威，善借半句真话诈出全盘底牌。 Current Location: sluice_gate_bridge | Status: active | Inventory: imperial_warrant, wax_tube. Goals: 追回失窃的兵部密调水牌; 坐实司天监私改历法之罪",
+            "char_len": 188,
+            "relevance": 0.35,
+            "marginal_gain": 0.4345,
+            "entities_covered": [
+              "pei_zhi",
+              "sluice_gate_bridge"
+            ]
+          },
+          {
+            "span_id": "rule:mercury_freeze_rule",
+            "source_kind": "world_rule",
+            "source_ref": "mercury_freeze_rule",
+            "heading": "World Invariant — 水银恒流机关",
+            "content": "浑天仪以地宫水银定重驱动，严冬绝不结冰，唯混入锡铅合剂方会滞涩生垢。",
+            "char_len": 34,
+            "relevance": 0.25,
+            "marginal_gain": 0.2348,
+            "entities_covered": [
+              "mercury_freeze_rule"
+            ]
+          },
+          {
+            "span_id": "rule:curfew_drum_rule",
+            "source_kind": "world_rule",
+            "source_ref": "curfew_drum_rule",
+            "heading": "World Invariant — 京畿暮鼓宵禁",
+            "content": "交子至五更坊门紧闭，无皇城司勘合或司天监急递铜牌不得跨坊驰马。",
+            "char_len": 31,
+            "relevance": 0.25,
+            "marginal_gain": 0.2285,
+            "entities_covered": [
+              "curfew_drum_rule"
+            ]
+          },
+          {
+            "span_id": "ch:1",
+            "source_kind": "chapter_memory",
+            "source_ref": "chapter_1",
+            "heading": "Chapter 1 Memory — 霜痕未干 / 暗线试探",
+            "content": "沈砚在观象浑天台发现星盘与水位推演相差三刻，顾怀舟以仪器误差搪塞，却在袖口留下银灰色锡汞霜痕。两人不揭破彼此的试探，沈砚把异常记入夜筹，暂不追问溜槽库里发生过什么。",
+            "char_len": 82,
+            "relevance": 0.14,
+            "marginal_gain": 0.1108,
+            "entities_covered": [
+              "shen_yan",
+              "shen_yan",
+              "gu_huaizhou",
+              "hun_tian_tower"
+            ]
+          },
+          {
+            "span_id": "hook:hook_tin_amalgam",
+            "source_kind": "foreshadow_hook",
+            "source_ref": "hook_tin_amalgam",
+            "heading": "Chekhov Hook (escalated, urgency=0.42) — 顾怀舟袖口银灰色锡汞霜痕",
+            "content": "Planted Ch.1: 顾怀舟执灯时苍青袍袖内侧沾有一线银白腻粉，遇热微现金属光泽。 Clues: 锡铅投入水银溜槽会结出银白汞齐霜痕。",
+            "char_len": 70,
+            "relevance": 0.0926,
+            "marginal_gain": 0.0467,
+            "entities_covered": [
+              "hook_tin_amalgam"
+            ]
+          }
+        ]
+      },
+      "initial_draft": "生石灰铺得薄，灯影一扫就泛白。裴执蹲下来，指腹压过地面，沙沙的干响从鞋底渗出来。半枚皂靴印的轮廓还残在墙角，靴尖朝东，靴跟朝西——他昨夜来时踩的方向。鞋底嵌的贝壳碎屑早被扫帚抹掉了，可那点凸起还在，像被指甲掐过的茧。\n\n他从蜡筒里抽出拓片，黄麻纸边角毛糙，是旧档册子撕下来的。拓的是第十七架第三排，编号“癸酉·水部·卷三”。他用指甲沿着纸背划过，蜡油在指腹下软了半分，那点甜腻的松香混进石灰的涩气里。卷三的旧闸水位记录，他记得清楚，冬至夜前七日的潮差，比例行核校多出两寸三分。\n\n铜版目录摊在膝头，他翻到卷三对应的页码。页眉处印着“癸酉·水部·卷三”，可纸页右下角，原本该有铜版编号的地方，空着。一行浅痕，是被布蘸水擦过的痕迹，石灰粉还浮在凹槽里，没被踩实。\n\n灯芯爆了个小火星。裴执没动。\n\n“靴跟压痕偏了半分。”沈砚的声音从书架后传来，像卡尺量过，“你转身的时候，鞋底带起的石灰没落回原位。”\n\n裴执翻到下一页，指尖停在“卷四”的起始处。“卷三的水位记录，沈校勘也查过？”\n\n“查过。”沈砚缓步绕出书架，手里捏着青铜卡尺，尺身磨得发暗，刻度线却还清晰。他没看裴执，目光停在卷三的拓片上，“靴印方向是往东，可被擦过的铜版编号，是西边第三排。你昨晚从东墙角往西挪了七步。”\n\n裴执把拓片捺平在目录上，蜡油在纸面压出一圈浅凹。“我比沈校勘早半个时辰来过。”\n\n“所以卷三的记录，你抄了什么，没抄什么？”\n\n“抄了潮差数据。”裴执松开手指，拓片浮在书页上，没完全贴住，“午时前必须交差，沈校勘若要核对，我誊抄的底本可以留着。”\n\n沈砚的卡尺轻轻叩了叩书页边缘，铜铁相碰，一声短促的轻响。“抄了水部卷三的潮差，没抄卷四的开闸刻时。”他顿了顿，尺尖点向裴执袖口，“你蜡筒里的封蜡，是兵部调闸密牌用的松脂混合蜂蜡。旧档里没有密牌副本的编号，但卷四第十二页，写着今岁冬至悬闸的实刻。”\n\n库门在远处响了一声，像有人经过。裴执没抬头，只把蜡筒收回袖中。蜡筒外壁的皇城司 seal 还在，可封蜡已裂开一道细缝，里头的拓片边缘翘起，露出“卷四”的墨字一角。\n\n“午时前交差，我也不愿拖到次日。”裴执终于抬头，目光扫过沈砚的卡尺，“沈校勘若信得过，卷四的实刻，我记在另一份底本上。”\n\n“不必。”沈砚收起卡尺，尺柄在掌心转了半圈，“库中只留一份底稿，明日悬闸廊桥见。你带卷四的实刻，我带足印的走向——两样对上了，才能知道是谁在开闸刻时上做了手脚。”\n\n铜闩从槽口滑落的声音清脆而短，像被暂时封存的账。两人没再说话，各自退到门侧。沈砚退得慢些，袖口擦过樟木架，带下几粒陈年樟脑子，落在石灰地上，发出微不可闻的碎响。\n\n裴执先跨出门槛，靴跟踏在青砖上，发出沉稳的笃声。沈砚合上铜版目录，页边的石灰粉簌簌抖落。他低头看，卷三的编号痕迹旁，还留着一点灰白粉末的指印，像是被人急着抹过，又没抹干净。\n\n殊不知顾怀舟在三日前便将灌铅铜筹投入水银溜槽，只为此刻悬闸的三刻延误，能换下游三万灾民的船坞不被溃坝冲垮。",
+      "final_prose": "生石灰铺得薄，灯影一扫就泛白。裴执蹲下来，指腹压过地面，沙沙的干响从鞋底渗出来。半枚皂靴印的轮廓还残在墙角，靴尖朝东，靴跟朝西——他昨夜来时踩的方向。鞋底嵌的贝壳碎屑早被扫帚抹掉了，可那点凸起还在，像被指甲掐过的茧。\n\n他从蜡筒里抽出拓片，黄麻纸边角毛糙，是旧档册子撕下来的。拓的是第十七架第三排，编号\"癸酉·水部·卷三\"。他用指甲沿着纸背划过，蜡油在指腹下软了半分，那点甜腻的松香混进石灰的涩气里。他把拓片翻过来，对着灯芯凑近——纸背透出的墨迹，密密的数列，每行末尾都有一个加注的小字，\"差\"，\"差\"，\"差\"，连写了七行。\n\n铜版目录摊在膝头，他翻到卷三对应的页码。页眉处印着\"癸酉·水部·卷三\"，可纸页右下角，原本该有铜版编号的地方，空着。一行浅痕，是被布蘸水擦过的痕迹，石灰粉还浮在凹槽里，没被踩实。\n\n灯芯爆了个小火星。裴执没动。\n\n\"靴跟压痕偏了半分。\"沈砚的声音从书架后传来，像卡尺量过，\"你转身的时候，鞋底带起的石灰没落回原位。\"\n\n裴执翻到下一页，指尖停在\"卷四\"的起始处。\"卷三的水位记录，沈校勘也查过？\"\n\n\"查过。\"沈砚缓步绕出书架，手里捏着青铜卡尺，尺身磨得发暗，刻度线却还清晰。他没看裴执，目光停在卷三的拓片上，\"靴印方向是往东，可被擦过的铜版编号，是西边第三排。你昨晚从东墙角往西挪了七步。\"\n\n裴执把拓片捺平在目录上，蜡油在纸面压出一圈浅凹。\"我比沈校勘早半个时辰来过。\"\n\n\"所以卷三的记录，你抄了什么，没抄什么？\"\n\n\"抄了潮差数据。\"裴执松开手指，拓片浮在书页上，没完全贴住，\"午时前必须交差，沈校勘若要核对，我誊抄的底本可以留着。\"\n\n沈砚的卡尺轻轻叩了叩书页边缘，铜铁相碰，一声短促的轻响。\"抄了水部卷三的潮差，没抄卷四的开闸刻时。\"他顿了顿，尺尖点向裴执袖口，\"你蜡筒里的封蜡……味道比寻常的浓些。\"\n\n库门在远处响了一声，像有人经过。裴执没抬头，只把蜡筒收回袖中。蜡筒外壁的皇城司 seal 还在，可封蜡已裂开一道细缝，里头的拓片边缘翘起，露出\"卷四\"的墨字一角。\n\n\"午时前交差，我也不愿拖到次日。\"裴执终于抬头，目光扫过沈砚的卡尺，\"沈校勘若信得过，卷四的实刻，我记在另一份底本上。\"\n\n\"不必。\"沈砚收起卡尺，尺柄在掌心转了半圈，\"库中只留一份底稿，明日悬闸廊桥见。你带卷四的实刻，我带足印的走向——两样对上了，才能知道是谁在开闸刻时上做了手脚。\"\n\n铜闩从槽口滑落的声音清脆而短，像被暂时封存的账。两人没再说话，各自退到门侧。沈砚退得慢些，袖口擦过樟木架，带下几粒陈年樟脑子，落在石灰地上，发出微不可闻的碎响。\n\n裴执先跨出门槛，靴跟踏在青砖上，发出沉稳的笃声。沈砚合上铜版目录，页边的石灰粉簌簌抖落。他低头看，卷三的编号痕迹旁，还留着一点灰白粉末的指印，像是被人急着抹过，又没抹干净。",
+      "audit_passed": true,
+      "audit_rounds": 2,
+      "audit_findings": [
+        {
+          "finding_id": "det-omniscient-r1-328",
+          "round_found": 1,
+          "severity": "blocking",
+          "category": "epistemic_leak",
+          "title": "Omniscient narrator intrusion breaks third-limited POV contract",
+          "evidence_excerpt": "...砖上，发出沉稳的笃声。沈砚合上铜版目录，页边的石灰粉簌簌抖落。他低头看，卷三的编号痕迹旁，还留着一点灰白粉末的指印，像是被人急着抹过，又没抹干净。  殊不知顾怀舟在三日前便将灌铅铜筹投入水银溜槽，只为此刻悬闸的三刻延误，能换下游三万灾民的船坞不被溃坝冲垮。...",
+          "violated_ref": "pov:shen_yan",
+          "explanation": "Detected omniscient narrator phrase '殊不知' outside shen_yan's immediate awareness.",
+          "surgical_directive": "Eliminate '殊不知' and render only sensory facts perceptible to shen_yan in the moment.",
+          "resolved": true
+        },
+        {
+          "finding_id": "llm-atropos-r1-1",
+          "round_found": 1,
+          "severity": "blocking",
+          "category": "epistemic_leak",
+          "title": "Shen identifies the secret seal wax and its purpose",
+          "evidence_excerpt": "“你蜡筒里的封蜡，是兵部调闸密牌用的松脂混合蜂蜡。”",
+          "violated_ref": "[pei_forged_seal] 裴执私藏兵部调闸密牌副本: 裴执早在三日前便截获兵部密牌副本，借浑天仪之案搜查司天监旧档。",
+          "explanation": "Shen states that the wax in Pei’s tube is used for the Ministry of War’s sluice-adjustment seal. The draft gives no in-scene basis for Shen to know about the concealed seal copy or identify its sealing wax.",
+          "surgical_directive": "Remove Shen’s identification of the seal wax, or establish an observable, independent basis for that conclusion without revealing the forbidden secret.",
+          "resolved": true
+        }
+      ],
+      "style_metrics": {
+        "length_units": 955,
+        "paragraph_count": 16,
+        "sentence_count": 44,
+        "sentence_length_cv": 0.5245,
+        "dialogue_ratio": 0.2968,
+        "cliche_hits": 0,
+        "banned_matches": []
+      },
+      "events_committed": [
+        {
+          "event_id": "ev-ch3-3-1",
+          "chapter": 3,
+          "scene": 1,
+          "kind": "location_move",
+          "subject_id": "pei_zhi",
+          "predicate": "moves_to",
+          "old_value": "sluice_gate_bridge",
+          "new_value": "archive_pavilion",
+          "location_id": "archive_pavilion",
+          "witnesses": [
+            "pei_zhi"
+          ],
+          "summary": "裴执返回岁差铜版库，试图确认搜档留下的足印与编号痕迹。"
+        },
+        {
+          "event_id": "ev-ch3-3-2",
+          "chapter": 3,
+          "scene": 1,
+          "kind": "revelation",
+          "subject_id": "pei_zhi",
+          "predicate": "admits_prior_search",
+          "old_value": "对沈砚隐瞒曾先行搜档",
+          "new_value": "承认早于沈砚查过旧档，但未说明密牌副本来源",
+          "location_id": "archive_pavilion",
+          "witnesses": [
+            "shen_yan"
+          ],
+          "summary": "裴执承认先行搜档，令旧档调查从单线追查转为彼此核验。"
+        },
+        {
+          "event_id": "ev-ch3-3-3",
+          "chapter": 3,
+          "scene": 1,
+          "kind": "plot_milestone",
+          "subject_id": "shen_yan",
+          "predicate": "sets_joint_verification",
+          "old_value": "独自追查铜版编号",
+          "new_value": "与裴执约定核验拓片、足印及开闸记录",
+          "location_id": "archive_pavilion",
+          "witnesses": [
+            "pei_zhi"
+          ],
+          "summary": "沈砚将足印线索转化为通往悬闸记录的共同核验计划。"
+        }
+      ],
+      "epistemic_committed": [
+        {
+          "transition_id": "ep-ch3-3-1",
+          "chapter": 3,
+          "scene": 2,
+          "character_id": "pei_zhi",
+          "fact_id": "pei_forged_seal",
+          "belief": "witnessed",
+          "believed_value": "自己三日前截获并私藏了兵部调闸密牌副本，且沈砚已看出自己早于他搜过旧档。",
+          "trigger_event_id": "",
+          "rationale": "裴执清楚副本的来历，也亲历沈砚指出足印方向和编号擦拭痕迹。"
+        },
+        {
+          "transition_id": "ep-ch3-3-2",
+          "chapter": 3,
+          "scene": 2,
+          "character_id": "shen_yan",
+          "fact_id": "pei_forged_seal",
+          "belief": "suspected",
+          "believed_value": "裴执可能持有与兵部调闸有关的拓片或副本，但其来源及真伪未明。",
+          "trigger_event_id": "",
+          "rationale": "裴执承认先行搜档且拒绝交出蜡筒，足以形成怀疑，尚不足以确认密牌副本。"
+        }
+      ],
+      "hooks_updated": [],
+      "prev_merkle_hash": "4735511ca5d59ae3a9b5e0a68a3fc9aee810b25cc344069cc7b2c66771a6ab66",
+      "merkle_hash": "280e9bf23126b88a9d1f188010501cd2c8e20b598bfbae7b219c317f915e06e4",
+      "committed_at": "2026-12-05T23:55:35+00:00",
+      "call_traces": [
+        {
+          "call_id": "ff4c7d9de0",
+          "stage": "ch3_lachesis_branches",
+          "agent_role": "lachesis",
+          "public_model": "gpt-5.6-sol",
+          "attempts": 1,
+          "latency_ms": 89692.72,
+          "prompt_chars": 2763,
+          "response_chars": 10154,
+          "status_code": 200,
+          "error_kind": null
+        },
+        {
+          "call_id": "4e0f24ad9f",
+          "stage": "ch3_draft",
+          "agent_role": "clotho",
+          "public_model": "claude-sonnet-5",
+          "attempts": 1,
+          "latency_ms": 9129.98,
+          "prompt_chars": 2981,
+          "response_chars": 1239,
+          "status_code": 200,
+          "error_kind": null
+        },
+        {
+          "call_id": "afabb9511f",
+          "stage": "ch3_atropos_audit_r1",
+          "agent_role": "atropos",
+          "public_model": "gpt-5.6-sol",
+          "attempts": 1,
+          "latency_ms": 5631.4,
+          "prompt_chars": 2224,
+          "response_chars": 655,
+          "status_code": 200,
+          "error_kind": null
+        },
+        {
+          "call_id": "81bfd1ed12",
+          "stage": "ch3_surgical_repair",
+          "agent_role": "clotho",
+          "public_model": "claude-sonnet-5",
+          "attempts": 1,
+          "latency_ms": 8613.48,
+          "prompt_chars": 2090,
+          "response_chars": 1145,
+          "status_code": 200,
+          "error_kind": null
+        },
+        {
+          "call_id": "be8cf08033",
+          "stage": "ch3_atropos_audit_r2",
+          "agent_role": "atropos",
+          "public_model": "gpt-5.6-sol",
+          "attempts": 1,
+          "latency_ms": 9735.12,
+          "prompt_chars": 2130,
+          "response_chars": 317,
+          "status_code": 200,
+          "error_kind": null
+        },
+        {
+          "call_id": "f152d1acff",
+          "stage": "ch3_surgical_repair",
+          "agent_role": "clotho",
+          "public_model": "claude-sonnet-5",
+          "attempts": 1,
+          "latency_ms": 7483.07,
+          "prompt_chars": 1530,
+          "response_chars": 1169,
+          "status_code": 200,
+          "error_kind": null
+        }
+      ]
+    },
+    {
+      "chapter_num": 4,
+      "title": "《霜痕照筹》/ 暗语合证",
+      "synopsis": "沈砚没有当众拆穿裴执，而是把铜版编号、皂靴印和夜筹上的三刻误差摆成一场无声的验算。顾怀舟袖口的锡汞霜痕终于与地宫水银溜槽的记录对上，沈砚由此看出他确实延迟了开闸，却还不知那三刻是在救人还是害人。",
+      "pov_character": "shen_yan",
+      "location_id": "archive_pavilion",
+      "present_characters": [
+        "shen_yan",
+        "gu_huaizhou",
+        "pei_zhi"
+      ],
+      "arc_phase": "终局·伏笔合龙",
+      "target_tension": 0.878,
+      "achieved_tension": 0.878,
+      "selected_branch_id": "ch4-b1",
+      "candidate_branches": [
+        {
+          "branch_id": "ch4-b1",
+          "label": "《霜痕照筹》/ 暗语合证",
+          "strategy": "subtext_misdirection",
+          "pov_character": "shen_yan",
+          "present_characters": [
+            "shen_yan",
+            "gu_huaizhou",
+            "pei_zhi"
+          ],
+          "location_id": "archive_pavilion",
+          "target_tension": 0.878,
+          "predicted_tension": 0.878,
+          "premise": "沈砚没有当众拆穿裴执，而是把铜版编号、皂靴印和夜筹上的三刻误差摆成一场无声的验算。顾怀舟袖口的锡汞霜痕终于与地宫水银溜槽的记录对上，沈砚由此看出他确实延迟了开闸，却还不知那三刻是在救人还是害人。",
+          "scene_beats": [
+            {
+              "beat_index": 1,
+              "heading": "三刻并置",
+              "action": "沈砚把夜筹、铜版副拓与被擦去编号的旧档依次铺开，请裴执解释为何密牌副本的调闸时刻与铜版记录相差三刻。",
+              "subtext_conflict": "沈砚给裴执留出自证的余地，裴执却把每一次停顿都当成沈砚已经掌握密牌来路的信号。",
+              "sensory_anchor": "石灰粉粘在铜版边缘，指腹一擦便留下苍白的半弧。",
+              "epistemic_note": "沈砚确认皂靴印与裴执搜档有关，但尚未确认他截获密牌的具体时间。"
+            },
+            {
+              "beat_index": 2,
+              "heading": "霜痕入证",
+              "action": "顾怀舟从地宫水银溜槽库赶到，沈砚以铜版上的残留汞迹比对他袖口的银灰霜痕；顾怀舟不否认自己动过灌铅铜筹。",
+              "subtext_conflict": "顾怀舟承认行动，却不肯先说救的是谁；沈砚克制追问，担心一旦逼问便把裴执推向销毁密牌的选择。",
+              "sensory_anchor": "灯火照过袖口，锡汞结霜处泛出冷白的细光。",
+              "epistemic_note": "沈砚亲眼确认顾怀舟亲手置入灌铅铜筹并延迟开闸；延闸动机仍待查证。"
+            },
+            {
+              "beat_index": 3,
+              "heading": "未宣之名",
+              "action": "裴执将密牌副本压在铜版编号上，承认三日前截获它并借浑天仪之案搜查旧档；他要求先核实上游暗坝的水势，再交代截牌缘由。",
+              "subtext_conflict": "三人都拿出了部分真相，却都把最危险的一段留在自己手中；沈砚选择暂不呈报，换取共同查验水势的时间。",
+              "sensory_anchor": "蜡筒滚到桌沿，被沈砚用青铜卡尺挡住。",
+              "epistemic_note": "沈砚获知裴执私藏兵部密牌副本并利用案件搜档；裴执也察觉沈砚知道他留下了皂靴印。"
+            },
+            {
+              "beat_index": 4,
+              "heading": "合账待开",
+              "action": "沈砚把三刻延误标在水位推演图上，发现它恰好避开暗坝预估溃决时段，却在图旁留下“船坞待核”四字。",
+              "subtext_conflict": "顾怀舟把延闸解释成必要之举，沈砚不肯让结果替动机开脱；裴执则担心公开密牌会暴露兵部调闸链条。",
+              "sensory_anchor": "铜卡尺沿水位线轻轻划过，刻度声在档库里格外清楚。",
+              "epistemic_note": "三人形成暂时合作，但只有沈砚掌握完整的因果疑点，灾民船坞是否获救仍未证实。"
+            }
+          ],
+          "proposed_events": [
+            {
+              "event_id": "ev-ch4-1-1",
+              "chapter": 4,
+              "scene": 1,
+              "kind": "revelation",
+              "subject_id": "gu_huaizhou",
+              "predicate": "admitted_delaying_sluice",
+              "old_value": "未公开承认",
+              "new_value": "承认亲手置入灌铅铜筹，令悬闸延迟三刻",
+              "location_id": "archive_pavilion",
+              "witnesses": [
+                "shen_yan",
+                "pei_zhi"
+              ],
+              "summary": "顾怀舟在沈砚以锡汞霜痕与旧记录对证后，承认自己动过闸筹。"
+            },
+            {
+              "event_id": "ev-ch4-1-2",
+              "chapter": 4,
+              "scene": 1,
+              "kind": "revelation",
+              "subject_id": "pei_zhi",
+              "predicate": "admitted_seal_copy",
+              "old_value": "隐瞒密牌副本来源",
+              "new_value": "承认三日前截获兵部调闸密牌副本并借案搜档",
+              "location_id": "archive_pavilion",
+              "witnesses": [
+                "shen_yan",
+                "gu_huaizhou"
+              ],
+              "summary": "裴执解释皂靴印与被擦拭编号的来由，但暂未交代截牌的全部目的。"
+            },
+            {
+              "event_id": "ev-ch4-1-3",
+              "chapter": 4,
+              "scene": 1,
+              "kind": "plot_milestone",
+              "subject_id": "shen_yan",
+              "predicate": "formed_temporary_inquiry",
+              "old_value": "分别追查异常",
+              "new_value": "与顾怀舟、裴执约定先核验暗坝与船坞水势",
+              "location_id": "archive_pavilion",
+              "witnesses": [
+                "gu_huaizhou",
+                "pei_zhi"
+              ],
+              "summary": "三人把彼此掌握的線索暫時合併，仍保留各自未說出的動機。"
+            }
+          ],
+          "proposed_epistemic": [
+            {
+              "transition_id": "ep-ch4-1-1",
+              "chapter": 4,
+              "scene": 2,
+              "character_id": "shen_yan",
+              "fact_id": "gu_swapped_gear",
+              "belief": "witnessed",
+              "believed_value": "顾怀舟亲手置入灌铅铜筹，延迟悬闸三刻",
+              "trigger_event_id": "",
+              "rationale": "顾怀舟当面承认，且锡汞霜痕与溜槽旧记录相互印证。"
+            },
+            {
+              "transition_id": "ep-ch4-1-2",
+              "chapter": 4,
+              "scene": 2,
+              "character_id": "shen_yan",
+              "fact_id": "pei_forged_seal",
+              "belief": "witnessed",
+              "believed_value": "裴执三日前截获密牌副本，并借浑天仪之案搜查旧档",
+              "trigger_event_id": "",
+              "rationale": "裴执当面承认截牌与搜档，沈砚此前的皂靴印判断得到解释。"
+            }
+          ],
+          "hooks_advanced": [
+            "hook_tin_amalgam",
+            "hook_lime_footprint"
+          ],
+          "hooks_paid_off": [
+            "hook_tin_amalgam",
+            "hook_lime_footprint"
+          ],
+          "hooks_planted": [],
+          "canon_warnings": [],
+          "arbiter_rationale": "以两枚已升级伏笔分别兑现锡汞霜痕与皂靴印，同时把“延闸是否救人”留作新的因果悬念。代价是公开冲突被暂缓，推进依赖沈砚维持脆弱的合作。",
+          "scores": {
+            "pacing_alignment": 1.0,
+            "foreshadow_relief": 1.0,
+            "dramatic_irony": 1.0,
+            "arbiter_quality": 0.89,
+            "canon_penalty": 0.0,
+            "composite": 0.9692
+          },
+          "selected": true
+        },
+        {
+          "branch_id": "ch4-b3",
+          "label": "《副牌入夜》/ 裴执的证词",
+          "strategy": "convergent_escalation",
+          "pov_character": "pei_zhi",
+          "present_characters": [
+            "pei_zhi",
+            "shen_yan",
+            "gu_huaizhou"
+          ],
+          "location_id": "archive_pavilion",
+          "target_tension": 0.878,
+          "predicted_tension": 0.878,
+          "premise": "转入裴执视角后，铜版库里的半枚皂靴印成了他无法抹去的自证：他确实截获密牌，却并非只为牵制顾怀舟。沈砚从他的蜡筒里看出另一段被截断的调闸时刻，裴执不得不在保住证据与承认自己早已介入之间作出选择。",
+          "scene_beats": [
+            {
+              "beat_index": 1,
+              "heading": "蜡筒未封",
+              "action": "裴执在岁差铜版库重新查看密牌副本，发现沈砚已经用青铜卡尺压住蜡筒，无法悄悄取回被擦拭编号的记录。",
+              "subtext_conflict": "裴执想把搜档说成奉命查案，沈砚不问命令来源，只将半枚皂靴印的位置与他的站位对齐。",
+              "sensory_anchor": "生石灰受潮结成薄壳，靴底边缘的粉末一碰便落。",
+              "epistemic_note": "裴执知道沈砚已把脚印与密牌副本联系起来，也察觉继续否认只会使证据看起来更像销毁痕迹。"
+            },
+            {
+              "beat_index": 2,
+              "heading": "截牌缘由",
+              "action": "裴执承认三日前截获兵部密牌副本，原想查明为何开闸时刻与旧水位推演不合；他将密牌上缺失的一段时刻指给沈砚看，却没有说明是谁让他追查。",
+              "subtext_conflict": "裴执用事实换取沈砚暂缓上报，沈砚则把沉默当作待核验的条件，而非谅解。",
+              "sensory_anchor": "蜡筒裂缝里渗出暗红封蜡，落在铜版的刮痕之间。",
+              "epistemic_note": "沈砚确认裴执截牌和搜档；密牌为何缺段、裴执是否另有授意仍然不明。"
+            },
+            {
+              "beat_index": 3,
+              "heading": "袖霜来客",
+              "action": "顾怀舟带着地宫溜槽库的水痕记录进入档库，沈砚把记录与裴执手中的密牌并排，三刻延迟恰好落在暗坝风险升高之前。",
+              "subtext_conflict": "裴执想把密牌当作追责凭证，顾怀舟只把它看成会误导闸卒的残缺命令；沈砚要求二人先解释时刻，再争谁有权处置。",
+              "sensory_anchor": "湿纸贴住铜版，水银气味压过旧纸与石灰的涩味。",
+              "epistemic_note": "三人确认两组记录存在三刻差异，但尚未确认上游暗坝是否已溃或船坞是否受威胁。"
+            },
+            {
+              "beat_index": 4,
+              "heading": "留证不归",
+              "action": "顾怀舟承认自己置入灌铅铜筹以延闸三刻，裴执把密牌副本与蜡筒留在桌上，沈砚则拒绝替任何一人销毁或定罪，提出以原件共同查验水势。",
+              "subtext_conflict": "裴执放弃秘密控制证据，却仍不交代截牌授意；顾怀舟承认手段，却不肯承诺接受兵部追责。",
+              "sensory_anchor": "蜡封碎片与锡汞霜屑并列在案，灯影将两者照成相近的灰白。",
+              "epistemic_note": "沈砚确认顾怀舟延闸事实，裴执也知道沈砚已经识破其搜档动机的一部分；双方仍保留关键背景。"
+            }
+          ],
+          "proposed_events": [
+            {
+              "event_id": "ev-ch4-3-1",
+              "chapter": 4,
+              "scene": 1,
+              "kind": "revelation",
+              "subject_id": "pei_zhi",
+              "predicate": "admitted_seal_copy",
+              "old_value": "以借阅旧档为由掩饰搜查",
+              "new_value": "承认三日前截获密牌副本并借案追查调闸时刻",
+              "location_id": "archive_pavilion",
+              "witnesses": [
+                "shen_yan"
+              ],
+              "summary": "裴执从自身视角说明截牌与搜档的直接目的，但隐去可能的授意来源。"
+            },
+            {
+              "event_id": "ev-ch4-3-2",
+              "chapter": 4,
+              "scene": 1,
+              "kind": "item_transfer",
+              "subject_id": "pei_zhi",
+              "predicate": "left_evidence_with",
+              "old_value": "持有密牌副本与蜡筒",
+              "new_value": "将密牌副本与蜡筒留在共同查验的案上",
+              "location_id": "archive_pavilion",
+              "witnesses": [
+                "shen_yan",
+                "gu_huaizhou"
+              ],
+              "summary": "裴执不再独占物证，但交证不等于放弃隐瞒授意来源。"
+            },
+            {
+              "event_id": "ev-ch4-3-3",
+              "chapter": 4,
+              "scene": 1,
+              "kind": "revelation",
+              "subject_id": "gu_huaizhou",
+              "predicate": "admitted_delaying_sluice",
+              "old_value": "以仪器误差搪塞",
+              "new_value": "承认亲手置入灌铅铜筹，令悬闸延迟三刻",
+              "location_id": "archive_pavilion",
+              "witnesses": [
+                "shen_yan",
+                "pei_zhi"
+              ],
+              "summary": "顾怀舟以溜槽水痕和密牌时刻相互印证后承认改闸。"
+            },
+            {
+              "event_id": "ev-ch4-3-4",
+              "chapter": 4,
+              "scene": 1,
+              "kind": "plot_milestone",
+              "subject_id": "shen_yan",
+              "predicate": "proposed_joint_verification",
+              "old_value": "分别持有矛盾线索",
+              "new_value": "要求三方保留原件并共同核验水势",
+              "location_id": "archive_pavilion",
+              "witnesses": [
+                "gu_huaizhou",
+                "pei_zhi"
+              ],
+              "summary": "沈砚把裴执的证据动机与顾怀舟的行动后果并置，推进到共同查验而非立即裁决。"
+            }
+          ],
+          "proposed_epistemic": [
+            {
+              "transition_id": "ep-ch4-3-1",
+              "chapter": 4,
+              "scene": 2,
+              "character_id": "shen_yan",
+              "fact_id": "pei_forged_seal",
+              "belief": "witnessed",
+              "believed_value": "裴执三日前截获密牌副本，并借浑天仪之案搜查旧档",
+              "trigger_event_id": "",
+              "rationale": "裴执当面承认截牌与追查时刻，并将副本及蜡筒留作共同查验。"
+            },
+            {
+              "transition_id": "ep-ch4-3-2",
+              "chapter": 4,
+              "scene": 2,
+              "character_id": "shen_yan",
+              "fact_id": "gu_swapped_gear",
+              "belief": "witnessed",
+              "believed_value": "顾怀舟亲手置入灌铅铜筹，令悬闸延迟三刻",
+              "trigger_event_id": "",
+              "rationale": "顾怀舟当面承认，且溜槽水痕记录与密牌时刻显示同一段延迟。"
+            }
+          ],
+          "hooks_advanced": [
+            "hook_lime_footprint",
+            "hook_tin_amalgam"
+          ],
+          "hooks_paid_off": [
+            "hook_lime_footprint",
+            "hook_tin_amalgam"
+          ],
+          "hooks_planted": [],
+          "canon_warnings": [],
+          "arbiter_rationale": "以裴执为视角重释前两章的皂靴印与搜档行为，使次要角色成为因果链的见证者，而不是单纯的阻碍。两条伏笔均得到证实，但截牌授意与暗坝实况继续保留，提供后续追查空间。",
+          "scores": {
+            "pacing_alignment": 1.0,
+            "foreshadow_relief": 1.0,
+            "dramatic_irony": 1.0,
+            "arbiter_quality": 0.88,
+            "canon_penalty": 0.0,
+            "composite": 0.9664
+          },
+          "selected": false
+        },
+        {
+          "branch_id": "ch4-b2",
+          "label": "《悬闸之前》/ 当面对质",
+          "strategy": "high_stakes_revelation",
+          "pov_character": "shen_yan",
+          "present_characters": [
+            "shen_yan",
+            "gu_huaizhou",
+            "pei_zhi"
+          ],
+          "location_id": "sluice_gate_bridge",
+          "target_tension": 0.878,
+          "predicted_tension": 0.878,
+          "premise": "沈砚携夜筹直赴通济渠第一悬闸廊桥，当着顾怀舟与裴执的面质问三刻误差和被擦去的铜版编号。顾怀舟被迫承认延闸，裴执则亮出密牌副本反击；真相提前碰撞，却令悬闸值守与灾民船坞一同暴露在可能失控的水势前。",
+          "scene_beats": [
+            {
+              "beat_index": 1,
+              "heading": "廊桥截问",
+              "action": "沈砚在悬闸廊桥拦住刚从地宫溜槽库上来的顾怀舟，把夜筹上的三刻误差与他袖口霜痕并列质问。",
+              "subtext_conflict": "沈砚要的是完整因果，顾怀舟只愿承认自己动手；两人都明白此处的每句答话都可能传到闸卒耳中。",
+              "sensory_anchor": "闸下水声忽紧忽缓，湿冷雾气贴在袖口的银灰霜痕上。",
+              "epistemic_note": "沈砚从霜痕和时刻对应推断顾怀舟动过闸筹，尚未取得口头承认。"
+            },
+            {
+              "beat_index": 2,
+              "heading": "副牌翻面",
+              "action": "裴执赶到后掏出兵部调闸密牌副本，指出沈砚不该只盯顾怀舟：密牌上的开闸时刻已被人改写，铜版库的擦痕是他追查改写痕迹留下的。",
+              "subtext_conflict": "裴执以公开密牌逼众人正视官署责任，却也暴露自己私截军令的罪责；沈砚必须判断这是坦白还是抢先定调。",
+              "sensory_anchor": "蜡封被掰开时发出脆裂声，湿风把纸页边角吹得颤动。",
+              "epistemic_note": "沈砚亲见裴执持有密牌副本并听见他承认搜档，但密牌是否被改写仍缺独立核验。"
+            },
+            {
+              "beat_index": 3,
+              "heading": "三刻承认",
+              "action": "顾怀舟承认投下灌铅铜筹，将开闸推迟三刻，并指出若不延后，上游暗坝溃决会冲向下游灾民船坞；他提出立即派人核查船坞水位。",
+              "subtext_conflict": "顾怀舟拿迫在眉睫的风险为擅自改闸辩护，裴执要求按密牌恢复开闸，沈砚拒绝让任何一方独占处置权。",
+              "sensory_anchor": "桥板在脚下微震，闸索上的水珠接连坠入黑水。",
+              "epistemic_note": "沈砚确认顾怀舟延闸事实，听到其救援动机；暗坝风险与船坞现况仍未经现场查验。"
+            },
+            {
+              "beat_index": 4,
+              "heading": "停令待验",
+              "action": "沈砚命闸卒暂缓执行两道相冲的时刻口令，派人分别去暗坝与船坞报水；顾怀舟和裴执各自留下标记，承诺若报水相反便当场交出证据。",
+              "subtext_conflict": "沈砚以短暂停令争取核验窗口，却把责任集中到自己身上；顾、裴都不愿先交出能牵连同僚的原件。",
+              "sensory_anchor": "铜铃被风吹响，回音沿着廊桥传到闸门另一侧。",
+              "epistemic_note": "三人形成临时的现场核验安排，谁的判断正确仍未定，开闸风险被推迟而非消除。"
+            }
+          ],
+          "proposed_events": [
+            {
+              "event_id": "ev-ch4-2-1",
+              "chapter": 4,
+              "scene": 1,
+              "kind": "location_move",
+              "subject_id": "shen_yan",
+              "predicate": "moved_to",
+              "old_value": "archive_pavilion",
+              "new_value": "sluice_gate_bridge",
+              "location_id": "sluice_gate_bridge",
+              "witnesses": [
+                "gu_huaizhou",
+                "pei_zhi"
+              ],
+              "summary": "沈砚携夜筹赶到悬闸廊桥，当面截问顾怀舟。"
+            },
+            {
+              "event_id": "ev-ch4-2-2",
+              "chapter": 4,
+              "scene": 1,
+              "kind": "revelation",
+              "subject_id": "gu_huaizhou",
+              "predicate": "admitted_delaying_sluice",
+              "old_value": "以仪器误差搪塞",
+              "new_value": "承认延迟开闸三刻，并称为避开暗坝溃决",
+              "location_id": "sluice_gate_bridge",
+              "witnesses": [
+                "shen_yan",
+                "pei_zhi"
+              ],
+              "summary": "顾怀舟在闸前公开承认改动闸筹及其自述动机。"
+            },
+            {
+              "event_id": "ev-ch4-2-3",
+              "chapter": 4,
+              "scene": 1,
+              "kind": "revelation",
+              "subject_id": "pei_zhi",
+              "predicate": "revealed_seal_copy",
+              "old_value": "私藏密牌副本",
+              "new_value": "当众展示副本并承认搜查旧档",
+              "location_id": "sluice_gate_bridge",
+              "witnesses": [
+                "shen_yan",
+                "gu_huaizhou"
+              ],
+              "summary": "裴执亮出密牌副本，将司天监内的疑点直接带入闸前争执。"
+            },
+            {
+              "event_id": "ev-ch4-2-4",
+              "chapter": 4,
+              "scene": 1,
+              "kind": "plot_milestone",
+              "subject_id": "shen_yan",
+              "predicate": "ordered_temporary_hold",
+              "old_value": "闸令相冲，待执行",
+              "new_value": "暂缓执行两道口令，派人核验暗坝与船坞水位",
+              "location_id": "sluice_gate_bridge",
+              "witnesses": [
+                "gu_huaizhou",
+                "pei_zhi"
+              ],
+              "summary": "沈砚选择以短暂停令换取现场证据，承担闸门决策的直接责任。"
+            }
+          ],
+          "proposed_epistemic": [
+            {
+              "transition_id": "ep-ch4-2-1",
+              "chapter": 4,
+              "scene": 2,
+              "character_id": "shen_yan",
+              "fact_id": "gu_swapped_gear",
+              "belief": "witnessed",
+              "believed_value": "顾怀舟亲手投下灌铅铜筹，令悬闸延迟三刻",
+              "trigger_event_id": "",
+              "rationale": "顾怀舟在闸前当众承认改闸。"
+            },
+            {
+              "transition_id": "ep-ch4-2-2",
+              "chapter": 4,
+              "scene": 2,
+              "character_id": "shen_yan",
+              "fact_id": "pei_forged_seal",
+              "belief": "witnessed",
+              "believed_value": "裴执截获并私藏密牌副本，且借案件搜查旧档",
+              "trigger_event_id": "",
+              "rationale": "裴执展示副本并承认搜档，但其关于密牌被改写的说法尚未验证。"
+            }
+          ],
+          "hooks_advanced": [
+            "hook_tin_amalgam",
+            "hook_lime_footprint"
+          ],
+          "hooks_paid_off": [
+            "hook_tin_amalgam",
+            "hook_lime_footprint"
+          ],
+          "hooks_planted": [],
+          "canon_warnings": [
+            "Unexplained transit: 顾怀舟 moves from mercury_vault to sluice_gate_bridge without a declared transit event or connected route."
+          ],
+          "arbiter_rationale": "把档案中的两条线索直接推到闸前，令隐瞒代价立刻变成公共风险。此分支揭露最快、行动压力最高，但密牌被改写及暗坝水情都只是角色陈述，后续必须迅速补上外部核验。",
+          "scores": {
+            "pacing_alignment": 1.0,
+            "foreshadow_relief": 1.0,
+            "dramatic_irony": 1.0,
+            "arbiter_quality": 0.87,
+            "canon_penalty": 0.35,
+            "composite": 0.8061
+          },
+          "selected": false
+        }
+      ],
+      "context_pack": {
+        "chapter": 4,
+        "pov_character": "shen_yan",
+        "budget_chars": 6400,
+        "used_chars": 1194,
+        "aspect_coverage": 1.0,
+        "pairwise_redundancy": 0.0407,
+        "authorized_fact_ids": [
+          "gu_swapped_gear",
+          "pei_forged_seal"
+        ],
+        "misbelieved_fact_ids": [],
+        "masked_secret_ids": [],
+        "spans": [
+          {
+            "span_id": "hook:hook_tin_amalgam",
+            "source_kind": "foreshadow_hook",
+            "source_ref": "hook_tin_amalgam",
+            "heading": "Chekhov Hook (escalated, urgency=0.82) — 顾怀舟袖口银灰色锡汞霜痕",
+            "content": "Planted Ch.1: 顾怀舟执灯时苍青袍袖内侧沾有一线银白腻粉，遇热微现金属光泽。 Clues: 锡铅投入水银溜槽会结出银白汞齐霜痕。",
+            "char_len": 70,
+            "relevance": 0.5,
+            "marginal_gain": 0.6224,
+            "entities_covered": [
+              "hook_tin_amalgam"
+            ]
+          },
+          {
+            "span_id": "ch:3",
+            "source_kind": "chapter_memory",
+            "source_ref": "chapter_3",
+            "heading": "Chapter 3 Memory — 《皂靴过桥》/ 裴执的旧账",
+            "content": "转入裴执视角后，半枚皂靴印不再只是来路不明的痕迹，而成了他搜查岁差铜版库时留下的破绽。裴执赶在沈砚核档前试图取回被擦拭的编号，却发现沈砚已经把那处清理痕迹与他手中的密牌副本联系起来。",
+            "char_len": 91,
+            "relevance": 0.3,
+            "marginal_gain": 0.6188,
+            "entities_covered": [
+              "shen_yan",
+              "pei_zhi",
+              "shen_yan",
+              "archive_pavilion"
+            ]
+          },
+          {
+            "span_id": "hook:hook_lime_footprint",
+            "source_kind": "foreshadow_hook",
+            "source_ref": "hook_lime_footprint",
+            "heading": "Chekhov Hook (escalated, urgency=0.76) — 岁差铜版库生石灰上的半枚皂靴印",
+            "content": "Planted Ch.1: 防潮生石灰边缘留有制式云头皂靴半掌压痕，鞋底嵌有漕河碎贝壳。 Clues: 唯有刚从通济渠廊桥入监之人靴底带有碎河贝。",
+            "char_len": 73,
+            "relevance": 0.5,
+            "marginal_gain": 0.5574,
+            "entities_covered": [
+              "hook_lime_footprint"
+            ]
+          },
+          {
+            "span_id": "fact:gu_swapped_gear",
+            "source_kind": "fact",
+            "source_ref": "gu_swapped_gear",
+            "heading": "Known Fact — 顾怀舟亲手置入灌铅铜筹延缓开闸",
+            "content": "顾怀舟为阻止上游暗坝溃决冲毁下游灾民船坞，亲手投下灌铅铜筹令悬闸推迟三刻开启。",
+            "char_len": 39,
+            "relevance": 0.38,
+            "marginal_gain": 0.4137,
+            "entities_covered": [
+              "gu_swapped_gear",
+              "shen_yan"
+            ]
+          },
+          {
+            "span_id": "char:shen_yan",
+            "source_kind": "character_state",
+            "source_ref": "shen_yan",
+            "heading": "POV Character — 沈砚",
+            "content": "Role: protagonist (司天监正八品灵台郎·机关校勘官). Voice: 冷静缜密，习惯用卡尺刻度、铜齿磨损纹路与水声流速判断人心真伪。 Current Location: archive_pavilion | Status: active | Inventory: bronze_caliper, night_tally. Goals: 查明冬至夜浑天仪迟滞三刻的真凶; 守住通济渠下游三万漕工性命",
+            "char_len": 207,
+            "relevance": 0.55,
+            "marginal_gain": 0.5477,
+            "entities_covered": [
+              "shen_yan",
+              "archive_pavilion"
+            ]
+          },
+          {
+            "span_id": "fact:pei_forged_seal",
+            "source_kind": "fact",
+            "source_ref": "pei_forged_seal",
+            "heading": "Known Fact — 裴执私藏兵部调闸密牌副本",
+            "content": "裴执早在三日前便截获兵部密牌副本，借浑天仪之案搜查司天监旧档。",
+            "char_len": 31,
+            "relevance": 0.38,
+            "marginal_gain": 0.3866,
+            "entities_covered": [
+              "pei_forged_seal",
+              "shen_yan"
+            ]
+          },
+          {
+            "span_id": "loc:archive_pavilion",
+            "source_kind": "location",
+            "source_ref": "archive_pavilion",
+            "heading": "Location — 岁差铜版库",
+            "content": "千卷黄麻历注高悬樟木架，地面铺设防潮生石灰。 Access constraint: 夜间落锁封条。",
+            "char_len": 49,
+            "relevance": 0.4,
+            "marginal_gain": 0.3653,
+            "entities_covered": [
+              "archive_pavilion"
+            ]
+          },
+          {
+            "span_id": "char:gu_huaizhou",
+            "source_kind": "character_state",
+            "source_ref": "gu_huaizhou",
+            "heading": "Character — 顾怀舟",
+            "content": "Role: deuteragonist (司天监少监·水运仪总造官). Voice: 温厚持重，言辞简古，右手指节常年沾有朱砂与铜绿。 Current Location: mercury_vault | Status: active | Inventory: tortoise_copper_seal, cipher_almanac. Goals: 赶在冰凌封河前掩护通济渠暗闸泄洪; 隐瞒私换枢机母轮之事",
+            "char_len": 203,
+            "relevance": 0.35,
+            "marginal_gain": 0.3926,
+            "entities_covered": [
+              "gu_huaizhou",
+              "mercury_vault"
+            ]
+          },
+          {
+            "span_id": "rule:mercury_freeze_rule",
+            "source_kind": "world_rule",
+            "source_ref": "mercury_freeze_rule",
+            "heading": "World Invariant — 水银恒流机关",
+            "content": "浑天仪以地宫水银定重驱动，严冬绝不结冰，唯混入锡铅合剂方会滞涩生垢。",
+            "char_len": 34,
+            "relevance": 0.25,
+            "marginal_gain": 0.2393,
+            "entities_covered": [
+              "mercury_freeze_rule"
+            ]
+          },
+          {
+            "span_id": "char:pei_zhi",
+            "source_kind": "character_state",
+            "source_ref": "pei_zhi",
+            "heading": "Character — 裴执",
+            "content": "Role: antagonist (皇城司缉事副使). Voice: 冷峻寡言，审讯时不怒自威，善借半句真话诈出全盘底牌。 Current Location: archive_pavilion | Status: active | Inventory: imperial_warrant, wax_tube. Goals: 追回失窃的兵部密调水牌; 坐实司天监私改历法之罪",
+            "char_len": 186,
+            "relevance": 0.35,
+            "marginal_gain": 0.3122,
+            "entities_covered": [
+              "pei_zhi",
+              "archive_pavilion"
+            ]
+          },
+          {
+            "span_id": "rule:curfew_drum_rule",
+            "source_kind": "world_rule",
+            "source_ref": "curfew_drum_rule",
+            "heading": "World Invariant — 京畿暮鼓宵禁",
+            "content": "交子至五更坊门紧闭，无皇城司勘合或司天监急递铜牌不得跨坊驰马。",
+            "char_len": 31,
+            "relevance": 0.25,
+            "marginal_gain": 0.2298,
+            "entities_covered": [
+              "curfew_drum_rule"
+            ]
+          },
+          {
+            "span_id": "ch:1",
+            "source_kind": "chapter_memory",
+            "source_ref": "chapter_1",
+            "heading": "Chapter 1 Memory — 霜痕未干 / 暗线试探",
+            "content": "沈砚在观象浑天台发现星盘与水位推演相差三刻，顾怀舟以仪器误差搪塞，却在袖口留下银灰色锡汞霜痕。两人不揭破彼此的试探，沈砚把异常记入夜筹，暂不追问溜槽库里发生过什么。",
+            "char_len": 82,
+            "relevance": 0.14,
+            "marginal_gain": 0.1332,
+            "entities_covered": [
+              "shen_yan",
+              "shen_yan",
+              "gu_huaizhou",
+              "hun_tian_tower"
+            ]
+          },
+          {
+            "span_id": "ch:2",
+            "source_kind": "chapter_memory",
+            "source_ref": "chapter_2",
+            "heading": "Chapter 2 Memory — 《石灰留痕》/ 暗线试探",
+            "content": "沈砚追查夜筹所记的三刻误差，转入岁差铜版库核验旧水位记录，顾怀舟则以借阅旧档为由先一步赶到。半枚皂靴印和一处被擦拭过的铜版编号让沈砚意识到，眼前的异常可能不只关乎顾怀舟，却仍无法判定谁在借案搜档。",
+            "char_len": 98,
+            "relevance": 0.14,
+            "marginal_gain": 0.105,
+            "entities_covered": [
+              "shen_yan",
+              "shen_yan",
+              "gu_huaizhou",
+              "archive_pavilion"
+            ]
+          }
+        ]
+      },
+      "initial_draft": "石灰粉是干的，却粘得住手。\n\n沈砚把第三张铜版副拓压在最上面，手指沿边缘一路带过来，指腹上便留了一道苍白半弧。他没有擦，就那样把手搭在桌沿，等裴执把目光落到那排数字上。\n\n夜筹摆在最左侧。铜版副拓居中。被人擦去编号的旧档——或者说，擦得不够彻底的旧档——压在右边，刀口般的刮痕在灯下仍看得清楚。三样东西并排，像是一道已经列好的算式，只差最后一个等号。\n\n\"密牌副本上的调闸时刻，\"沈砚说，\"与铜版水位记录相差三刻。\"\n\n他没有问这是谁的错。他把这句话说成一个结论，把下面的空白留给裴执。\n\n皇城司缉事副使站在桌对面，蜡黄官服在档库里显出一种陈年茶水的颜色。他看了那三样东西足足有半盏茶的时间，没动，没说话，只有袖中某处发出轻微的摩挲声，像是拇指在反复捻磨一块东西的边角。\n\n沈砚把那半盏茶的沉默记在心里。裴执在想的不是如何解释，他在衡量沈砚手里究竟有几成底牌。\n\n门轴处传来声音。\n\n顾怀舟进来的时候靴底还带着水声，不是雨，是地宫溜槽边常年渗出的那种薄湿，每走一步便在青砖上印出半个深色脚掌。他手里提着一盏小铜灯，右手指节上的铜绿今夜颜色格外深，像是刚从什么地方的缝隙里抠出来的锈。\n\n沈砚没有转头，眼角余光把他从门口到桌边这段路丈量了一遍。\n\n\"少监来得正好。\"他说。\n\n说完便低头，把铜卡尺贴着铜版边缘推过去，刻度齿咬住金属边缘，发出一声细而清的响。档库里没有别的声音，那一声像是被放大了三倍。\n\n顾怀舟在桌边站定，把铜灯放下。灯火顺势照过他搭在桌沿的那只手，照过青灰苍色袍袖的内侧。那一条银白结霜的痕迹就在那里，遇了热，微微泛出冷白的细光，不像朱砂，不像铜绿，是另一种东西。\n\n沈砚把卡尺拿起来，翻转，把量具那端轻轻点了点铜版边角残存的一块汞迹。\n\n\"溜槽库里，\"他问顾怀舟，\"灌铅铜筹还在原位吗？\"\n\n顾怀舟没有答，先看了裴执一眼。那一眼什么都没有，或者说，什么都在里面，只是被压得很低，像是一块浸透了水的布，纹丝不动却重得挤不出任何东西。\n\n然后他说：\"不在。\"\n\n\"是你取下的？\"\n\n\"是我投进去的。\"\n\n裴执这才有了动作，把手从袖中抽出来。蜡筒滚到桌面上，在铜版副拓旁边转了半圈，向桌沿滑去。沈砚手腕一翻，青铜卡尺横过去，把它挡住。\n\n蜡筒停在卡尺一端，纹丝不动。\n\n\"三日前，\"裴执说，声音干净，没有升调，\"密牌在通济渠廊桥截获。副本在我手里。\"他把手压在蜡筒上，却没有收回去，\"浑天仪失准之案，是入档的由头。\"\n\n沈砚看着他的手。\n\n这是今夜第一句完整的真话，所以也是最需要小心的一句。他想到岁差铜版库里那半枚皂靴印，漕河碎贝壳嵌在鞋底纹路里——那不是顾怀舟的靴子，顾怀舟从不走廊桥，他走地宫甬道。那是另一条进来的路，是裴执的路。\n\n\"密牌原件在哪里。\"不是疑问，是核数。\n\n\"上游。\"裴执顿了顿，\"暗坝那边。我要先看水势，再交代截牌的来路。\"\n\n档库里安静了一阵。外面的风把廊庑下悬挂的铜铃吹出一声，只一声，然后又停了。\n\n沈砚把夜筹翻过来，把铜版副拓上的水位刻度用卡尺量了一遍，然后在手边那张水位推演图的空白处写下四个字——\n\n船坞待核。\n\n他写得很慢，像是在算一道还差一步的式子，刻度声在樟木架之间来回弹了几下才散。\n\n顾怀舟看见那四个字，没有说话。他的手指在桌沿动了一下，铜绿从指节边缘蹭落一点，落在石灰粉里，像一粒很小的铁屑。\n\n沈砚把卡尺放平，把三刻的延误标在推演图的水位线上。那三刻恰好落在暗坝预估溃决时段的前沿，刻度线横过去，把两件事的关系压在一道细细的刻痕里。结果是清楚的。动机是另一件事。\n\n他不让结果替动机说话。\n\n\"明日五更，\"他把推演图折起来，\"三人同去上游核验。\"\n\n他把夜筹收进怀里。铜版副拓留在桌上，被石灰粉描出一道苍白的边。蜡筒还压在卡尺下面，他没有动它，裴执也没有。\n\n灯火在这时候低了一低，档库里的影子随之向桌面压下来，把那排数字、那道刮痕、那块汞迹一起压进昏黄里。\n\n三个人站在同一盏灯下，各自把最后一段话留在自己那里，没有人先开口。",
+      "final_prose": "石灰粉是干的，却粘得住手。\n\n沈砚把第三张铜版副拓压在最上面，手指沿边缘一路带过来，指腹上便留了一道苍白半弧。他没有擦，就那样把手搭在桌沿，等裴执把目光落到那排数字上。\n\n夜筹摆在最左侧。铜版副拓居中。被人擦去编号的旧档——或者说，擦得不够彻底的旧档——压在右边，刀口般的刮痕在灯下仍看得清楚。三样东西并排，像是一道已经列好的算式，只差最后一个等号。\n\n\"密牌副本上的调闸时刻，\"沈砚说，\"与铜版水位记录相差三刻。\"\n\n他没有问这是谁的错。他把这句话说成一个结论，把下面的空白留给裴执。\n\n皇城司缉事副使站在桌对面，蜡黄官服在档库里显出一种陈年茶水的颜色。他看了那三样东西足足有半盏茶的时间，没动，没说话，只有袖中某处发出轻微的摩挲声，像是拇指在反复捻磨一块东西的边角。\n\n沈砚把那半盏茶的沉默记在心里。裴执在想的不是如何解释，他在衡量沈砚手里究竟有几成底牌。\n\n门轴处传来声音。\n\n顾怀舟进来的时候靴底还带着水声，不是雨，是地宫溜槽边常年渗出的那种薄湿，每走一步便在青砖上印出半个深色脚掌。他手里提着一盏小铜灯，右手指节上的铜绿今夜颜色格外深，像是刚从什么地方的缝隙里抠出来的锈。\n\n沈砚没有转头，眼角余光把他从门口到桌边这段路丈量了一遍。\n\n\"少监来得正好。\"他说。\n\n说完便低头，把铜卡尺贴着铜版边缘推过去，刻度齿咬住金属边缘，发出一声细而清的响。档库里没有别的声音，那一声像是被放大了三倍。\n\n顾怀舟在桌边站定，把铜灯放下。灯火顺势照过他搭在桌沿的那只手，照过青灰苍色袍袖的内侧。那一条银白结霜的痕迹就在那里，遇了热，微微泛出冷白的细光，不像朱砂，不像铜绿，是另一种东西。\n\n沈砚把卡尺拿起来，翻转，把量具那端轻轻点了点铜版边角残存的一块汞迹。\n\n\"溜槽库里，\"他问顾怀舟，\"灌铅铜筹还在原位吗？\"\n\n顾怀舟没有答，先看了裴执一眼。那一眼什么都没有，或者说，什么都在里面，只是被压得很低，像是一块浸透了水的布，纹丝不动却重得挤不出任何东西。\n\n然后他说：\"是我投进去的。\"\n\n——就在裴执抽袖的刹那。\n\n沈砚记得清楚：裴执右手抬起来，袖口滑下小半截手腕，左手却已从袖中摸出蜡筒。顾怀舟的右手恰好搭在桌沿，铜绿覆盖的指节离那排夜筹不过寸许。他拇指勾起最末一枚夜筹，食指在筹身一托，动作轻得像拂去一粒尘——铜筹便从筹底暗格里滑出来，落进他掌心。灌铅的分量沉，他手腕微坠，那枚铜筹便无声无息滑向桌沿，悬在铜版副拓与旧档之间，只余一道细长的阴影。\n\n裴执这才把袖中的手抽出来。蜡筒滚到桌面上，在铜版副拓旁边转了半圈，向桌沿滑去。沈砚手腕一翻，青铜卡尺横过去，把它挡住。\n\n蜡筒停在卡尺一端，纹丝不动。\n\n\"三日前，\"裴执说，声音干净，没有升调，\"密牌在通济渠廊桥截获。副本在我手里。\"他把手按在蜡筒上，却没有收回，\"浑天仪失准之案，是入档的由头。\"\n\n沈砚看着他的手。\n\n这是今夜第一句完整的真话，所以也是最需要小心的一句。他想到岁差铜版库里那半枚皂靴印，漕河碎贝壳嵌在鞋底纹路里——那不是顾怀舟的靴子，顾怀舟从不走廊桥，他走地宫甬道。那是另一条进来的路，是裴执的路。\n\n\"密牌原件在哪里。\"不是疑问，是核数。\n\n\"上游。\"裴执顿了顿，\"暗坝那边。我要先看水势，再交代截牌的来路。\"\n\n档库里安静了一阵。外面的风把廊庑下悬挂的铜铃吹出一声，只一声，然后又停了。\n\n沈砚把夜筹翻过来，把铜版副拓上的水位刻度用卡尺量了一遍，然后在手边那张水位推演图的空白处写下四个字——\n\n船坞待核。\n\n他写得很慢，像是在算一道还差一步的式子，刻度声在樟木架之间来回弹了几下才散。\n\n顾怀舟看见那四个字，没有说话。他的手指在桌沿动了一下，铜绿从指节边缘蹭落一点，落在石灰粉里，像一粒很小的铁屑。\n\n沈砚把卡尺放平，把三刻的延误标在推演图的水位线上。那三刻恰好落在暗坝预估溃决时段的前沿，刻度线横过去，把两件事的关系压在一道细细的刻痕里。结果是清楚的。动机是另一件事。\n\n他不让结果替动机说话。\n\n\"明日五更，\"他把推演图折起来，\"三人同去上游核验。\"\n\n他把夜筹收进怀里。铜版副拓留在桌上，被石灰粉描出一道苍白的边。蜡筒还压在卡尺下面，裴执没有动它，裴执也没有。\n\n灯火在这时候低了一低，档库里的影子随之向桌面压下来，把那排数字、那道刮痕、那块汞迹一起压进昏黄里。\n\n三个人站在同一盏灯下，各自把最后一段话留在自己那里，没有人先开口。",
+      "audit_passed": false,
+      "audit_rounds": 3,
+      "audit_findings": [
+        {
+          "finding_id": "llm-atropos-r1-1",
+          "round_found": 1,
+          "severity": "blocking",
+          "category": "inventory_mismatch",
+          "title": "顾怀舟携带铜筹未建立来源",
+          "evidence_excerpt": "顾怀舟没有答，先看了裴执一眼。……然后他说：\"是我投进去的。\"",
+          "violated_ref": "Prior canon: gu_huaizhou inventory=['tortoise_copper_seal', 'cipher_almanac']",
+          "explanation": "顾怀舟承认将灌铅铜筹投进溜槽，但前置库存中没有该物品，也没有本章内取得它的过程。",
+          "surgical_directive": "补出顾怀舟何时、如何取得灌铅铜筹，或明确该铜筹并非由他随身携带、投放。",
+          "resolved": true
+        },
+        {
+          "finding_id": "llm-atropos-r1-2",
+          "round_found": 1,
+          "severity": "blocking",
+          "category": "inventory_mismatch",
+          "title": "裴执的蜡筒状态前后矛盾",
+          "evidence_excerpt": "蜡筒滚到桌面上，在铜版副拓旁边转了半圈，向桌沿滑去。……蜡筒还压在卡尺下面，他没有动它，裴执也没有。",
+          "violated_ref": "Prior canon: pei_zhi inventory=['imperial_warrant', 'wax_tube']",
+          "explanation": "裴执先将蜡筒滚到桌上，沈砚用卡尺挡住；末段却写成裴执没有动蜡筒，和此前的动作不符。",
+          "surgical_directive": "将末句改为说明裴执没有收回或拿走蜡筒，避免否定他先前将其放到桌上的动作。",
+          "resolved": true
+        },
+        {
+          "finding_id": "llm-atropos-r2-1",
+          "round_found": 2,
+          "severity": "blocking",
+          "category": "inventory_mismatch",
+          "title": "顾怀舟使用未在场景中取得的灌铅铜筹",
+          "evidence_excerpt": "“溜槽库里，”他问顾怀舟，“灌铅铜筹还在原位吗？”\n顾怀舟没有答，先看了裴执一眼……然后他说：“是我投进去的。”",
+          "violated_ref": "先前库存：顾怀舟持有 tortoise_copper_seal、cipher_almanac；沈砚持有 bronze_caliper、night_tally；裴",
+          "explanation": "顾怀舟承认此前把灌铅铜筹投进溜槽库，但草稿没有交代铜筹如何到他手上；修订说明称其“当场取得、立即使用”，正文也没有取得或投放过程。现有库存中同样没有这枚铜筹。",
+          "surgical_directive": "补出铜筹的明确来源及取得时机，并让正文呈现投放动作；否则删去顾怀舟对投放的承认，避免把未建立的物证当作已发生事实。",
+          "resolved": true
+        },
+        {
+          "finding_id": "llm-atropos-r3-1",
+          "round_found": 3,
+          "severity": "blocking",
+          "category": "epistemic_leak",
+          "title": "Shen Yan recounts an unobserved action",
+          "evidence_excerpt": "沈砚记得清楚：裴执右手抬起来，袖口滑下小半截手腕，左手却已从袖中摸出蜡筒。顾怀舟的右手恰好搭在桌沿，铜绿覆盖的指节离那排夜筹不过寸许。他拇指勾起最末一枚夜筹，食指在筹身一托，动作轻得像拂去一粒尘——铜筹便从筹底暗格里滑出来，落进他掌心。",
+          "violated_ref": "POV=shen_yan; the account places Shen Yan looking down and handling the caliper ",
+          "explanation": "The narration gives a precise, uninterrupted view of Pei Zhi producing the wax tube and Gu Huaizhou extracting a hidden weighted tally from beneath the night tally, including the concealed compartment mechanism. Shen Yan is explicitly looking down at the copper plate and has not turned toward Gu. No in-scene cue establishes that he saw these concealed action",
+          "surgical_directive": "Reframe the sequence around what Shen Yan can observe: the wax tube rolling into view, Gu’s hand near the tally, and the weighted tally appearing or being admitted to afterward. Remove the concealed extraction mechanics unless Shen Yan visibly turns or another explicit in-scene cue lets him witness them.",
+          "resolved": false
+        },
+        {
+          "finding_id": "llm-atropos-r3-2",
+          "round_found": 3,
+          "severity": "blocking",
+          "category": "epistemic_leak",
+          "title": "Shen Yan asserts Gu Huaizhou’s route as certain",
+          "evidence_excerpt": "他想到岁差铜版库里那半枚皂靴印，漕河碎贝壳嵌在鞋底纹路里——那不是顾怀舟的靴子，顾怀舟从不走廊桥，他走地宫甬道。",
+          "violated_ref": "Prior canon: gu_huaizhou location=mercury_vault. The draft establishes only a pr",
+          "explanation": "The categorical claims that Gu never walks the corridor bridge and uses the underground passage turn a shoeprint comparison into certain knowledge of Gu’s movements. Neither claim is established by the supplied canon or an in-scene observation in this chapter.",
+          "surgical_directive": "Limit the inference to the evidence available: state that the print does not match Gu’s boots, or mark the route conclusion as Shen Yan’s tentative hypothesis unless prior canon or explicit dialogue establishes Gu’s route.",
+          "resolved": false
+        }
+      ],
+      "style_metrics": {
+        "length_units": 1526,
+        "paragraph_count": 37,
+        "sentence_count": 68,
+        "sentence_length_cv": 0.6232,
+        "dialogue_ratio": 0.0902,
+        "cliche_hits": 0,
+        "banned_matches": []
+      },
+      "events_committed": [
+        {
+          "event_id": "ev-ch4-1-1",
+          "chapter": 4,
+          "scene": 1,
+          "kind": "revelation",
+          "subject_id": "gu_huaizhou",
+          "predicate": "admitted_delaying_sluice",
+          "old_value": "未公开承认",
+          "new_value": "承认亲手置入灌铅铜筹，令悬闸延迟三刻",
+          "location_id": "archive_pavilion",
+          "witnesses": [
+            "shen_yan",
+            "pei_zhi"
+          ],
+          "summary": "顾怀舟在沈砚以锡汞霜痕与旧记录对证后，承认自己动过闸筹。"
+        },
+        {
+          "event_id": "ev-ch4-1-2",
+          "chapter": 4,
+          "scene": 1,
+          "kind": "revelation",
+          "subject_id": "pei_zhi",
+          "predicate": "admitted_seal_copy",
+          "old_value": "隐瞒密牌副本来源",
+          "new_value": "承认三日前截获兵部调闸密牌副本并借案搜档",
+          "location_id": "archive_pavilion",
+          "witnesses": [
+            "shen_yan",
+            "gu_huaizhou"
+          ],
+          "summary": "裴执解释皂靴印与被擦拭编号的来由，但暂未交代截牌的全部目的。"
+        },
+        {
+          "event_id": "ev-ch4-1-3",
+          "chapter": 4,
+          "scene": 1,
+          "kind": "plot_milestone",
+          "subject_id": "shen_yan",
+          "predicate": "formed_temporary_inquiry",
+          "old_value": "分别追查异常",
+          "new_value": "与顾怀舟、裴执约定先核验暗坝与船坞水势",
+          "location_id": "archive_pavilion",
+          "witnesses": [
+            "gu_huaizhou",
+            "pei_zhi"
+          ],
+          "summary": "三人把彼此掌握的線索暫時合併，仍保留各自未說出的動機。"
+        }
+      ],
+      "epistemic_committed": [
+        {
+          "transition_id": "ep-ch4-1-1",
+          "chapter": 4,
+          "scene": 2,
+          "character_id": "shen_yan",
+          "fact_id": "gu_swapped_gear",
+          "belief": "witnessed",
+          "believed_value": "顾怀舟亲手置入灌铅铜筹，延迟悬闸三刻",
+          "trigger_event_id": "",
+          "rationale": "顾怀舟当面承认，且锡汞霜痕与溜槽旧记录相互印证。"
+        },
+        {
+          "transition_id": "ep-ch4-1-2",
+          "chapter": 4,
+          "scene": 2,
+          "character_id": "shen_yan",
+          "fact_id": "pei_forged_seal",
+          "belief": "witnessed",
+          "believed_value": "裴执三日前截获密牌副本，并借浑天仪之案搜查旧档",
+          "trigger_event_id": "",
+          "rationale": "裴执当面承认截牌与搜档，沈砚此前的皂靴印判断得到解释。"
+        }
+      ],
+      "hooks_updated": [
+        "hook_tin_amalgam",
+        "hook_lime_footprint"
+      ],
+      "prev_merkle_hash": "280e9bf23126b88a9d1f188010501cd2c8e20b598bfbae7b219c317f915e06e4",
+      "merkle_hash": "e50ee0c9be6c14974c522fa67a6df9486bf79d9113cd5126a2f53a08a2a9d618",
+      "committed_at": "2026-12-05T23:58:39+00:00",
+      "call_traces": [
+        {
+          "call_id": "4d520ddfe7",
+          "stage": "ch4_lachesis_branches",
+          "agent_role": "lachesis",
+          "public_model": "gpt-5.6-sol",
+          "attempts": 1,
+          "latency_ms": 103921.55,
+          "prompt_chars": 2891,
+          "response_chars": 11740,
+          "status_code": 200,
+          "error_kind": null
+        },
+        {
+          "call_id": "143c00b53e",
+          "stage": "ch4_draft",
+          "agent_role": "clotho",
+          "public_model": "claude-sonnet-5",
+          "attempts": 1,
+          "latency_ms": 26481.32,
+          "prompt_chars": 3044,
+          "response_chars": 1646,
+          "status_code": 200,
+          "error_kind": null
+        },
+        {
+          "call_id": "5ad1cdbca3",
+          "stage": "ch4_atropos_audit_r1",
+          "agent_role": "atropos",
+          "public_model": "gpt-5.6-sol",
+          "attempts": 1,
+          "latency_ms": 7936.76,
+          "prompt_chars": 2568,
+          "response_chars": 708,
+          "status_code": 200,
+          "error_kind": null
+        },
+        {
+          "call_id": "e5de394088",
+          "stage": "ch4_surgical_repair",
+          "agent_role": "clotho",
+          "public_model": "claude-sonnet-5",
+          "attempts": 1,
+          "latency_ms": 13918.41,
+          "prompt_chars": 2071,
+          "response_chars": 1912,
+          "status_code": 200,
+          "error_kind": null
+        },
+        {
+          "call_id": "20a0b0ea15",
+          "stage": "ch4_atropos_audit_r2",
+          "agent_role": "atropos",
+          "public_model": "gpt-5.6-sol",
+          "attempts": 1,
+          "latency_ms": 7698.62,
+          "prompt_chars": 2834,
+          "response_chars": 482,
+          "status_code": 200,
+          "error_kind": null
+        },
+        {
+          "call_id": "b4304dda9a",
+          "stage": "ch4_surgical_repair",
+          "agent_role": "clotho",
+          "public_model": "claude-sonnet-5",
+          "attempts": 1,
+          "latency_ms": 11887.96,
+          "prompt_chars": 2237,
+          "response_chars": 1807,
+          "status_code": 200,
+          "error_kind": null
+        },
+        {
+          "call_id": "9942b16721",
+          "stage": "ch4_atropos_audit_r3",
+          "agent_role": "atropos",
+          "public_model": "gpt-5.6-sol",
+          "attempts": 1,
+          "latency_ms": 12566.69,
+          "prompt_chars": 2729,
+          "response_chars": 2228,
+          "status_code": 200,
+          "error_kind": null
+        }
+      ]
+    }
+  ]
+}
